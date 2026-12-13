@@ -49,6 +49,28 @@ def clean_html(text):
     return text.strip()
 
 
+def cleanup_old_files(days=60):
+    """删除 foreign_info/ 下超过 days 天的旧数据文件（按文件名里的日期判断）"""
+    out_dir = os.path.join(SCRIPT_DIR, "foreign_info")
+    if not os.path.isdir(out_dir):
+        return
+    cutoff = datetime.now() - timedelta(days=days)
+    removed = 0
+    for f in os.listdir(out_dir):
+        m = re.match(r"foreign_(\d{4}-\d{2}-\d{2})\.json", f)
+        if m:
+            try:
+                d = datetime.strptime(m.group(1), "%Y-%m-%d")
+                if d < cutoff:
+                    os.remove(os.path.join(out_dir, f))
+                    removed += 1
+                    print(f"  已删除旧数据: {f}", file=sys.stderr)
+            except ValueError:
+                pass
+    if removed:
+        print(f"清理 {removed} 个超过 {days} 天的旧文件", file=sys.stderr)
+
+
 def fetch_feed(name, url, days=2):
     """抓取单个源。返回 (name, url, ok, items, error)"""
     try:
@@ -100,6 +122,9 @@ def main():
     with open(args.config, "r", encoding="utf-8") as f:
         cfg = json.load(f)
     sources = cfg.get("sources", [])
+
+    # ── 滚动清理旧数据（保留 60 天）──
+    cleanup_old_files(days=60)
 
     print(f"\n🌐 抓取 {len(sources)} 个国外信息源...", file=sys.stderr)
 

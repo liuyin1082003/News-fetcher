@@ -33,21 +33,6 @@ jobs:
       - name: 抓取国外信息
         run: python fetch_foreign.py --days 2
 
-      - name: 滚动删除旧数据（保留 60 天）
-        run: |
-          cd foreign_info
-          python3 -c "
-import os, re, datetime
-cutoff = datetime.datetime.now() - datetime.timedelta(days=60)
-for f in os.listdir('.'):
-    m = re.match(r'foreign_(\d{4}-\d{2}-\d{2})\.json', f)
-    if m:
-        d = datetime.datetime.strptime(m.group(1), '%Y-%m-%d')
-        if d < cutoff:
-            os.remove(f)
-            print('已删除旧数据:', f)
-"
-
       - name: 提交结果到仓库
         run: |
           git config user.name "Foreign Info Bot"
