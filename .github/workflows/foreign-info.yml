@@ -2,6 +2,7 @@ name: 国外涉华深度信息抓取
 
 on:
   push:
+    branches: [master]
     paths:
       - 'foreign_sources.json'
       - 'fetch_foreign.py'
@@ -52,4 +53,5 @@ for f in os.listdir('.'):
           git config user.name "Foreign Info Bot"
           git config user.email "bot@github.com"
           git add foreign_info/
-          git diff --staged --quiet || (git commit -m "🌐 $(TZ='Asia/Shanghai' date +%Y-%m-%d) 国外信息更新" && git pull --rebase origin master && git push)
+          git diff --staged --quiet || git commit -m "🌐 $(TZ='Asia/Shanghai' date +%Y-%m-%d) 国外信息更新"
+          git push

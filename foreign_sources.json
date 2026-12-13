@@ -10,7 +10,6 @@
     { "name": "Little Red Blog", "url": "https://littleredblog.substack.com/feed", "type": "newsletter", "country": "美国" },
     { "name": "Brookings China", "url": "https://www.brookings.edu/topic/china/feed/", "type": "thinktank", "country": "美国" },
     { "name": "CSIS", "url": "https://www.csis.org/rss.xml", "type": "thinktank", "country": "美国" },
-    { "name": "Carnegie", "url": "https://carnegieendowment.org/rss.xml", "type": "thinktank", "country": "美国" },
     { "name": "MERICS", "url": "https://merics.org/en/rss.xml", "type": "thinktank", "country": "德国" },
     { "name": "Atlantic Council", "url": "https://www.atlanticcouncil.org/feed/", "type": "thinktank", "country": "美国" },
     { "name": "CFR Asia Unbound", "url": "https://www.cfr.org/blog/asia-unbound/rss", "type": "thinktank", "country": "美国" },
