@@ -119,6 +119,15 @@ def fetch_feed(name, url, days=2, china_focused=False):
             link = entry.get("link") or "#"
             summary = clean_html(entry.get("summary") or entry.get("description") or "")[:800]
 
+            # 捕获完整正文（Substack 等 feed 的 content 字段常含全文）
+            content = ""
+            content_list = entry.get("content")
+            if content_list:
+                try:
+                    content = clean_html(content_list[0].get("value", ""))[:8000]
+                except (IndexError, TypeError, AttributeError):
+                    content = ""
+
             if not title:
                 continue
 
@@ -130,6 +139,7 @@ def fetch_feed(name, url, days=2, china_focused=False):
                 "title": title,
                 "link": link,
                 "summary": summary,
+                "content": content,
                 "published": pub_dt.isoformat() if pub_dt else "",
             })
 
