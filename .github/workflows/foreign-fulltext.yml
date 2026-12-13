@@ -1,0 +1,34 @@
+name: 补遗全文抓取
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'foreign_info/_fulltext_request.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 抓取全文
+        run: python fetch_url.py
+
+      - name: 提交结果
+        run: |
+          git config user.name "Foreign Info Bot"
+          git config user.email "bot@github.com"
+          git add foreign_info/
+          git diff --staged --quiet || git commit -m "补遗全文抓取 $(TZ='Asia/Shanghai' date +%Y-%m-%d)"
+          git push
