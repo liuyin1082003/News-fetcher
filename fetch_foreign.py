@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+国外涉华深度信息抓取工具 v1.0
+==============================
+
+从外国智库 / Newsletter / 媒体抓取涉华深度内容，只存「标题 + 摘要 + 链接」元数据。
+抓取在 GitHub Actions（海外服务器）执行，避免本地网络限制。
+
+用法：
+  python fetch_foreign.py                # 抓取最近 2 天
+  python fetch_foreign.py --days 3       # 抓取最近 3 天
+  python fetch_foreign.py --config xx.json
+
+输出：
+  写入 foreign_info/ 目录：
+    - foreign_YYYY-MM-DD.json   当天数据
+    - _probe_report.json        每个源的成功/失败探测报告
+"""
+
+import feedparser
+import argparse
+import json
+import sys
+import os
+import re
+import urllib.request
+from datetime import datetime, timedelta
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+# ─── UTF-8 编码修复 ─────────────────────────────────
+if sys.platform == "win32":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_CONFIG = os.path.join(SCRIPT_DIR, "foreign_sources.json")
+
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+
+
+def clean_html(text):
+    """去除 HTML 标签，压缩空白"""
+    text = re.sub(r"<[^>]+>", "", text or "")
+    text = re.sub(r"\s+", " ", text)
+    return text.strip()
+
+
+def fetch_feed(name, url, days=2):
+    """抓取单个源。返回 (name, url, ok, items, error)"""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            content = resp.read()
+        feed = feedparser.parse(content)
+
+        items = []
+        now = datetime.now()
+        cutoff = now - timedelta(days=days)
+        max_entries = 30
+
+        for entry in feed.entries[:max_entries]:
+            pub = entry.get("published_parsed") or entry.get("updated_parsed")
+            pub_dt = None
+            if pub:
+                try:
+                    pub_dt = datetime(*pub[:6])
+                except (ValueError, TypeError):
+                    pass
+
+            title = (entry.get("title") or "").strip()
+            link = entry.get("link") or "#"
+            summary = clean_html(entry.get("summary") or entry.get("description") or "")[:800]
+
+            if not title:
+                continue
+
+            items.append({
+                "title": title,
+                "link": link,
+                "summary": summary,
+                "published": pub_dt.isoformat() if pub_dt else "",
+            })
+
+        return name, url, True, items, None
+
+    except Exception as e:
+        return name, url, False, [], str(e)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="国外涉华深度信息抓取")
+    parser.add_argument("--days", type=int, default=2, help="抓取最近 N 天（默认2）")
+    parser.add_argument("--config", default=DEFAULT_CONFIG, help="源配置文件路径")
+    args = parser.parse_args()
+
+    with open(args.config, "r", encoding="utf-8") as f:
+        cfg = json.load(f)
+    sources = cfg.get("sources", [])
+
+    print(f"\n🌐 抓取 {len(sources)} 个国外信息源...", file=sys.stderr)
+
+    results = {}
+    all_items = []
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        futures = {ex.submit(fetch_feed, s["name"], s["url"], args.days): s for s in sources}
+        for fut in as_completed(futures):
+            name, url, ok, items, err = fut.result()
+            results[name] = {"url": url, "ok": ok, "count": len(items), "error": err}
+            if ok and items:
+                for it in items:
+                    it["source"] = name
+                    it["country"] = next((s["country"] for s in sources if s["name"] == name), "")
+                all_items.extend(items)
+
+    # ── 写入探测报告 + 当天数据 ──
+    out_dir = os.path.join(SCRIPT_DIR, "foreign_info")
+    os.makedirs(out_dir, exist_ok=True)
+
+    ok_count = sum(1 for r in results.values() if r["ok"])
+    report = {
+        "generated": datetime.now().isoformat(),
+        "total_sources": len(sources),
+        "ok_sources": ok_count,
+        "total_items": len(all_items),
+        "results": results,
+    }
+    with open(os.path.join(out_dir, "_probe_report.json"), "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
+
+    today = datetime.now().strftime("%Y-%m-%d")
+    with open(os.path.join(out_dir, f"foreign_{today}.json"), "w", encoding="utf-8") as f:
+        json.dump({"date": today, "count": len(all_items), "items": all_items},
+                  f, ensure_ascii=False, indent=2)
+
+    # ── 控制台摘要 ──
+    print(f"\n✅ {ok_count}/{len(sources)} 源成功，共 {len(all_items)} 条", file=sys.stderr)
+    for name, r in sorted(results.items(), key=lambda x: -x[1]["count"]):
+        status = "✅" if r["ok"] else "❌"
+        err = f"  → {r['error']}" if r["error"] else ""
+        print(f"  {status} {name}: {r['count']} 条{err}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

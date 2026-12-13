@@ -1,0 +1,24 @@
+{
+  "_说明": "国外涉华深度信息源。每个源含 name/url/type/country 字段。抓取后由 Claude 精选翻译。",
+  "_维护": "可直接编辑增删源。type: newsletter/thinktank/media",
+  "_版本": "1.0",
+
+  "sources": [
+    { "name": "Sinocism", "url": "https://www.sinocism.com/feed", "type": "newsletter", "country": "美国" },
+    { "name": "Pekingnology", "url": "https://www.pekingnology.com/feed", "type": "newsletter", "country": "中国·海外" },
+    { "name": "ChinaTalk", "url": "https://chinatalk.substack.com/feed", "type": "newsletter", "country": "美国" },
+    { "name": "Little Red Blog", "url": "https://littleredblog.substack.com/feed", "type": "newsletter", "country": "美国" },
+    { "name": "Brookings China", "url": "https://www.brookings.edu/topic/china/feed/", "type": "thinktank", "country": "美国" },
+    { "name": "CSIS", "url": "https://www.csis.org/rss.xml", "type": "thinktank", "country": "美国" },
+    { "name": "Carnegie", "url": "https://carnegieendowment.org/rss.xml", "type": "thinktank", "country": "美国" },
+    { "name": "MERICS", "url": "https://merics.org/en/rss.xml", "type": "thinktank", "country": "德国" },
+    { "name": "Atlantic Council", "url": "https://www.atlanticcouncil.org/feed/", "type": "thinktank", "country": "美国" },
+    { "name": "CFR Asia Unbound", "url": "https://www.cfr.org/blog/asia-unbound/rss", "type": "thinktank", "country": "美国" },
+    { "name": "Lowy Institute", "url": "https://www.lowyinstitute.org/the-interpreter/rss", "type": "thinktank", "country": "澳大利亚" },
+    { "name": "PIIE", "url": "https://www.piie.com/rss", "type": "thinktank", "country": "美国" },
+    { "name": "Rhodium Group", "url": "https://rhg.com/feed/", "type": "thinktank", "country": "美国" },
+    { "name": "MacroPolo", "url": "https://macropolo.org/feed/", "type": "thinktank", "country": "美国" },
+    { "name": "The Diplomat", "url": "https://thediplomat.com/feed/", "type": "media", "country": "日本" },
+    { "name": "ChinaFile", "url": "https://www.chinafile.com/rss", "type": "media", "country": "美国" }
+  ]
+}

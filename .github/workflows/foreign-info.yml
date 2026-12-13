@@ -1,0 +1,55 @@
+name: 国外涉华深度信息抓取
+
+on:
+  push:
+    paths:
+      - 'foreign_sources.json'
+      - 'fetch_foreign.py'
+      - '.github/workflows/foreign-info.yml'
+  schedule:
+    # 北京时间 01:15（UTC 17:15），避开 daily-news 的抓取时段（北京 8:00-23:30）
+    - cron: '15 17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 安装依赖
+        run: pip install feedparser
+
+      - name: 抓取国外信息
+        run: python fetch_foreign.py --days 2
+
+      - name: 滚动删除旧数据（保留 60 天）
+        run: |
+          cd foreign_info
+          python3 -c "
+import os, re, datetime
+cutoff = datetime.datetime.now() - datetime.timedelta(days=60)
+for f in os.listdir('.'):
+    m = re.match(r'foreign_(\d{4}-\d{2}-\d{2})\.json', f)
+    if m:
+        d = datetime.datetime.strptime(m.group(1), '%Y-%m-%d')
+        if d < cutoff:
+            os.remove(f)
+            print('已删除旧数据:', f)
+"
+
+      - name: 提交结果到仓库
+        run: |
+          git config user.name "Foreign Info Bot"
+          git config user.email "bot@github.com"
+          git add foreign_info/
+          git diff --staged --quiet || (git commit -m "🌐 $(TZ='Asia/Shanghai' date +%Y-%m-%d) 国外信息更新" && git pull --rebase origin master && git push)
