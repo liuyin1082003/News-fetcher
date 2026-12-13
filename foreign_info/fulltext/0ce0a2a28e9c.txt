@@ -1,2 +1,517 @@
 Secure research on and in China: Lessons from community experiences
 
+MERICS 
+REPORT
+20:26
+MERICS 
+REPORT
+SECURE RESEARCH ON 
+AND IN CHINA
+Lessons from community experiences
+Jessica Batke, Daria Impiombato, Katja Drinhausen
+
+ABOUT THE AUTHORS 
+Jessica Batke is a Non-Resident Fellow at the Global Public Policy Institute (GPPi) and a 
+Senior Fellow at ChinaFile, where she researches China’s internet censorship system and 
+its wider impacts on the world. She is also a Senior European Fellow at Cybersecurity for 
+Democracy and a Senior Associate Fellow at MERICS.
+Daria Impiombato is a Senior Analyst at MERICS, where she researches elite politics and 
+party-state structures, domestic security, societal resilience and human rights in China, as 
+well as the PRC’s communication strategies and global information and influence opera-
+tions. 
+Katja Drinhausen is Head of Program of "Politics & Society" at MERICS. Her research 
+­focuses on the development of China’s legal and governance system, including digital 
+­governance and the social credit system, as well as human rights in China and state ­policies 
+towards minorities.
+ABOUT MERICS
+The Mercator Institute for China Studies (MERICS) is a Berlin-based, independent think 
+tank and leading European provider of policy-oriented research on contemporary China. 
+This project was supported in part by ChinaFile, an online magazine published by Asia 
+Society, with funding from the Andrew Carnegie Foundation.
+
+Contents
+Acknowledgments.............................................................................................................................................4 
+Key takeaways....................................................................................................................................................5
+Introduction: Shifting political environment requires proactive  
+measures and new strategies.......................................................................................................................6
+General guidelines: Research on China requires attentiveness and preparation......................9
+Working with counterparts based in China requires a case-by-case approach....................... 15
+Traveling to China for research poses new challenges....................................................................18
+Conducting work solely outside of China doesn’t mitigate all risk .............................................21
+Annex..................................................................................................................................................................24
+Endnotes............................................................................................................................................................28
+
+4 | MERICS Report | October 2026
+Acknowledgments
+The authors would like to thank the experts listed below and other anonymous contribu-
+tors for providing individual consultations, participating in the workshop that informed 
+the recommendations in this report, and/or for their thorough peer review and substantive 
+feedback. Any inaccuracies are a responsibility of the authors alone.
+Contributing experts: 
+Vincent Brussee, PhD Candidate at Leiden University
+Lily Grumbach, Research Analyst at Datenna
+David Levin, Associate Professor of Computer Science at the University of Maryland
+Rosie Levine, Executive Director of the US-China Education Trust (USCET)
+Ludovica Meacci, PhD Candidate at the Brussels School of Governance
+Laura Murphy, Professor at Sheffield Hallam University
+Theo Storella, China Economic Security Consultant at Bruegel
+Miriam Tardell, Head of Economic Section at the Swedish National China Centre
+Erik Mo Welin, Analyst at the Swedish National China Centre
+
+| 5
+MERICS Report | October 2026
+KEY TAKEAWAYS
+	
+▄Research in and on China is increasingly risky. This research is now more important 
+than ever, but the current international geopolitical environment and national security 
+considerations in China add a growing array of risks. 
+	
+▄Risks arise across a wide array of research fields. Those who conduct research on 
+China in fields such as political science, international relations, history, economics, 
+and culture encounter many barriers to carrying out meaningful exchanges or field 
+work.  
+	
+▄It can be difficult to see the risks. China produces world-class talent and innovation, 
+especially in science, technology, engineering, and mathematics (STEM) fields. Given 
+heightened attention to scholarly exchange with China in these fields, individuals and 
+institutions whose work is not China-focused, but who work in China, on China, or 
+with Chinese counterparts, need to nurture China literacy and consider the potential 
+consequences of their interactions. 
+	
+▄Institutions should provide support and resources to their staff and to counter-
+parts based in China. Rather than leaving individuals with the burden of navigating 
+research safety and ethics questions, institutional policies should remain flexible and 
+responsive to individual cases, helping researchers manage situations in which there 
+are no optimal solutions. 
+	
+▄Individuals should take a pragmatic yet principled approach to research and 
+­exchanges. They should ensure they have the backing of their institutions but also 
+take individual steps to further enhance their safety and the quality of their work. 
+	
+▄Conducting work solely outside of China doesn’t mitigate all risk. Evaluate 
+­changing Chinese regulations, degraded access to data, and cybersecurity practices ­ 
+as you conduct open-source research work.
+
+6 | MERICS Report | October 2026
+INTRODUCTION: SHIFTING POLITICAL ENVIRONMENT REQUIRES PROACTIVE  
+MEASURES AND NEW STRATEGIES
+The need to study China and engage with its research and innovation system has never 
+been greater. Given China’s importance on the global stage, its political system, society 
+and ­culture, economy, and foreign policy all demand greater attention from international 
+observers. In a wide range of fields, including science, technology, engineering, and 
+­mathematics (STEM), the People’s Republic of China (PRC) produces world-class talent and 
+innovation.1 Individuals and institutions interested in collaborating with such talent must 
+nurture China literacy and build expertise. 
+At the same time, however, institutions are increasingly likely to experience political blow-
+back stemming from China-related work. Such blowback can come from Beijing2 or from 
+an institution’s domestic government.3 Even as China research becomes more necessary, 
+those who conduct it must overcome many barriers to carrying out meaningful exchanges 
+or field work.4 
+The PRC continues to expand its definition of national security threats, making topics such 
+as political science, international relations, history, economics, and culture harder to study. 
+A growing suite of Chinese laws (e.g. the National Security Law,5 the Foreign NGO Law,6 
+and the updated Counterespionage Law7) restrict cross-border exchanges as well as foreign 
+access to certain archives and materials. Universities, think tanks, and media conducting 
+research in China must obtain prior approval and are subject to a surveillance apparatus 
+spanning the online and offline worlds. Detentions of foreign scholars,8 non-profit employ-
+ees,9 and journalists10 have further raised practitioners’ security concerns. 
+Yet, Beijing’s political pressure is not confined to China’s borders. In response to research 
+and reporting deemed hostile, Chinese authorities have enacted travel bans, used the 
+threat of financial repercussions, and harassed people living abroad to deter work on such 
+issues.11 Chinese officials have also limited foreign access to even nominally public online 
+information.12
+Some research domains, such as STEM fields, may, at first blush, seem outside these polit-
+ical developments, but unseen faultlines remain. Individuals and institutions whose pri-
+mary work is not China-focused, but who occasionally work in China, on China, or with 
+Chinese counterparts, must consider how even simple interactions may have unintended 
+consequences. While Beijing proactively promotes foreign research cooperation, especial-
+ly when it aligns with its national interests,13 recent cyber and data security regulations 
+limit what information can be transferred abroad.14 Beijing’s mutable definition of “state 
+secrets” also means that it’s not just human rights researchers who should be wary.15 Econ-
+omists, computer scientists, geographers, or seismologists may become targets of suspicion 
+as well.
+Rather than allowing these risks to impinge on academic inquiry and freedom, institutions 
+should take proactive steps to strive for balance between stated principles, financial or 
+practical considerations, and specific safety concerns.  Such preparation will allow them 
+to better navigate security requirements at home, conflicting interests within their own 
+­organization, political pressure relayed through Chinese counterparts, as well as potential 
+reputational risks. 
+China continues 
+to expand its 
+definition of 
+national security 
+threats
+
+| 7
+MERICS Report | October 2026
+Similarly, practitioners should prepare themselves in advance for potentially difficult 
+­decisions down the road. Even individuals working fully outside China’s borders should 
+be aware of Beijing’s ever-shifting sensitivities and its long reach.16 Funders working in 
+this space should recognize that conducting secure research in this environment requires 
+additional resources.
+Yet, it’s not just Beijing erecting barriers. Throughout Europe, the United States and other 
+countries, governments and other institutions have implemented a range of security mea-
+sures that impact research.17 Such measures, including internal evaluation processes and 
+restrictions on working with or transferring knowledge to high-risk counterparts, aim to 
+safeguard national security and research security. 
+According to practitioners, in some cases, the resulting requirements (such as requiring 
+practitioners to abide by two sets of mutually contradictory national laws) are impossible 
+to implement in practice. In other cases, individuals are left alone to figure out how to enact 
+them without any institutional support.
+Given such challenges, practitioners have adopted a range of approaches to China-related 
+work. Some individuals strive to maintain their physical access to China, even if that means 
+forgoing certain research topics. Indeed, on-the-ground experience in China remains criti-
+cal to our collective efforts in research, reporting, diplomacy, and general cross-cultural un-
+derstanding. For others, reporting and research restrictions, visa barriers, and sometimes 
+even sanctions limit field research. Some individuals are unable or unwilling to return for 
+safety concerns, meaning they conduct their work outside China, often using open-source 
+intelligence (OSINT) methodologies. All approaches are valuable and necessary in the 
+­current environment.  
+For a number of practitioners, the shifting political environment both inside and outside 
+China has induced uncertainty and even fear. Among their questions: How can I conduct 
+research or interviews responsibly? How can I collect and transfer data without creating risks 
+for myself or my counterparts? What personal safety protocols should I implement when 
+­visiting the PRC? How should I research subjects Beijing considers “sensitive”? 
+ 
+The recommendations below attempt to answer some of these questions. During a 
+­purpose-held workshop organized by ChinaFile and MERICS in June 2026, individuals 
+from think tanks, industry, journalism, and the academy offered their perspectives and best 
+practices developed over years of first-hand experience. Their recommendations are not a 
+comprehensive list of dos and don’ts, nor a unified response to a specific set of national 
+standards for research security. Instead, they represent a snapshot of a particular commu-
+nity’s own hands-on practices and a starting point for further discussion. In general, the 
+recommendations seek to strike a balance between open inquiry and personal safety, and 
+between intellectual integrity and a duty of care.    
+These recommendations are aimed at any institution or individual working in China, 
+on China, or with Chinese counterparts—not just China specialists who may already be 
+­familiar with some of its recommendations. Though not every recommendation will apply 
+to every situation (national regulations, institutional conventions, research practices, and 
+individual circumstances vary greatly), the report offers readers tools to identify potential 
+risks and see how others have chosen to manage them.
+It’s not just 
+Beijing erecting 
+barriers
+
+8 | MERICS Report | October 2026
+The four sections below cover both institutional and individual recommendations for:
+	
+▄China-related work generally (Section 1, a baseline for all readers), 
+	
+▄working with counterparts based in China (Section 2), 
+	
+▄traveling to China for research purposes (Section 3), 
+	
+▄conducting China-focused research from abroad (Section 4). 
+Finally, an annex lists and links external resources relevant to these recommendations, 
+including sources that provide more detailed guidance on specific issues. 
+
+| 9
+MERICS Report | October 2026
+Kapitelüberschrift ipsum dolor
+Recommendations for institutions
+ 
+Develop risk assessment and 
+mitigation processes
+Review procedures and ethical standards
+Build capacity, training and support services
+ 
+Recommendations for individuals
+ 
+Be clear about your personal interests and risks
+Prepare for uncertain institutional support
+Consider personal security, mental 
+health and resilience
+General guidelines: Research on China requires 
+attentiveness and preparation
+
+| 10
+MERICS Report | October 2026
+General guidelines: Research on China requires 
+attentiveness and preparation 
+Given the shifting circumstances both inside and outside of the PRC, institutions and their 
+employees must proactively plan for China-related work. This includes, but is not limited 
+to, the following cases:
+	
+▄An institution that hosts research on China as a major focus area
+	
+▄An institution that hosts research and/or events on topics that sometimes feature  
+China-related work (for example, human rights or sustainable development)
+	
+▄An academic institution whose scholars conduct individual research projects on China
+	
+▄An academic institution with a large population of Chinese national students, and/or 
+that hosts a Chinese Students Association18
+	
+▄Individuals involved in the work listed above
+RECOMMENDATIONS FOR INSTITUTIONS
+When designing and implementing guidelines, institutions should remain flexible. What 
+is necessary in one case may be counterproductive in another. The goal should be to help 
+researchers navigate situations in which there may be no optimal solutions. To this end, 
+blanket bans should be reserved for the most severe risks, such as cooperation on projects 
+with military applications. 
+Beyond such cases, a graded approach may be more appropriate, e.g., allowing WeChat 
+on specific devices for certain types of fieldwork but denying its use for other purposes. 
+Institutions should recognize that employees may disregard data and cybersecurity rules if 
+they become so stringent as to prevent basic information-sharing or on-the-ground access, 
+especially when institutions do not themselves assist with compliance (such as providing 
+separate travel devices). 
+Institutions should also consider the specific context for guideline exceptions. For exam-
+ple, informed consent documentation is critical when conducting medical research. How-
+ever, in other cases, such documentation poses risks to Chinese nationals by creating a 
+­permanent record of research participation, which may outweigh default ethics assump-
+tions.
+Institutions need to be sensitive to the unique challenges that confront Chinese nationals 
+working abroad. These researchers are frequently at high risk of transnational repression,19 
+with family members still inside China facing pressure from local authorities. They are of-
+ten dependent on their international employers for their visas, and they may fear that their 
+institution won’t come to their aid if Beijing interferes with their work. Any institutional 
+guidelines should account for the full range of these unique circumstances.
+
+11 | MERICS Report | October 2026
+The following are suggested steps institutions can take to support their researchers:
+Develop risk assessment and mitigation processes
+	
+▄Consult existing China-specific research security guidelines published by relevant 
+­governments or research institutions (see Annex for examples from various countries).
+	
+▄When assessing the risks tied to a particular project, seek out advice from China special-
+ists, both those on your staff (if available) as well as external experts. 
+	
+▄Establish a firewall between risk assessments and ethics determinations. Do not block 
+ethically sound initiatives solely based on perceived risk or threat of retaliation from the 
+PRC. 
+	
+▄Consider reputational risks in addition to legal or financial risks; blocking China-related 
+work can be seen as self-censorship and may hurt funding opportunities and employee 
+retention.
+	
+▄Identify potential risks (e.g., online- or offline employee harassment, the forced closure 
+of offices in China, the detention of employees) and create action plans outlining the 
+steps to take should these risks materialize. 
+	
+▄Make sure your employees know whom in your institution to contact should they be 
+individually targeted.
+	
+▄To fend off potential accusations of bias or defamation from Beijing, always clearly 
+document research processes and standards in writing and help employees obtain 
+­factchecking and subject-matter expert reviews for their written publications.
+Review procedures and ethical standards
+	
+▄Analyze where local laws conflict with China’s and develop specific guidance. For ex-
+ample, certain provisions of China’s Personal Information Protection Law contradict the 
+EU’s General Data Protection Regulation and leave researchers in a bind regarding data 
+sharing and transport.
+	
+▄Consider revising your ethics requirements for China work. Practitioners advise the 
+­following: 
+•	 Not requiring real-name or written consent forms if this could put interviewees or 
+sources at risk.  
+•	 Not assuming that data provided by Chinese institutions was obtained with full 
+­participant consent.
+•	 Not requiring interview recordings and accepting meeting notes instead.
+•	 Developing source anonymization protocols.
+•	 Consulting outside experts and advisory institutions if you do not feel equipped to 
+undertake a China-specific ethics review (see Annex for country-specific resources).
+•	 Publicly assuring employees working on China (and other authoritarian countries) 
+that the institution will support and defend their work should they be subject to in-
+timidation or retaliation (see principles and pledges institutions can adopt in the 
+Annex).
+	
+▄Develop AI usage standards that account for the data, privacy, and censorship concerns 
+associated with Chinese models, while permitting specific uses of these models where 
+warranted. 
+
+| 12
+MERICS Report | October 2026
+Build capacity, training and support services
+	
+▄Provide preparatory training and ongoing support services to help mitigate both insti-
+tutional risk and practitioner burnout, including through external providers. Such ser-
+vices may include:
+•	 Workshops on conducting fieldwork in restrictive political environments and with 
+open-source intelligence techniques.
+•	 Training for employees who are not experienced China specialists (such as STEM 
+­researchers or early-career practitioners) to familiarize them with China-specific 
+­political contexts, ethical concerns, and safety risks.
+•	 Training in data security, especially related to data sharing and transfer, travel (data 
+minimization, network exposure, account synchronization, device compromise), 
+and research infrastructure.
+•	 Cybersecurity and doxxing prevention training. 
+•	 Access to mental health support or therapy services for employees dealing with chal-
+lenging research content or harassment.
+	
+▄Consider the differing safety needs of individuals, which vary by research topic, work-
+ing conditions, nationality and visa status (Chinese nationals with family in China face 
+additional risks).
+•	 Create policies on allowing anonymous contributions and use of pseudonyms when 
+needed. 
+•	 Ensure that freelance or subcontracted workers have adequate institutional protec-
+tion for especially risky work.
+•	 Provide support for visa and citizenship applications when possible.
+•	 For universities, be aware that the Chinese government may co-opt Chinese Student 
+Associations. CSA members may then partake in activities such as participating in 
+counterprotests or monitoring other students.
+RECOMMENDATIONS FOR INDIVIDUALS
+Be clear about your personal interests and risks
+	
+▄Pursue topics and research that interest you; don’t pre-emptively forgo certain “sen-
+sitive” subjects without actively considering the benefits and risks. Keep in mind that 
+Beijing’s shifting red lines can suddenly make a “safe” topic less so, and pursuing your 
+genuine interests may be easier than trying to predict the political winds. 
+	
+▄When considering how authorities might respond to your work, consider factors other 
+than content. This might include your nationality, personal relationships, or institution-
+al affiliations, as well as what kind of media or policy impact your work might have. 
+	
+▄Remain vigilant against unintentional self-censorship (censoring yourself before you 
+even know you’ve done it). Nearly everyone in the community has experienced situa-
+tions in which the unvarnished truth was at odds with other goals, such as protecting 
+sources’ safety or maintaining a low profile. The goal is to make any such trade-offs in-
+tentionally, rather than letting the pressure to censor alter how you conceive your work 
+at the onset.  One strategy: keep the first draft of your work as frank and truthful as you 
+can make it, knowing that you can later decide to use a pseudonym, pause publication, 
+or re-frame the work.
+
+13 | MERICS Report | October 2026
+	
+▄Don’t hesitate to reach out to peers, mentors or senior experts to ask for advice regarding 
+risk and mitigation, especially as it relates to potential career opportunities. This is a 
+fast-changing field, and practitioners are generally happy to share information, even 
+with people they don’t know (see Annex for research associations and mentorship net-
+works).
+	
+▄To make informed choices about projects or job opportunities, take stock of your per-
+sonal goals, circumstances, and values. Consider potential risks and whether you can 
+realistically manage them:
+•	 Enumerate your top four or five personal values and determine whether the opportu-
+nity at hand fulfills enough of these to merit taking it. When possible, say “yes” when 
+offered the opportunity to do meaningful, fulfilling work.
+•	 Weigh the value proposition of the expected output (e.g. highly visible or impactful 
+publication) against the likely risks. Higher-impact outputs may warrant taking on 
+more risk, and vice versa. 
+	
+▄Consider the pros (e.g., increased personal security) and cons (e.g., hindering career 
+advancement) of working anonymously or with a pseudonym.
+	
+▄Consider how you would respond were you to lose the ability to travel to China. 
+Prepare for uncertain institutional support
+	
+▄Assess the baseline support your institution offers, so that you have a clear sense of what 
+kind of assistance you can reasonably expect. 
+•	 Determine whether your work directly aligns with the organization’s mission and 
+broader goals, or if it is more tangential. In the latter case, be aware that your organi-
+zation may be more likely to withdraw its support when under pressure. 
+•	 Determine whether your institution has procedures in place to support you in certain 
+worst-case scenarios; if not, consider helping to establish some.
+	
+▄Be proactively transparent with your institution about your work and work processes. If 
+you are in an institution that conducts ethics reviews and/or risk assessments before you 
+begin a project, take time to engage with the people in charge of these tasks. 
+	
+▄Document everything, from communication with your institution to your research pro-
+cesses and evidence. Consult with others in your field about best practices before you 
+begin a new project, then clearly define your research processes and standards in writ-
+ing. If possible, include funding for fact-checking and legal review in your grant appli-
+cations.
+	
+▄Know the legal risks that apply in the jurisdiction where your publication is based. For 
+example, risks and conditions for defamation suits may vary substantially between 
+countries or regions. Individuals should also check contracts (especially US contracts) 
+for indemnification clauses, which may leave researchers personally liable for any legal 
+action taken as the result of their work. 
+Consider personal security, mental health and resilience
+	
+▄You can prepare yourself to better manage critical reactions to your work. 
+•	 Establish strong data and cybersecurity practices early in your career (see Annex for 
+a sample of resources). Where possible, talk to more experienced colleagues to learn 
+their best practices.
+•	 Use social media thoughtfully. Allow yourself time away and deploy blocking as 
+needed. Be aware that Chinese authorities or their proxies may approach you through 
+such accounts. (In some cases, authorities may also try to reach you via your personal 
+phone number or email). 
+
+| 14
+MERICS Report | October 2026
+Mentorship and community-building are key
+Mentorship and community-building are critical to ensuring that up-and-coming 
+researchers have the means, know-how, and support to conduct safe, high-quality 
+work—and to prevent potential risks from driving them away from the field. 
+	
+▄Proactively inform junior practitioners about potential risks from day one. Don’t 
+assume they already know, even if they are Chinese nationals.
+	
+▄Help younger researchers develop risk mitigation plans, procedures, and skills 
+that will support their resilience in the face of future challenges. 
+	
+▄Help junior practitioners develop their own networks of fellow practitioners.
+	
+▄Build a community based on shared work challenges, rather than solely based 
+on work topics. For example, exchange best practices and documentation with 
+­practitioners working in other authoritarian environments.
+	
+▄Be generous but cautious when making introductions and sharing information. 
+Seek consent and consider the potential impact of security breaches.
+	
+▄Even if you experience no issues with your work, have empathy for others who 
+have come under scrutiny or pressure from Chinese authorities.
+
+| 15
+MERICS Report | October 2026
+Kapitelüberschrift ipsum dolor
+Working with counterparts based in China 
+requires a case-by-case approach
+
+| 16
+MERICS Report | October 2026
+Working with counterparts based in China 
+requires a case-by-case approach
+Working with Chinese counterparts often entails murky or ambiguous safety or ethical 
+­s­ituations. To avoid endangering individual or institutional counterparts based in China, 
+precise, China-specific guidelines are essential for the following cases:
+	
+▄Institutions with formal exchange or research arrangements with Chinese counterparts
+	
+▄Institutions with occasional exchanges or research projects that involve Chinese 
+­institutions or individual researchers, regardless of the subject matter
+	
+▄Individuals involved in the above exchanges or research projects
+RECOMMENDATIONS FOR INSTITUTIONS
+Establish procedures for employees and their counterparts
+	
+▄Institutions have a duty of care towards their employees’ counterparts in China. Under-
+stand that guidelines and protocols developed in different contexts may be harmful in 
+the China context. Assess whether your policies require your employees to take steps 
+that are either impracticable or actively harmful to interlocutors in China and consid-
+er updating them (See Section 1 for suggested changes to institutional ethics require-
+ments).
+	
+▄When they are working outside China, provide private, secure spaces for your employees 
+to conduct interviews with Chinese counterparts.
+	
+▄Develop specific policies for data transfer/sharing with China-based counterparts. Spe-
+cifically, provide guidance on how and where to store data, with an eye to retaining 
+copies and access even if the partnership ends or access to storage in China is cut off.
+Manage collaboration requests and exchanges 
+	
+▄Review proposed participants’ backgrounds, including their institutional affiliations 
+and the topics on which they have previously worked. At the same time, do not pre-emp-
+tively exclude participants solely based on nationality or affiliation with the Chinese 
+Communist Party. Make decisions on a case-by-case basis.
+	
+▄Ensure you actively shape the agenda and exchange format (smaller group sizes tend to 
+enable more open, unscripted dialogue). 
+	
+▄Provide non-China-focused staff and junior researchers with relevant background 
+knowledge on China’s political and education system and (where applicable) institu-
+tional guidance for contact with Chinese counterparts, particularly with Chinese govern-
+ment officials and institutions. 
+	
+▄Review joint statements, memoranda of understanding, and other agreements to ­ensure 
+they do not contain language and expectations that conflict with your institution’s 
+­mission, principles, and interests.
+
+17 | MERICS Report | October 2026
+RECOMMENDATIONS FOR INDIVIDUALS
+	
+▄Practitioners have a duty of care towards their China-based counterparts, particularly 
+current or former Chinese passport holders
