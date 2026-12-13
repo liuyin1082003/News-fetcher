@@ -13,6 +13,10 @@
     { "name": "Lowy Institute", "url": "https://www.lowyinstitute.org/the-interpreter/rss", "type": "thinktank", "country": "澳大利亚", "china_focused": false },
     { "name": "PIIE", "url": "https://www.piie.com/rss/update.xml", "type": "thinktank", "country": "美国", "china_focused": false },
     { "name": "Rhodium Group", "url": "https://rhg.com/feed/", "type": "thinktank", "country": "美国", "china_focused": false },
-    { "name": "The Diplomat", "url": "https://thediplomat.com/feed/", "type": "media", "country": "日本", "china_focused": false }
+    { "name": "The Diplomat", "url": "https://thediplomat.com/feed/", "type": "media", "country": "日本", "china_focused": false },
+    { "name": "SCMP China", "url": "https://www.scmp.com/rss/4/feed/", "type": "media", "country": "香港", "china_focused": true },
+    { "name": "SCMP Politics", "url": "https://www.scmp.com/rss/323046/feed/", "type": "media", "country": "香港", "china_focused": true },
+    { "name": "Reuters China", "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/world/china&ceid=US:en&hl=en-US&gl=US", "type": "media", "country": "英国", "china_focused": true },
+    { "name": "Bloomberg China", "url": "https://news.google.com/rss/search?q=when:7d+site:bloomberg.com+china&ceid=US:en&hl=en-US&gl=US", "type": "media", "country": "美国", "china_focused": true }
   ]
 }
