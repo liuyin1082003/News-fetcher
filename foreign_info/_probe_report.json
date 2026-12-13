@@ -1,17 +1,23 @@
 {
-  "generated": "2026-12-13T13:11:28.210429",
-  "total_sources": 10,
-  "ok_sources": 10,
-  "total_items": 95,
+  "generated": "2026-12-13T14:26:20.878645",
+  "total_sources": 14,
+  "ok_sources": 14,
+  "total_items": 215,
   "results": {
+    "Pekingnology": {
+      "url": "https://www.pekingnology.com/feed",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
     "MacroPolo": {
       "url": "https://macropolo.org/feed/",
       "ok": true,
       "count": 10,
       "error": null
     },
-    "Pekingnology": {
-      "url": "https://www.pekingnology.com/feed",
+    "Sinocism": {
+      "url": "https://www.sinocism.com/feed",
       "ok": true,
       "count": 20,
       "error": null
@@ -22,14 +28,14 @@
       "count": 4,
       "error": null
     },
-    "Sinocism": {
-      "url": "https://www.sinocism.com/feed",
-      "ok": true,
-      "count": 20,
-      "error": null
-    },
     "PIIE": {
       "url": "https://www.piie.com/rss/update.xml",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    "Rhodium Group": {
+      "url": "https://rhg.com/feed/",
       "ok": true,
       "count": 2,
       "error": null
@@ -40,16 +46,28 @@
       "count": 11,
       "error": null
     },
-    "Rhodium Group": {
-      "url": "https://rhg.com/feed/",
-      "ok": true,
-      "count": 2,
-      "error": null
-    },
     "Lowy Institute": {
       "url": "https://www.lowyinstitute.org/the-interpreter/rss",
       "ok": true,
       "count": 6,
+      "error": null
+    },
+    "SCMP Politics": {
+      "url": "https://www.scmp.com/rss/323046/feed/",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    "SCMP China": {
+      "url": "https://www.scmp.com/rss/4/feed/",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    "Reuters China": {
+      "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/world/china&ceid=US:en&hl=en-US&gl=US",
+      "ok": true,
+      "count": 30,
       "error": null
     },
     "Brookings China": {
@@ -62,6 +80,12 @@
       "url": "https://merics.org/en/rss",
       "ok": true,
       "count": 20,
+      "error": null
+    },
+    "Bloomberg China": {
+      "url": "https://news.google.com/rss/search?q=when:7d+site:bloomberg.com+china&ceid=US:en&hl=en-US&gl=US",
+      "ok": true,
+      "count": 30,
       "error": null
     }
   }
