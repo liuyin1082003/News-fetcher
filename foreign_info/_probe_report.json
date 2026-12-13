@@ -1,23 +1,11 @@
 {
-  "generated": "2026-12-13T12:50:36.923282",
-  "total_sources": 15,
-  "ok_sources": 9,
-  "total_items": 160,
+  "generated": "2026-12-13T12:59:24.781940",
+  "total_sources": 10,
+  "ok_sources": 10,
+  "total_items": 95,
   "results": {
-    "ChinaTalk": {
-      "url": "https://chinatalk.substack.com/feed",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    "Little Red Blog": {
-      "url": "https://littleredblog.substack.com/feed",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
-    },
-    "CSIS": {
-      "url": "https://www.csis.org/rss.xml",
+    "MacroPolo": {
+      "url": "https://macropolo.org/feed/",
       "ok": true,
       "count": 10,
       "error": null
@@ -28,46 +16,22 @@
       "count": 20,
       "error": null
     },
-    "Atlantic Council": {
-      "url": "https://www.atlanticcouncil.org/feed/",
-      "ok": true,
-      "count": 30,
-      "error": null
-    },
     "Sinocism": {
       "url": "https://www.sinocism.com/feed",
       "ok": true,
       "count": 20,
       "error": null
     },
-    "MERICS": {
-      "url": "https://merics.org/en/rss.xml",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    "Lowy Institute": {
-      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
+    "Atlantic Council": {
+      "url": "https://www.atlanticcouncil.org/feed/",
       "ok": true,
-      "count": 30,
+      "count": 4,
       "error": null
     },
     "PIIE": {
-      "url": "https://www.piie.com/rss",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    "Rhodium Group": {
-      "url": "https://rhg.com/feed/",
+      "url": "https://www.piie.com/rss/update.xml",
       "ok": true,
-      "count": 10,
-      "error": null
-    },
-    "MacroPolo": {
-      "url": "https://macropolo.org/feed/",
-      "ok": true,
-      "count": 10,
+      "count": 2,
       "error": null
     },
     "Brookings China": {
@@ -76,23 +40,29 @@
       "count": 0,
       "error": null
     },
+    "Lowy Institute": {
+      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
+      "ok": true,
+      "count": 6,
+      "error": null
+    },
+    "Rhodium Group": {
+      "url": "https://rhg.com/feed/",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
     "The Diplomat": {
       "url": "https://thediplomat.com/feed/",
       "ok": true,
-      "count": 30,
+      "count": 11,
       "error": null
     },
-    "ChinaFile": {
-      "url": "https://www.chinafile.com/rss",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 404: Not Found"
-    },
-    "CFR Asia Unbound": {
-      "url": "https://www.cfr.org/blog/asia-unbound/rss",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 404: Not Found"
+    "MERICS": {
+      "url": "https://merics.org/en/rss",
+      "ok": true,
+      "count": 20,
+      "error": null
     }
   }
 }
