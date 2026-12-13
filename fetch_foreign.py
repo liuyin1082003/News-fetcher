@@ -41,6 +41,28 @@ DEFAULT_CONFIG = os.path.join(SCRIPT_DIR, "foreign_sources.json")
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 
+CHINA_KEYWORDS = [
+    "china", "chinese", "beijing", "shanghai", "xi jinping",
+    "taiwan", "hong kong", "hongkong", "xinjiang", "uyghur", "uighur", "tibet",
+    "south china sea", "belt and road", "macau", "macao",
+    "huawei", "tiktok", "bytedance", "wechat", "ccp", "communist party",
+    "pla", "people's liberation army", "renminbi", "yuan",
+    "us-china", "china-us", "china-russia", "china-eu",
+]
+
+
+def _match_keyword(text, keyword):
+    """短词用词边界匹配，长词用子串匹配，避免 pla 误伤 platform 等"""
+    if len(keyword) <= 3:
+        return bool(re.search(r"\b" + re.escape(keyword) + r"\b", text))
+    return keyword in text
+
+
+def is_china_related(text):
+    """判断标题+摘要是否涉华"""
+    t = text.lower()
+    return any(_match_keyword(t, kw) for kw in CHINA_KEYWORDS)
+
 
 def clean_html(text):
     """去除 HTML 标签，压缩空白"""
@@ -71,7 +93,7 @@ def cleanup_old_files(days=60):
         print(f"清理 {removed} 个超过 {days} 天的旧文件", file=sys.stderr)
 
 
-def fetch_feed(name, url, days=2):
+def fetch_feed(name, url, days=2, china_focused=False):
     """抓取单个源。返回 (name, url, ok, items, error)"""
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -98,6 +120,10 @@ def fetch_feed(name, url, days=2):
             summary = clean_html(entry.get("summary") or entry.get("description") or "")[:800]
 
             if not title:
+                continue
+
+            # 非中国专属源，按涉华关键词过滤
+            if not china_focused and not is_china_related(title + " " + summary):
                 continue
 
             items.append({
@@ -131,7 +157,7 @@ def main():
     results = {}
     all_items = []
     with ThreadPoolExecutor(max_workers=5) as ex:
-        futures = {ex.submit(fetch_feed, s["name"], s["url"], args.days): s for s in sources}
+        futures = {ex.submit(fetch_feed, s["name"], s["url"], args.days, s.get("china_focused", False)): s for s in sources}
         for fut in as_completed(futures):
             name, url, ok, items, err = fut.result()
             results[name] = {"url": url, "ok": ok, "count": len(items), "error": err}
