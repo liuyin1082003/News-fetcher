@@ -1,7 +1,7 @@
 {
   "_说明": "国外涉华深度信息源。china_focused=true 表示该源全是中国内容无需过滤；false 表示通用源需按涉华关键词过滤。",
   "_维护": "可直接编辑增删源。type: newsletter/thinktank/media",
-  "_版本": "1.1",
+  "_版本": "1.2",
 
   "sources": [
     { "name": "Sinocism", "url": "https://www.sinocism.com/feed", "type": "newsletter", "country": "美国", "china_focused": true },
@@ -17,6 +17,7 @@
     { "name": "SCMP China", "url": "https://www.scmp.com/rss/4/feed/", "type": "media", "country": "香港", "china_focused": true },
     { "name": "SCMP Politics", "url": "https://www.scmp.com/rss/323046/feed/", "type": "media", "country": "香港", "china_focused": true },
     { "name": "Reuters China", "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/world/china&ceid=US:en&hl=en-US&gl=US", "type": "media", "country": "英国", "china_focused": true },
-    { "name": "Bloomberg China", "url": "https://news.google.com/rss/search?q=when:7d+site:bloomberg.com+china&ceid=US:en&hl=en-US&gl=US", "type": "media", "country": "美国", "china_focused": true }
+    { "name": "Bloomberg China", "url": "https://news.google.com/rss/search?q=when:7d+site:bloomberg.com+china&ceid=US:en&hl=en-US&gl=US", "type": "media", "country": "美国", "china_focused": true },
+    { "name": "Caixin Global", "url": "https://news.google.com/rss/search?q=when:7d+site:caixinglobal.com&ceid=US:en&hl=en-US&gl=US", "type": "media", "country": "中国·海外", "china_focused": true }
   ]
 }
