@@ -24,6 +24,8 @@ import json
 import sys
 import os
 import re
+import time
+import threading
 import urllib.request
 from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -93,8 +95,23 @@ def cleanup_old_files(days=60):
         print(f"清理 {removed} 个超过 {days} 天的旧文件", file=sys.stderr)
 
 
+# Google News 源串行化：news.google.com 对同一 IP 并发请求会返回 429，
+# 加锁 + 间隔，确保同一时刻只有一个 Google News 请求，其余源仍并发。
+_GN_LOCK = threading.Lock()
+_GN_DELAY = 2.0
+
+
 def fetch_feed(name, url, days=2, china_focused=False):
     """抓取单个源。返回 (name, url, ok, items, error)"""
+    if "news.google.com" in url:
+        with _GN_LOCK:
+            time.sleep(_GN_DELAY)
+            return _do_fetch(name, url, days, china_focused)
+    return _do_fetch(name, url, days, china_focused)
+
+
+def _do_fetch(name, url, days, china_focused):
+    """实际抓取逻辑（由 fetch_feed 调度，Google News 源已串行化）"""
     try:
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=25) as resp:
