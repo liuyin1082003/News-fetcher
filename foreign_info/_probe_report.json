@@ -1,9 +1,15 @@
 {
-  "generated": "2026-12-14T07:03:07.307754",
-  "total_sources": 14,
+  "generated": "2026-12-14T14:00:00.726983",
+  "total_sources": 15,
   "ok_sources": 14,
-  "total_items": 217,
+  "total_items": 213,
   "results": {
+    "Pekingnology": {
+      "url": "https://www.pekingnology.com/feed",
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
     "MacroPolo": {
       "url": "https://macropolo.org/feed/",
       "ok": true,
@@ -16,10 +22,10 @@
       "count": 20,
       "error": null
     },
-    "Pekingnology": {
-      "url": "https://www.pekingnology.com/feed",
+    "Atlantic Council": {
+      "url": "https://www.atlanticcouncil.org/feed/",
       "ok": true,
-      "count": 20,
+      "count": 3,
       "error": null
     },
     "PIIE": {
@@ -28,10 +34,16 @@
       "count": 2,
       "error": null
     },
-    "Atlantic Council": {
-      "url": "https://www.atlanticcouncil.org/feed/",
+    "Lowy Institute": {
+      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
       "ok": true,
-      "count": 4,
+      "count": 7,
+      "error": null
+    },
+    "The Diplomat": {
+      "url": "https://thediplomat.com/feed/",
+      "ok": true,
+      "count": 9,
       "error": null
     },
     "Rhodium Group": {
@@ -40,26 +52,14 @@
       "count": 2,
       "error": null
     },
-    "The Diplomat": {
-      "url": "https://thediplomat.com/feed/",
-      "ok": true,
-      "count": 12,
-      "error": null
-    },
-    "Lowy Institute": {
-      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
-      "ok": true,
-      "count": 7,
-      "error": null
-    },
-    "MERICS": {
-      "url": "https://merics.org/en/rss",
-      "ok": true,
-      "count": 20,
-      "error": null
-    },
     "SCMP China": {
       "url": "https://www.scmp.com/rss/4/feed/",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    "Reuters China": {
+      "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/world/china&ceid=US:en&hl=en-US&gl=US",
       "ok": true,
       "count": 30,
       "error": null
@@ -70,22 +70,28 @@
       "count": 30,
       "error": null
     },
+    "Bloomberg China": {
+      "url": "https://news.google.com/rss/search?q=when:7d+site:bloomberg.com+china&ceid=US:en&hl=en-US&gl=US",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    "Caixin Global": {
+      "url": "https://news.google.com/rss/search?q=when:7d+site:caixinglobal.com&ceid=US:en&hl=en-US&gl=US",
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
     "Brookings China": {
       "url": "https://www.brookings.edu/topic/china/feed/",
       "ok": true,
       "count": 0,
       "error": null
     },
-    "Reuters China": {
-      "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/world/china&ceid=US:en&hl=en-US&gl=US",
+    "MERICS": {
+      "url": "https://merics.org/en/rss",
       "ok": true,
-      "count": 30,
-      "error": null
-    },
-    "Bloomberg China": {
-      "url": "https://news.google.com/rss/search?q=when:7d+site:bloomberg.com+china&ceid=US:en&hl=en-US&gl=US",
-      "ok": true,
-      "count": 30,
+      "count": 20,
       "error": null
     }
   }
