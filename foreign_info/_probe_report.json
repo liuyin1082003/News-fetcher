@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-17T21:11:40.021756",
+  "generated": "2026-12-18T21:08:47.153149",
   "total_sources": 15,
   "ok_sources": 15,
-  "total_items": 242,
+  "total_items": 255,
   "results": {
-    "Pekingnology": {
-      "url": "https://www.pekingnology.com/feed",
-      "ok": true,
-      "count": 20,
-      "error": null
-    },
     "MacroPolo": {
       "url": "https://macropolo.org/feed/",
       "ok": true,
       "count": 10,
+      "error": null
+    },
+    "Pekingnology": {
+      "url": "https://www.pekingnology.com/feed",
+      "ok": true,
+      "count": 20,
       "error": null
     },
     "Sinocism": {
@@ -22,10 +22,10 @@
       "count": 20,
       "error": null
     },
-    "Atlantic Council": {
-      "url": "https://www.atlanticcouncil.org/feed/",
+    "Lowy Institute": {
+      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
       "ok": true,
-      "count": 2,
+      "count": 9,
       "error": null
     },
     "PIIE": {
@@ -34,22 +34,28 @@
       "count": 2,
       "error": null
     },
-    "The Diplomat": {
-      "url": "https://thediplomat.com/feed/",
-      "ok": true,
-      "count": 8,
-      "error": null
-    },
-    "Lowy Institute": {
-      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
-      "ok": true,
-      "count": 8,
-      "error": null
-    },
     "Rhodium Group": {
       "url": "https://rhg.com/feed/",
       "ok": true,
       "count": 2,
+      "error": null
+    },
+    "The Diplomat": {
+      "url": "https://thediplomat.com/feed/",
+      "ok": true,
+      "count": 13,
+      "error": null
+    },
+    "Brookings China": {
+      "url": "https://www.brookings.edu/topic/china/feed/",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    "SCMP Politics": {
+      "url": "https://www.scmp.com/rss/323046/feed/",
+      "ok": true,
+      "count": 30,
       "error": null
     },
     "SCMP China": {
@@ -62,18 +68,6 @@
       "url": "https://merics.org/en/rss",
       "ok": true,
       "count": 20,
-      "error": null
-    },
-    "SCMP Politics": {
-      "url": "https://www.scmp.com/rss/323046/feed/",
-      "ok": true,
-      "count": 30,
-      "error": null
-    },
-    "Brookings China": {
-      "url": "https://www.brookings.edu/topic/china/feed/",
-      "ok": true,
-      "count": 0,
       "error": null
     },
     "Reuters China": {
@@ -92,6 +86,12 @@
       "url": "https://news.google.com/rss/search?q=when:7d+site:caixinglobal.com&ceid=US:en&hl=en-US&gl=US",
       "ok": true,
       "count": 30,
+      "error": null
+    },
+    "Atlantic Council": {
+      "url": "https://www.atlanticcouncil.org/feed/",
+      "ok": true,
+      "count": 9,
       "error": null
     }
   }
