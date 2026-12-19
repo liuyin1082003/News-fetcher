@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-18T21:08:47.153149",
+  "generated": "2026-12-19T20:15:25.058223",
   "total_sources": 15,
   "ok_sources": 15,
-  "total_items": 255,
+  "total_items": 251,
   "results": {
-    "MacroPolo": {
-      "url": "https://macropolo.org/feed/",
-      "ok": true,
-      "count": 10,
-      "error": null
-    },
     "Pekingnology": {
       "url": "https://www.pekingnology.com/feed",
       "ok": true,
       "count": 20,
+      "error": null
+    },
+    "MacroPolo": {
+      "url": "https://macropolo.org/feed/",
+      "ok": true,
+      "count": 10,
       "error": null
     },
     "Sinocism": {
@@ -22,10 +22,10 @@
       "count": 20,
       "error": null
     },
-    "Lowy Institute": {
-      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
+    "Atlantic Council": {
+      "url": "https://www.atlanticcouncil.org/feed/",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "PIIE": {
@@ -40,16 +40,22 @@
       "count": 2,
       "error": null
     },
+    "Lowy Institute": {
+      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
+      "ok": true,
+      "count": 9,
+      "error": null
+    },
     "The Diplomat": {
       "url": "https://thediplomat.com/feed/",
       "ok": true,
-      "count": 13,
+      "count": 10,
       "error": null
     },
-    "Brookings China": {
-      "url": "https://www.brookings.edu/topic/china/feed/",
+    "MERICS": {
+      "url": "https://merics.org/en/rss",
       "ok": true,
-      "count": 0,
+      "count": 20,
       "error": null
     },
     "SCMP Politics": {
@@ -64,10 +70,10 @@
       "count": 30,
       "error": null
     },
-    "MERICS": {
-      "url": "https://merics.org/en/rss",
+    "Brookings China": {
+      "url": "https://www.brookings.edu/topic/china/feed/",
       "ok": true,
-      "count": 20,
+      "count": 0,
       "error": null
     },
     "Reuters China": {
@@ -86,12 +92,6 @@
       "url": "https://news.google.com/rss/search?q=when:7d+site:caixinglobal.com&ceid=US:en&hl=en-US&gl=US",
       "ok": true,
       "count": 30,
-      "error": null
-    },
-    "Atlantic Council": {
-      "url": "https://www.atlanticcouncil.org/feed/",
-      "ok": true,
-      "count": 9,
       "error": null
     }
   }
