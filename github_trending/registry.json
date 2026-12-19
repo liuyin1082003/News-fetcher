@@ -1,0 +1,630 @@
+{
+ "updated": "2026-12-19",
+ "repos": {
+  "google/GNM": {
+   "url": "https://github.com/google/GNM",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 2393
+   },
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars_today_max": 329,
+   "last_seen": "2026-12-19"
+  },
+  "Leonxlnx/cinetic": {
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 4676
+   },
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars_today_max": 1319,
+   "last_seen": "2026-12-19"
+  },
+  "sickn33/agentic-awesome-skills": {
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 51843
+   },
+   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars_today_max": 83,
+   "last_seen": "2026-12-19"
+  },
+  "HiveForensics-AI/knolo-core": {
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 302
+   },
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "lang": "JavaScript",
+   "stars_today_max": 12,
+   "last_seen": "2026-12-19"
+  },
+  "mattpocock/skills": {
+   "url": "https://github.com/mattpocock/skills",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 352628
+   },
+   "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+   "lang": "Shell",
+   "stars_today_max": 1170,
+   "last_seen": "2026-12-19"
+  },
+  "commaai/openpilot": {
+   "url": "https://github.com/commaai/openpilot",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 66014
+   },
+   "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+   "lang": "Python",
+   "stars_today_max": 383,
+   "last_seen": "2026-12-19"
+  },
+  "fastrepl/anarlog": {
+   "url": "https://github.com/fastrepl/anarlog",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 10845
+   },
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars_today_max": 598,
+   "last_seen": "2026-12-19"
+  },
+  "NVIDIA/physicsnemo": {
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 3968
+   },
+   "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+   "lang": "Python",
+   "stars_today_max": 305,
+   "last_seen": "2026-12-19"
+  },
+  "antirez/ds4": {
+   "url": "https://github.com/antirez/ds4",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 24764
+   },
+   "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+   "lang": "C",
+   "stars_today_max": 75,
+   "last_seen": "2026-12-19"
+  },
+  "0x4m4/hexstrike-ai": {
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 15442
+   },
+   "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+   "lang": "Python",
+   "stars_today_max": 654,
+   "last_seen": "2026-12-19"
+  },
+  "seemoo-lab/openhaystack": {
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 14752
+   },
+   "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+   "lang": "Swift",
+   "stars_today_max": 245,
+   "last_seen": "2026-12-19"
+  },
+  "immich-app/immich": {
+   "url": "https://github.com/immich-app/immich",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 121979
+   },
+   "desc": "High performance self-hosted photo and video management solution.",
+   "lang": "TypeScript",
+   "stars_today_max": 197,
+   "last_seen": "2026-12-19"
+  },
+  "google-gemini/gemini-skills": {
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 6834
+   },
+   "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+   "lang": "Python",
+   "stars_today_max": 464,
+   "last_seen": "2026-12-19"
+  },
+  "HKUDS/Vibe-Trading": {
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-19": 40361
+   },
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars_today_max": 62,
+   "last_seen": "2026-12-19"
+  },
+  "walidboulanouar/freefall": {
+   "url": "https://github.com/walidboulanouar/freefall",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 32437
+   },
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "anthropics/rattle": {
+   "url": "https://github.com/anthropics/rattle",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 16267
+   },
+   "lang": "Rust",
+   "last_seen": "2026-12-19"
+  },
+  "saadkamal/opensky": {
+   "url": "https://github.com/saadkamal/opensky",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 5976
+   },
+   "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "lang": "JavaScript",
+   "last_seen": "2026-12-19"
+  },
+  "jonathanmuller/NoModem": {
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 3865
+   },
+   "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "lang": "C",
+   "last_seen": "2026-12-19"
+  },
+  "lymvista/DeskDive": {
+   "url": "https://github.com/lymvista/DeskDive",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 3754
+   },
+   "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "lang": "Rust",
+   "last_seen": "2026-12-19"
+  },
+  "azakhary/humanoit": {
+   "url": "https://github.com/azakhary/humanoit",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 3395
+   },
+   "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "lang": "JavaScript",
+   "last_seen": "2026-12-19"
+  },
+  "SirilLM/siri-llm": {
+   "url": "https://github.com/SirilLM/siri-llm",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 2184
+   },
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "lang": "JavaScript",
+   "last_seen": "2026-12-19"
+  },
+  "nexu-io/opentv": {
+   "url": "https://github.com/nexu-io/opentv",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 1562
+   },
+   "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+   "lang": "TypeScript",
+   "last_seen": "2026-12-19"
+  },
+  "stefaniaeth2/uncensored-ai-photo-video-generator": {
+   "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 1379
+   },
+   "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+   "last_seen": "2026-12-19"
+  },
+  "cayden970207/nb3-pixel-character-craft": {
+   "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 1230
+   },
+   "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "51bodila/101-percent-of-astra-6.3": {
+   "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 1190
+   },
+   "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+   "lang": "PowerShell",
+   "last_seen": "2026-12-19"
+  },
+  "yushu-ing/MacOverseas": {
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 1047
+   },
+   "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+   "lang": "Swift",
+   "last_seen": "2026-12-19"
+  },
+  "IA-pour-adultes/ai-best-video-tool": {
+   "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 997
+   },
+   "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+   "last_seen": "2026-12-19"
+  },
+  "MURAD135/AgeBloom": {
+   "url": "https://github.com/MURAD135/AgeBloom",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 956
+   },
+   "desc": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+   "lang": "HTML",
+   "last_seen": "2026-12-19"
+  },
+  "TiElixir/blender-anything": {
+   "url": "https://github.com/TiElixir/blender-anything",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 948
+   },
+   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "web-casa/divemakeup": {
+   "url": "https://github.com/web-casa/divemakeup",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 931
+   },
+   "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "lang": "Go",
+   "last_seen": "2026-12-19"
+  },
+  "xzx34/PaperDraw": {
+   "url": "https://github.com/xzx34/PaperDraw",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 928
+   },
+   "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "vanwayplus/open_solved_jepa": {
+   "url": "https://github.com/vanwayplus/open_solved_jepa",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 866
+   },
+   "desc": "Open 'Solved JEPA'",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "huizhi-ai/AI-IAM": {
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 812
+   },
+   "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "lang": "Java",
+   "last_seen": "2026-12-19"
+  },
+  "naklecha/caramel-2": {
+   "url": "https://github.com/naklecha/caramel-2",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 776
+   },
+   "desc": "Caramel-2, a voice model that runs on your MacBook",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "IdentityCop/car-negotiation-skill": {
+   "url": "https://github.com/IdentityCop/car-negotiation-skill",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 765
+   },
+   "last_seen": "2026-12-19"
+  },
+  "ds-kimi/keytremor": {
+   "url": "https://github.com/ds-kimi/keytremor",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 741
+   },
+   "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "xuliang2024/lowb": {
+   "url": "https://github.com/xuliang2024/lowb",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 690
+   },
+   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "lang": "TypeScript",
+   "last_seen": "2026-12-19"
+  },
+  "jd-opensource/AnyDive": {
+   "url": "https://github.com/jd-opensource/AnyDive",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 647
+   },
+   "desc": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "A7s-AI/a7s-builder": {
+   "url": "https://github.com/A7s-AI/a7s-builder",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 641
+   },
+   "desc": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+   "lang": "TypeScript",
+   "last_seen": "2026-12-19"
+  },
+  "facebookincubator/origami-oss": {
+   "url": "https://github.com/facebookincubator/origami-oss",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 586
+   },
+   "desc": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+   "lang": "Objective-C++",
+   "last_seen": "2026-12-19"
+  },
+  "bharinosha/portfolio-analysis": {
+   "url": "https://github.com/bharinosha/portfolio-analysis",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 580
+   },
+   "desc": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+   "lang": "Python",
+   "last_seen": "2026-12-19"
+  },
+  "icodehq/icode-dive": {
+   "url": "https://github.com/icodehq/icode-dive",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 563
+   },
+   "desc": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+   "lang": "Go",
+   "last_seen": "2026-12-19"
+  },
+  "fundotinc/joyride": {
+   "url": "https://github.com/fundotinc/joyride",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 537
+   },
+   "desc": "Skydive foreground prototype for stock Android",
+   "lang": "Kotlin",
+   "last_seen": "2026-12-19"
+  },
+  "crispens/fanqiecli": {
+   "url": "https://github.com/crispens/fanqiecli",
+   "first_seen": "2026-12-19",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-19": 516
+   },
+   "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+   "lang": "Shell",
+   "last_seen": "2026-12-19"
+  }
+ }
+}

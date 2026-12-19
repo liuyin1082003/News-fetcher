@@ -1,0 +1,43 @@
+name: GitHub 热门项目抓取
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'fetch_github_trending.py'
+      - '.github/workflows/github-trending.yml'
+  schedule:
+    # 北京时间 07:40（UTC 23:40）每日一跑
+    - cron: '40 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 安装依赖
+        run: pip install requests
+
+      - name: 抓取 GitHub 热门项目
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python fetch_github_trending.py
+
+      - name: 提交结果到仓库
+        run: |
+          git config user.name "GitHub Trending Bot"
+          git config user.email "bot@github.com"
+          git add github_trending/
+          git diff --staged --quiet || git commit -m "🔥 $(TZ='Asia/Shanghai' date +%Y-%m-%d) GitHub 热门更新"
+          git push
