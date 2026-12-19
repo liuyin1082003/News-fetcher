@@ -9,7 +9,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 2393
+    "2026-12-19": 2391
    },
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "lang": "Python",
@@ -24,7 +24,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 4676
+    "2026-12-19": 4674
    },
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
@@ -39,7 +39,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 51843
+    "2026-12-19": 51841
    },
    "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
@@ -54,7 +54,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 302
+    "2026-12-19": 301
    },
    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "lang": "JavaScript",
@@ -84,7 +84,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 66014
+    "2026-12-19": 66013
    },
    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "lang": "Python",
@@ -114,7 +114,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 3968
+    "2026-12-19": 3966
    },
    "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "lang": "Python",
@@ -144,7 +144,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 15442
+    "2026-12-19": 15439
    },
    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
    "lang": "Python",
@@ -189,7 +189,7 @@
     "trending"
    ],
    "stars_history": {
-    "2026-12-19": 6834
+    "2026-12-19": 6833
    },
    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
    "lang": "Python",
@@ -219,7 +219,7 @@
     "rising"
    ],
    "stars_history": {
-    "2026-12-19": 32437
+    "2026-12-19": 32438
    },
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "lang": "Python",
@@ -233,7 +233,7 @@
     "rising"
    ],
    "stars_history": {
-    "2026-12-19": 16267
+    "2026-12-19": 16276
    },
    "lang": "Rust",
    "last_seen": "2026-12-19"
@@ -246,7 +246,7 @@
     "rising"
    ],
    "stars_history": {
-    "2026-12-19": 5976
+    "2026-12-19": 5978
    },
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "lang": "JavaScript",
@@ -357,7 +357,7 @@
     "rising"
    ],
    "stars_history": {
-    "2026-12-19": 1190
+    "2026-12-19": 1191
    },
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "lang": "PowerShell",

@@ -1,13 +1,13 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19 21:10:27",
+ "generated_at": "2026-12-19 21:11:12",
  "trending": [
   {
    "repo": "google/GNM",
    "url": "https://github.com/google/GNM",
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "lang": "Python",
-   "stars": 2393,
+   "stars": 2391,
    "forks": 256,
    "stars_today": 329
   },
@@ -16,7 +16,7 @@
    "url": "https://github.com/Leonxlnx/cinetic",
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars": 4676,
+   "stars": 4674,
    "forks": 305,
    "stars_today": 1319
   },
@@ -25,7 +25,7 @@
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
-   "stars": 51843,
+   "stars": 51841,
    "forks": 7579,
    "stars_today": 83
   },
@@ -34,7 +34,7 @@
    "url": "https://github.com/HiveForensics-AI/knolo-core",
    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "lang": "JavaScript",
-   "stars": 302,
+   "stars": 301,
    "forks": 246,
    "stars_today": 12
   },
@@ -52,7 +52,7 @@
    "url": "https://github.com/commaai/openpilot",
    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "lang": "Python",
-   "stars": 66014,
+   "stars": 66013,
    "forks": 11628,
    "stars_today": 383
   },
@@ -70,7 +70,7 @@
    "url": "https://github.com/NVIDIA/physicsnemo",
    "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "lang": "Python",
-   "stars": 3968,
+   "stars": 3966,
    "forks": 903,
    "stars_today": 305
   },
@@ -88,7 +88,7 @@
    "url": "https://github.com/0x4m4/hexstrike-ai",
    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
    "lang": "Python",
-   "stars": 15442,
+   "stars": 15439,
    "forks": 3245,
    "stars_today": 654
   },
@@ -115,7 +115,7 @@
    "url": "https://github.com/google-gemini/gemini-skills",
    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
    "lang": "Python",
-   "stars": 6834,
+   "stars": 6833,
    "forks": 694,
    "stars_today": 464
   },
@@ -135,7 +135,7 @@
    "url": "https://github.com/walidboulanouar/freefall",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "lang": "Python",
-   "stars": 32437,
+   "stars": 32438,
    "forks": 5575,
    "created": "2026-12-15",
    "topics": [
@@ -151,7 +151,7 @@
    "url": "https://github.com/anthropics/rattle",
    "desc": "",
    "lang": "Rust",
-   "stars": 16267,
+   "stars": 16276,
    "forks": 1001,
    "created": "2026-12-17",
    "topics": []
@@ -161,7 +161,7 @@
    "url": "https://github.com/saadkamal/opensky",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "lang": "JavaScript",
-   "stars": 5976,
+   "stars": 5978,
    "forks": 838,
    "created": "2026-12-14",
    "topics": [
@@ -271,7 +271,7 @@
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "lang": "PowerShell",
-   "stars": 1190,
+   "stars": 1191,
    "forks": 54,
    "created": "2026-12-17",
    "topics": []
