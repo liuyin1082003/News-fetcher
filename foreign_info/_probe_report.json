@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:15:25.058223",
+  "generated": "2026-12-20T20:34:42.584404",
   "total_sources": 15,
   "ok_sources": 15,
   "total_items": 251,
@@ -10,16 +10,16 @@
       "count": 20,
       "error": null
     },
-    "MacroPolo": {
-      "url": "https://macropolo.org/feed/",
-      "ok": true,
-      "count": 10,
-      "error": null
-    },
     "Sinocism": {
       "url": "https://www.sinocism.com/feed",
       "ok": true,
       "count": 20,
+      "error": null
+    },
+    "MacroPolo": {
+      "url": "https://macropolo.org/feed/",
+      "ok": true,
+      "count": 10,
       "error": null
     },
     "Atlantic Council": {
@@ -58,10 +58,10 @@
       "count": 20,
       "error": null
     },
-    "SCMP Politics": {
-      "url": "https://www.scmp.com/rss/323046/feed/",
+    "Brookings China": {
+      "url": "https://www.brookings.edu/topic/china/feed/",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "error": null
     },
     "SCMP China": {
@@ -70,10 +70,10 @@
       "count": 30,
       "error": null
     },
-    "Brookings China": {
-      "url": "https://www.brookings.edu/topic/china/feed/",
+    "SCMP Politics": {
+      "url": "https://www.scmp.com/rss/323046/feed/",
       "ok": true,
-      "count": 0,
+      "count": 30,
       "error": null
     },
     "Reuters China": {
