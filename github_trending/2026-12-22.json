@@ -1,0 +1,529 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22 12:07:07",
+ "trending": [
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "lang": "Python",
+   "stars": 53576,
+   "forks": 7716,
+   "stars_today": 753
+  },
+  {
+   "repo": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "lang": "TypeScript",
+   "stars": 9195,
+   "forks": 589,
+   "stars_today": 1926
+  },
+  {
+   "repo": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "lang": "Python",
+   "stars": 6995,
+   "forks": 616,
+   "stars_today": 1839
+  },
+  {
+   "repo": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "desc": "The #1 Open Source Pentest Harness",
+   "lang": "TypeScript",
+   "stars": 4239,
+   "forks": 689,
+   "stars_today": 1134
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "lang": "Python",
+   "stars": 133393,
+   "forks": 14990,
+   "stars_today": 1640
+  },
+  {
+   "repo": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "lang": "Rust",
+   "stars": 12676,
+   "forks": 978,
+   "stars_today": 793
+  },
+  {
+   "repo": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "lang": "Python",
+   "stars": 41839,
+   "forks": 6709,
+   "stars_today": 311
+  },
+  {
+   "repo": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "desc": "the LLM vulnerability scanner",
+   "lang": "Python",
+   "stars": 12018,
+   "forks": 1838,
+   "stars_today": 678
+  },
+  {
+   "repo": "scenario-labs/skills",
+   "url": "https://github.com/scenario-labs/skills",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "lang": "Python",
+   "stars": 5777,
+   "forks": 545,
+   "stars_today": 115
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "lang": "JavaScript",
+   "stars": 326395,
+   "forks": 47663,
+   "stars_today": 616
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "lang": "Rust",
+   "stars": 23485,
+   "forks": 2763,
+   "stars_today": 442
+  },
+  {
+   "repo": "HuskerMinion/techo5",
+   "url": "https://github.com/HuskerMinion/techo5",
+   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "lang": "Go",
+   "stars": 1786,
+   "forks": 229,
+   "stars_today": 159
+  },
+  {
+   "repo": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+   "lang": "JavaScript",
+   "stars": 1240,
+   "forks": 369,
+   "stars_today": 471
+  },
+  {
+   "repo": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars": 11710,
+   "forks": 1269,
+   "stars_today": 396
+  },
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "lang": "Python",
+   "stars": 78255,
+   "forks": 60280,
+   "stars_today": 137
+  },
+  {
+   "repo": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "lang": "HTML",
+   "stars": 12582,
+   "forks": 1360,
+   "stars_today": 505
+  }
+ ],
+ "rising": [
+  {
+   "repo": "anthropics/rattle",
+   "url": "https://github.com/anthropics/rattle",
+   "desc": "",
+   "lang": "Rust",
+   "stars": 30056,
+   "forks": 2440,
+   "created": "2026-12-17",
+   "topics": []
+  },
+  {
+   "repo": "the-shop/mitnc",
+   "url": "https://github.com/the-shop/mitnc",
+   "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "lang": "",
+   "stars": 20031,
+   "forks": 527,
+   "created": "2026-12-19",
+   "topics": []
+  },
+  {
+   "repo": "jonathanmuller/NoModem",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+   "lang": "C",
+   "stars": 9743,
+   "forks": 1235,
+   "created": "2026-12-17",
+   "topics": []
+  },
+  {
+   "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "lang": "C++",
+   "stars": 2876,
+   "forks": 447,
+   "created": "2026-12-16",
+   "topics": []
+  },
+  {
+   "repo": "Bndrwe/bob",
+   "url": "https://github.com/Bndrwe/bob",
+   "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+   "lang": "Python",
+   "stars": 2862,
+   "forks": 250,
+   "created": "2026-12-18",
+   "topics": [
+    "3d",
+    "agents",
+    "ai-agents",
+    "cad",
+    "llm-tools"
+   ]
+  },
+  {
+   "repo": "SirilLM/siri-llm",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+   "lang": "JavaScript",
+   "stars": 2530,
+   "forks": 299,
+   "created": "2026-12-16",
+   "topics": []
+  },
+  {
+   "repo": "emberian/swarmholler",
+   "url": "https://github.com/emberian/swarmholler",
+   "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+   "lang": "Python",
+   "stars": 2314,
+   "forks": 256,
+   "created": "2026-12-16",
+   "topics": []
+  },
+  {
+   "repo": "julianpatrick73/Anime-AI-Image-Video-Generator",
+   "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+   "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+   "lang": "Python",
+   "stars": 2228,
+   "forks": 3,
+   "created": "2026-12-17",
+   "topics": [
+    "ai-futa-generator",
+    "ai-futanari-generator",
+    "ai-girl",
+    "ai-waifu",
+    "aigirl"
+   ]
+  },
+  {
+   "repo": "khanhduytran0/3uFPSync",
+   "url": "https://github.com/khanhduytran0/3uFPSync",
+   "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+   "lang": "Python",
+   "stars": 1991,
+   "forks": 337,
+   "created": "2026-12-19",
+   "topics": []
+  },
+  {
+   "repo": "TiElixir/blender-anything",
+   "url": "https://github.com/TiElixir/blender-anything",
+   "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "lang": "Python",
+   "stars": 1871,
+   "forks": 142,
+   "created": "2026-12-16",
+   "topics": [
+    "3d-reconstruction",
+    "agent-skills",
+    "blender",
+    "camera-tracking",
+    "claude-code"
+   ]
+  },
+  {
+   "repo": "Sudhendra/pretrain-index",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "lang": "TypeScript",
+   "stars": 1679,
+   "forks": 449,
+   "created": "2026-12-19",
+   "topics": [
+    "ai-agents",
+    "cloudflare-pages",
+    "foundation-models",
+    "knowledge-base",
+    "llm"
+   ]
+  },
+  {
+   "repo": "51bodila/101-percent-of-astra-6.3",
+   "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+   "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+   "lang": "PowerShell",
+   "stars": 1515,
+   "forks": 87,
+   "created": "2026-12-17",
+   "topics": []
+  },
+  {
+   "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+   "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+   "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+   "lang": "",
+   "stars": 1449,
+   "forks": 2,
+   "created": "2026-12-18",
+   "topics": [
+    "adult-api",
+    "ai-image-generator-free",
+    "chatbot",
+    "chatbot-development",
+    "chatbots"
+   ]
+  },
+  {
+   "repo": "erlansandi76/AI-Futa-Manhwa-Generator",
+   "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+   "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+   "lang": "Python",
+   "stars": 1304,
+   "forks": 0,
+   "created": "2026-12-17",
+   "topics": [
+    "9anime",
+    "ai-futa-generator",
+    "ai-futanari-generator",
+    "ai-generated-futa",
+    "ai-generator-tools"
+   ]
+  },
+  {
+   "repo": "yushu-ing/MacOverseas",
+   "url": "https://github.com/yushu-ing/MacOverseas",
+   "desc": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+   "lang": "Swift",
+   "stars": 1302,
+   "forks": 100,
+   "created": "2026-12-16",
+   "topics": [
+    "appkit",
+    "apple-intelligence",
+    "apple-maps",
+    "apple-news",
+    "apple-silicon"
+   ]
+  },
+  {
+   "repo": "arkanapatrick/AI-Waifu-Generator",
+   "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+   "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+   "lang": "Python",
+   "stars": 1298,
+   "forks": 1,
+   "created": "2026-12-17",
+   "topics": [
+    "adult-api",
+    "ai-animation-generator",
+    "ai-companion",
+    "ai-image-generator-free",
+    "anime-api"
+   ]
+  },
+  {
+   "repo": "web-casa/divemakeup",
+   "url": "https://github.com/web-casa/divemakeup",
+   "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "lang": "Go",
+   "stars": 1296,
+   "forks": 89,
+   "created": "2026-12-17",
+   "topics": [
+    "ai-agent",
+    "byok",
+    "computer-use",
+    "computer-use-agent",
+    "desktop-agent"
+   ]
+  },
+  {
+   "repo": "RitOnchain/opentick",
+   "url": "https://github.com/RitOnchain/opentick",
+   "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+   "lang": "HTML",
+   "stars": 1271,
+   "forks": 180,
+   "created": "2026-12-19",
+   "topics": [
+    "anthropic",
+    "rattle",
+    "self-hosted",
+    "tradingview-alternative"
+   ]
+  },
+  {
+   "repo": "xzx34/PaperDraw",
+   "url": "https://github.com/xzx34/PaperDraw",
+   "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+   "lang": "Python",
+   "stars": 1054,
+   "forks": 61,
+   "created": "2026-12-16",
+   "topics": []
+  },
+  {
+   "repo": "soci-art/3uFPSync-iOS",
+   "url": "https://github.com/soci-art/3uFPSync-iOS",
+   "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+   "lang": "Swift",
+   "stars": 897,
+   "forks": 104,
+   "created": "2026-12-19",
+   "topics": []
+  },
+  {
+   "repo": "xuliang2024/lowb",
+   "url": "https://github.com/xuliang2024/lowb",
+   "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+   "lang": "TypeScript",
+   "stars": 891,
+   "forks": 105,
+   "created": "2026-12-16",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-pricing",
+    "ai-subscription",
+    "api-relay"
+   ]
+  },
+  {
+   "repo": "huizhi-ai/AI-IAM",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "lang": "Java",
+   "stars": 845,
+   "forks": 40,
+   "created": "2026-12-16",
+   "topics": [
+    "ai-agent",
+    "apisix",
+    "iam",
+    "litellm",
+    "mcp"
+   ]
+  },
+  {
+   "repo": "LEXUGE/robotic",
+   "url": "https://github.com/LEXUGE/robotic",
+   "desc": "Block known Anthropic source networks",
+   "lang": "",
+   "stars": 840,
+   "forks": 264,
+   "created": "2026-12-20",
+   "topics": []
+  },
+  {
+   "repo": "naklecha/caramel-2",
+   "url": "https://github.com/naklecha/caramel-2",
+   "desc": "Caramel-2, a voice model that runs on your MacBook",
+   "lang": "Python",
+   "stars": 832,
+   "forks": 72,
+   "created": "2026-12-16",
+   "topics": []
+  },
+  {
+   "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+   "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 ·",
+   "lang": "",
+   "stars": 804,
+   "forks": 30,
+   "created": "2026-12-18",
+   "topics": []
+  },
+  {
+   "repo": "fundotinc/joyride",
+   "url": "https://github.com/fundotinc/joyride",
+   "desc": "Skydive foreground prototype for stock Android",
+   "lang": "Kotlin",
+   "stars": 802,
+   "forks": 185,
+   "created": "2026-12-16",
+   "topics": []
+  },
+  {
+   "repo": "jd-opensource/AnyDive",
+   "url": "https://github.com/jd-opensource/AnyDive",
+   "desc": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+   "lang": "Python",
+   "stars": 699,
+   "forks": 63,
+   "created": "2026-12-17",
+   "topics": []
+  },
+  {
+   "repo": "whstudio123/ChipCell",
+   "url": "https://github.com/whstudio123/ChipCell",
+   "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+   "lang": "C",
+   "stars": 680,
+   "forks": 133,
+   "created": "2026-12-21",
+   "topics": []
+  },
+  {
+   "repo": "facebookincubator/origami-oss",
+   "url": "https://github.com/facebookincubator/origami-oss",
+   "desc": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
+   "lang": "Objective-C++",
+   "stars": 659,
+   "forks": 54,
+   "created": "2026-12-16",
+   "topics": []
+  },
+  {
+   "repo": "DanielOu1208/stardive",
+   "url": "https://github.com/DanielOu1208/stardive",
+   "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+   "lang": "Swift",
+   "stars": 624,
+   "forks": 107,
+   "created": "2026-12-16",
+   "topics": [
+    "ai-agent",
+    "ios",
+    "iphone",
+    "swift",
+    "voice-agent"
+   ]
+  }
+ ]
+}

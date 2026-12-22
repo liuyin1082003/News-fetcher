@@ -1,73 +1,77 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "repos": {
   "google/GNM": {
    "url": "https://github.com/google/GNM",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 2391,
     "2026-12-20": 3011,
-    "2026-12-21": 4405
+    "2026-12-21": 4405,
+    "2026-12-22": 6995
    },
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "lang": "Python",
-   "stars_today_max": 1240,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 1839,
+   "last_seen": "2026-12-22"
   },
   "Leonxlnx/cinetic": {
    "url": "https://github.com/Leonxlnx/cinetic",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 4674,
     "2026-12-20": 5386,
-    "2026-12-21": 7059
+    "2026-12-21": 7059,
+    "2026-12-22": 9195
    },
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars_today_max": 1369,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 1926,
+   "last_seen": "2026-12-22"
   },
   "sickn33/agentic-awesome-skills": {
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 51841,
     "2026-12-20": 52192,
-    "2026-12-21": 52854
+    "2026-12-21": 52854,
+    "2026-12-22": 53576
    },
-   "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
-   "stars_today_max": 613,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 753,
+   "last_seen": "2026-12-22"
   },
   "HiveForensics-AI/knolo-core": {
    "url": "https://github.com/HiveForensics-AI/knolo-core",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 301,
     "2026-12-20": 480,
-    "2026-12-21": 868
+    "2026-12-21": 868,
+    "2026-12-22": 1240
    },
    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "lang": "JavaScript",
-   "stars_today_max": 327,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 471,
+   "last_seen": "2026-12-22"
   },
   "mattpocock/skills": {
    "url": "https://github.com/mattpocock/skills",
@@ -104,19 +108,20 @@
   "fastrepl/anarlog": {
    "url": "https://github.com/fastrepl/anarlog",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 10845,
     "2026-12-20": 11126,
-    "2026-12-21": 11853
+    "2026-12-21": 11853,
+    "2026-12-22": 12676
    },
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars_today_max": 598,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 793,
+   "last_seen": "2026-12-22"
   },
   "NVIDIA/physicsnemo": {
    "url": "https://github.com/NVIDIA/physicsnemo",
@@ -219,18 +224,19 @@
   "HKUDS/Vibe-Trading": {
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "first_seen": "2026-12-19",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 40361,
-    "2026-12-20": 40740
+    "2026-12-20": 40740,
+    "2026-12-22": 41839
    },
    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "lang": "Python",
-   "stars_today_max": 78,
-   "last_seen": "2026-12-20"
+   "stars_today_max": 311,
+   "last_seen": "2026-12-22"
   },
   "walidboulanouar/freefall": {
    "url": "https://github.com/walidboulanouar/freefall",
@@ -251,17 +257,18 @@
   "anthropics/rattle": {
    "url": "https://github.com/anthropics/rattle",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 16276,
     "2026-12-20": 21265,
-    "2026-12-21": 26104
+    "2026-12-21": 26104,
+    "2026-12-22": 30056
    },
    "lang": "Rust",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "saadkamal/opensky": {
    "url": "https://github.com/saadkamal/opensky",
@@ -281,18 +288,19 @@
   "jonathanmuller/NoModem": {
    "url": "https://github.com/jonathanmuller/NoModem",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 3865,
     "2026-12-20": 5614,
-    "2026-12-21": 7753
+    "2026-12-21": 7753,
+    "2026-12-22": 9743
    },
    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
    "lang": "C",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "lymvista/DeskDive": {
    "url": "https://github.com/lymvista/DeskDive",
@@ -329,18 +337,19 @@
   "SirilLM/siri-llm": {
    "url": "https://github.com/SirilLM/siri-llm",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 2184,
     "2026-12-20": 2264,
-    "2026-12-21": 2400
+    "2026-12-21": 2400,
+    "2026-12-22": 2530
    },
    "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "lang": "JavaScript",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "nexu-io/opentv": {
    "url": "https://github.com/nexu-io/opentv",
@@ -360,17 +369,18 @@
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
    "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 1379,
     "2026-12-20": 1442,
-    "2026-12-21": 1445
+    "2026-12-21": 1445,
+    "2026-12-22": 1449
    },
    "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "cayden970207/nb3-pixel-character-craft": {
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
@@ -389,34 +399,36 @@
   "51bodila/101-percent-of-astra-6.3": {
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 1191,
     "2026-12-20": 1290,
-    "2026-12-21": 1440
+    "2026-12-21": 1440,
+    "2026-12-22": 1515
    },
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "lang": "PowerShell",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "yushu-ing/MacOverseas": {
    "url": "https://github.com/yushu-ing/MacOverseas",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 1047,
     "2026-12-20": 1115,
-    "2026-12-21": 1173
+    "2026-12-21": 1173,
+    "2026-12-22": 1302
    },
-   "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+   "desc": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
    "lang": "Swift",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "IA-pour-adultes/ai-best-video-tool": {
    "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
@@ -451,50 +463,53 @@
   "TiElixir/blender-anything": {
    "url": "https://github.com/TiElixir/blender-anything",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 948,
     "2026-12-20": 1051,
-    "2026-12-21": 1628
+    "2026-12-21": 1628,
+    "2026-12-22": 1871
    },
    "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
    "lang": "Python",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "web-casa/divemakeup": {
    "url": "https://github.com/web-casa/divemakeup",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 931,
     "2026-12-20": 1055,
-    "2026-12-21": 1192
+    "2026-12-21": 1192,
+    "2026-12-22": 1296
    },
    "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
    "lang": "Go",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "xzx34/PaperDraw": {
    "url": "https://github.com/xzx34/PaperDraw",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 928,
     "2026-12-20": 955,
-    "2026-12-21": 997
+    "2026-12-21": 997,
+    "2026-12-22": 1054
    },
    "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
    "lang": "Python",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "vanwayplus/open_solved_jepa": {
    "url": "https://github.com/vanwayplus/open_solved_jepa",
@@ -514,34 +529,36 @@
   "huizhi-ai/AI-IAM": {
    "url": "https://github.com/huizhi-ai/AI-IAM",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 812,
     "2026-12-20": 830,
-    "2026-12-21": 880
+    "2026-12-21": 880,
+    "2026-12-22": 845
    },
    "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
    "lang": "Java",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "naklecha/caramel-2": {
    "url": "https://github.com/naklecha/caramel-2",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 776,
     "2026-12-20": 790,
-    "2026-12-21": 809
+    "2026-12-21": 809,
+    "2026-12-22": 832
    },
    "desc": "Caramel-2, a voice model that runs on your MacBook",
    "lang": "Python",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "IdentityCop/car-negotiation-skill": {
    "url": "https://github.com/IdentityCop/car-negotiation-skill",
@@ -575,34 +592,36 @@
   "xuliang2024/lowb": {
    "url": "https://github.com/xuliang2024/lowb",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 690,
     "2026-12-20": 726,
-    "2026-12-21": 861
+    "2026-12-21": 861,
+    "2026-12-22": 891
    },
    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
    "lang": "TypeScript",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "jd-opensource/AnyDive": {
    "url": "https://github.com/jd-opensource/AnyDive",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 647,
     "2026-12-20": 655,
-    "2026-12-21": 672
+    "2026-12-21": 672,
+    "2026-12-22": 699
    },
    "desc": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-   "lang": "JavaScript",
-   "last_seen": "2026-12-21"
+   "lang": "Python",
+   "last_seen": "2026-12-22"
   },
   "A7s-AI/a7s-builder": {
    "url": "https://github.com/A7s-AI/a7s-builder",
@@ -622,18 +641,19 @@
   "facebookincubator/origami-oss": {
    "url": "https://github.com/facebookincubator/origami-oss",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 586,
     "2026-12-20": 604,
-    "2026-12-21": 635
+    "2026-12-21": 635,
+    "2026-12-22": 659
    },
    "desc": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
    "lang": "Objective-C++",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "bharinosha/portfolio-analysis": {
    "url": "https://github.com/bharinosha/portfolio-analysis",
@@ -666,18 +686,19 @@
   "fundotinc/joyride": {
    "url": "https://github.com/fundotinc/joyride",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-19": 537,
     "2026-12-20": 626,
-    "2026-12-21": 738
+    "2026-12-21": 738,
+    "2026-12-22": 802
    },
    "desc": "Skydive foreground prototype for stock Android",
    "lang": "Kotlin",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "crispens/fanqiecli": {
    "url": "https://github.com/crispens/fanqiecli",
@@ -696,46 +717,49 @@
   "the-shop/mitnc": {
    "url": "https://github.com/the-shop/mitnc",
    "first_seen": "2026-12-20",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-20": 2165,
-    "2026-12-21": 13288
+    "2026-12-21": 13288,
+    "2026-12-22": 20031
    },
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "Bndrwe/bob": {
    "url": "https://github.com/Bndrwe/bob",
    "first_seen": "2026-12-20",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-20": 1286,
-    "2026-12-21": 2429
+    "2026-12-21": 2429,
+    "2026-12-22": 2862
    },
-   "desc": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
+   "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
    "lang": "Python",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "emberian/swarmholler": {
    "url": "https://github.com/emberian/swarmholler",
    "first_seen": "2026-12-20",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-20": 1172,
-    "2026-12-21": 2039
+    "2026-12-21": 2039,
+    "2026-12-22": 2314
    },
    "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
    "lang": "Python",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "rustyardorg/rustyard": {
    "url": "https://github.com/rustyardorg/rustyard",
@@ -769,17 +793,18 @@
   "1jehuang/jcode": {
    "url": "https://github.com/1jehuang/jcode",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-21": 23110
+    "2026-12-21": 23110,
+    "2026-12-22": 23485
    },
    "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
    "lang": "Rust",
-   "stars_today_max": 180,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 442,
+   "last_seen": "2026-12-22"
   },
   "google-research/harness2": {
    "url": "https://github.com/google-research/harness2",
@@ -813,32 +838,34 @@
   "openhackai/OpenHack": {
    "url": "https://github.com/openhackai/OpenHack",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-21": 3048
+    "2026-12-21": 3048,
+    "2026-12-22": 4239
    },
    "desc": "The #1 Open Source Pentest Harness",
    "lang": "TypeScript",
-   "stars_today_max": 511,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 1134,
+   "last_seen": "2026-12-22"
   },
   "debpalash/VoiceStudio": {
    "url": "https://github.com/debpalash/VoiceStudio",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-21": 131631
+    "2026-12-21": 131631,
+    "2026-12-22": 133393
    },
    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
    "lang": "Python",
-   "stars_today_max": 659,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 1640,
+   "last_seen": "2026-12-22"
   },
   "ChipBeeRegister/Lossless-Scaling-2026": {
    "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
@@ -857,84 +884,279 @@
   "khanhduytran0/3uFPSync": {
    "url": "https://github.com/khanhduytran0/3uFPSync",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-21": 1680
+    "2026-12-21": 1680,
+    "2026-12-22": 1991
    },
    "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
    "lang": "Python",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "RitOnchain/opentick": {
    "url": "https://github.com/RitOnchain/opentick",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-21": 1037
+    "2026-12-21": 1037,
+    "2026-12-22": 1271
    },
    "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
    "lang": "HTML",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "Sudhendra/pretrain-index": {
    "url": "https://github.com/Sudhendra/pretrain-index",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-21": 956
+    "2026-12-21": 956,
+    "2026-12-22": 1679
    },
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "lang": "TypeScript",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
    "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-21": 872
+    "2026-12-21": 872,
+    "2026-12-22": 804
    },
    "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 ·",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "soci-art/3uFPSync-iOS": {
    "url": "https://github.com/soci-art/3uFPSync-iOS",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-21": 691
+    "2026-12-21": 691,
+    "2026-12-22": 897
    },
-   "desc": "移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the upstream 3uFPSync project: permanently install LocalDevVPN on iOS with a built-in loopback; Wi-Fi is required during installation, then connect the built-in loopback.",
+   "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
    "lang": "Swift",
-   "last_seen": "2026-12-21"
+   "last_seen": "2026-12-22"
   },
   "LEXUGE/robotic": {
    "url": "https://github.com/LEXUGE/robotic",
    "first_seen": "2026-12-21",
+   "days_seen": 2,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-21": 638,
+    "2026-12-22": 840
+   },
+   "desc": "Block known Anthropic source networks",
+   "last_seen": "2026-12-22"
+  },
+  "NVIDIA/garak": {
+   "url": "https://github.com/NVIDIA/garak",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-22": 12018
+   },
+   "desc": "the LLM vulnerability scanner",
+   "lang": "Python",
+   "stars_today_max": 678,
+   "last_seen": "2026-12-22"
+  },
+  "scenario-labs/skills": {
+   "url": "https://github.com/scenario-labs/skills",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-22": 5777
+   },
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "lang": "Python",
+   "stars_today_max": 115,
+   "last_seen": "2026-12-22"
+  },
+  "affaan-m/ECC": {
+   "url": "https://github.com/affaan-m/ECC",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-22": 326395
+   },
+   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "lang": "JavaScript",
+   "stars_today_max": 616,
+   "last_seen": "2026-12-22"
+  },
+  "HuskerMinion/techo5": {
+   "url": "https://github.com/HuskerMinion/techo5",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-22": 1786
+   },
+   "desc": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+   "lang": "Go",
+   "stars_today_max": 159,
+   "last_seen": "2026-12-22"
+  },
+  "deepseek-ai/3FS": {
+   "url": "https://github.com/deepseek-ai/3FS",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-22": 11710
+   },
+   "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "lang": "C++",
+   "stars_today_max": 396,
+   "last_seen": "2026-12-22"
+  },
+  "ZhuLinsen/daily_stock_analysis": {
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-22": 78255
+   },
+   "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "lang": "Python",
+   "stars_today_max": 137,
+   "last_seen": "2026-12-22"
+  },
+  "MengTo/Skills": {
+   "url": "https://github.com/MengTo/Skills",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-22": 12582
+   },
+   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+   "lang": "HTML",
+   "stars_today_max": 505,
+   "last_seen": "2026-12-22"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+   "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+   "first_seen": "2026-12-22",
    "days_seen": 1,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-21": 638
+    "2026-12-22": 2876
    },
-   "desc": "Block known Anthropic source networks",
-   "last_seen": "2026-12-21"
+   "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+   "lang": "C++",
+   "last_seen": "2026-12-22"
+  },
+  "julianpatrick73/Anime-AI-Image-Video-Generator": {
+   "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-22": 2228
+   },
+   "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+   "lang": "Python",
+   "last_seen": "2026-12-22"
+  },
+  "erlansandi76/AI-Futa-Manhwa-Generator": {
+   "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-22": 1304
+   },
+   "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+   "lang": "Python",
+   "last_seen": "2026-12-22"
+  },
+  "arkanapatrick/AI-Waifu-Generator": {
+   "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-22": 1298
+   },
+   "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+   "lang": "Python",
+   "last_seen": "2026-12-22"
+  },
+  "whstudio123/ChipCell": {
+   "url": "https://github.com/whstudio123/ChipCell",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-22": 680
+   },
+   "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+   "lang": "C",
+   "last_seen": "2026-12-22"
+  },
+  "DanielOu1208/stardive": {
+   "url": "https://github.com/DanielOu1208/stardive",
+   "first_seen": "2026-12-22",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-22": 624
+   },
+   "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+   "lang": "Swift",
+   "last_seen": "2026-12-22"
   }
  }
 }
