@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "repos": {
   "google/GNM": {
    "url": "https://github.com/google/GNM",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "trending"
    ],
@@ -12,17 +12,18 @@
     "2026-12-19": 2391,
     "2026-12-20": 3011,
     "2026-12-21": 4405,
-    "2026-12-22": 6995
+    "2026-12-22": 6995,
+    "2026-12-23": 8347
    },
    "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "lang": "Python",
-   "stars_today_max": 1839,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 2312,
+   "last_seen": "2026-12-23"
   },
   "Leonxlnx/cinetic": {
    "url": "https://github.com/Leonxlnx/cinetic",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "trending"
    ],
@@ -30,17 +31,18 @@
     "2026-12-19": 4674,
     "2026-12-20": 5386,
     "2026-12-21": 7059,
-    "2026-12-22": 9195
+    "2026-12-22": 9195,
+    "2026-12-23": 10605
    },
    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "lang": "TypeScript",
-   "stars_today_max": 1926,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 1949,
+   "last_seen": "2026-12-23"
   },
   "sickn33/agentic-awesome-skills": {
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "trending"
    ],
@@ -48,12 +50,13 @@
     "2026-12-19": 51841,
     "2026-12-20": 52192,
     "2026-12-21": 52854,
-    "2026-12-22": 53576
+    "2026-12-22": 53576,
+    "2026-12-23": 54259
    },
-   "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "lang": "Python",
-   "stars_today_max": 753,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 828,
+   "last_seen": "2026-12-23"
   },
   "HiveForensics-AI/knolo-core": {
    "url": "https://github.com/HiveForensics-AI/knolo-core",
@@ -108,7 +111,7 @@
   "fastrepl/anarlog": {
    "url": "https://github.com/fastrepl/anarlog",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "trending"
    ],
@@ -116,12 +119,13 @@
     "2026-12-19": 10845,
     "2026-12-20": 11126,
     "2026-12-21": 11853,
-    "2026-12-22": 12676
+    "2026-12-22": 12676,
+    "2026-12-23": 13336
    },
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
-   "stars_today_max": 793,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 802,
+   "last_seen": "2026-12-23"
   },
   "NVIDIA/physicsnemo": {
    "url": "https://github.com/NVIDIA/physicsnemo",
@@ -224,19 +228,20 @@
   "HKUDS/Vibe-Trading": {
    "url": "https://github.com/HKUDS/Vibe-Trading",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 40361,
     "2026-12-20": 40740,
-    "2026-12-22": 41839
+    "2026-12-22": 41839,
+    "2026-12-23": 42530
    },
    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "lang": "Python",
-   "stars_today_max": 311,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 838,
+   "last_seen": "2026-12-23"
   },
   "walidboulanouar/freefall": {
    "url": "https://github.com/walidboulanouar/freefall",
@@ -257,7 +262,7 @@
   "anthropics/rattle": {
    "url": "https://github.com/anthropics/rattle",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -265,10 +270,11 @@
     "2026-12-19": 16276,
     "2026-12-20": 21265,
     "2026-12-21": 26104,
-    "2026-12-22": 30056
+    "2026-12-22": 30056,
+    "2026-12-23": 31629
    },
    "lang": "Rust",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "saadkamal/opensky": {
    "url": "https://github.com/saadkamal/opensky",
@@ -288,7 +294,7 @@
   "jonathanmuller/NoModem": {
    "url": "https://github.com/jonathanmuller/NoModem",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -296,11 +302,12 @@
     "2026-12-19": 3865,
     "2026-12-20": 5614,
     "2026-12-21": 7753,
-    "2026-12-22": 9743
+    "2026-12-22": 9743,
+    "2026-12-23": 10649
    },
    "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
    "lang": "C",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "lymvista/DeskDive": {
    "url": "https://github.com/lymvista/DeskDive",
@@ -369,7 +376,7 @@
   "stefaniaeth2/uncensored-ai-photo-video-generator": {
    "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -377,10 +384,11 @@
     "2026-12-19": 1379,
     "2026-12-20": 1442,
     "2026-12-21": 1445,
-    "2026-12-22": 1449
+    "2026-12-22": 1449,
+    "2026-12-23": 1447
    },
    "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "cayden970207/nb3-pixel-character-craft": {
    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
@@ -399,7 +407,7 @@
   "51bodila/101-percent-of-astra-6.3": {
    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -407,11 +415,12 @@
     "2026-12-19": 1191,
     "2026-12-20": 1290,
     "2026-12-21": 1440,
-    "2026-12-22": 1515
+    "2026-12-22": 1515,
+    "2026-12-23": 1545
    },
    "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "lang": "PowerShell",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "yushu-ing/MacOverseas": {
    "url": "https://github.com/yushu-ing/MacOverseas",
@@ -480,7 +489,7 @@
   "web-casa/divemakeup": {
    "url": "https://github.com/web-casa/divemakeup",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -488,11 +497,12 @@
     "2026-12-19": 931,
     "2026-12-20": 1055,
     "2026-12-21": 1192,
-    "2026-12-22": 1296
+    "2026-12-22": 1296,
+    "2026-12-23": 1350
    },
    "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
    "lang": "Go",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "xzx34/PaperDraw": {
    "url": "https://github.com/xzx34/PaperDraw",
@@ -609,7 +619,7 @@
   "jd-opensource/AnyDive": {
    "url": "https://github.com/jd-opensource/AnyDive",
    "first_seen": "2026-12-19",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -617,11 +627,12 @@
     "2026-12-19": 647,
     "2026-12-20": 655,
     "2026-12-21": 672,
-    "2026-12-22": 699
+    "2026-12-22": 699,
+    "2026-12-23": 747
    },
    "desc": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-   "lang": "Python",
-   "last_seen": "2026-12-22"
+   "lang": "JavaScript",
+   "last_seen": "2026-12-23"
   },
   "A7s-AI/a7s-builder": {
    "url": "https://github.com/A7s-AI/a7s-builder",
@@ -717,33 +728,35 @@
   "the-shop/mitnc": {
    "url": "https://github.com/the-shop/mitnc",
    "first_seen": "2026-12-20",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-20": 2165,
     "2026-12-21": 13288,
-    "2026-12-22": 20031
+    "2026-12-22": 20031,
+    "2026-12-23": 22237
    },
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "Bndrwe/bob": {
    "url": "https://github.com/Bndrwe/bob",
    "first_seen": "2026-12-20",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-20": 1286,
     "2026-12-21": 2429,
-    "2026-12-22": 2862
+    "2026-12-22": 2862,
+    "2026-12-23": 3099
    },
-   "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+   "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
    "lang": "Python",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "emberian/swarmholler": {
    "url": "https://github.com/emberian/swarmholler",
@@ -793,32 +806,34 @@
   "1jehuang/jcode": {
    "url": "https://github.com/1jehuang/jcode",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-21": 23110,
-    "2026-12-22": 23485
+    "2026-12-22": 23485,
+    "2026-12-23": 23775
    },
    "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
    "lang": "Rust",
    "stars_today_max": 442,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "google-research/harness2": {
    "url": "https://github.com/google-research/harness2",
    "first_seen": "2026-12-21",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-21": 31014
+    "2026-12-21": 31014,
+    "2026-12-23": 32548
    },
    "lang": "Python",
-   "stars_today_max": 352,
-   "last_seen": "2026-12-21"
+   "stars_today_max": 510,
+   "last_seen": "2026-12-23"
   },
   "SnailSploit/Claude-Red": {
    "url": "https://github.com/SnailSploit/Claude-Red",
@@ -838,18 +853,19 @@
   "openhackai/OpenHack": {
    "url": "https://github.com/openhackai/OpenHack",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-21": 3048,
-    "2026-12-22": 4239
+    "2026-12-22": 4239,
+    "2026-12-23": 5107
    },
    "desc": "The #1 Open Source Pentest Harness",
    "lang": "TypeScript",
    "stars_today_max": 1134,
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "debpalash/VoiceStudio": {
    "url": "https://github.com/debpalash/VoiceStudio",
@@ -884,105 +900,112 @@
   "khanhduytran0/3uFPSync": {
    "url": "https://github.com/khanhduytran0/3uFPSync",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-21": 1680,
-    "2026-12-22": 1991
+    "2026-12-22": 1991,
+    "2026-12-23": 2049
    },
    "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
    "lang": "Python",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "RitOnchain/opentick": {
    "url": "https://github.com/RitOnchain/opentick",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-21": 1037,
-    "2026-12-22": 1271
+    "2026-12-22": 1271,
+    "2026-12-23": 1362
    },
    "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
    "lang": "HTML",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "Sudhendra/pretrain-index": {
    "url": "https://github.com/Sudhendra/pretrain-index",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-21": 956,
-    "2026-12-22": 1679
+    "2026-12-22": 1679,
+    "2026-12-23": 1735
    },
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "lang": "TypeScript",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
    "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-21": 872,
-    "2026-12-22": 804
+    "2026-12-22": 804,
+    "2026-12-23": 621
    },
    "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 ·",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "soci-art/3uFPSync-iOS": {
    "url": "https://github.com/soci-art/3uFPSync-iOS",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-21": 691,
-    "2026-12-22": 897
+    "2026-12-22": 897,
+    "2026-12-23": 955
    },
-   "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+   "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
    "lang": "Swift",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "LEXUGE/robotic": {
    "url": "https://github.com/LEXUGE/robotic",
    "first_seen": "2026-12-21",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-21": 638,
-    "2026-12-22": 840
+    "2026-12-22": 840,
+    "2026-12-23": 862
    },
    "desc": "Block known Anthropic source networks",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "NVIDIA/garak": {
    "url": "https://github.com/NVIDIA/garak",
    "first_seen": "2026-12-22",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-22": 12018
+    "2026-12-22": 12018,
+    "2026-12-23": 12587
    },
    "desc": "the LLM vulnerability scanner",
    "lang": "Python",
-   "stars_today_max": 678,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 1025,
+   "last_seen": "2026-12-23"
   },
   "scenario-labs/skills": {
    "url": "https://github.com/scenario-labs/skills",
@@ -1032,17 +1055,18 @@
   "deepseek-ai/3FS": {
    "url": "https://github.com/deepseek-ai/3FS",
    "first_seen": "2026-12-22",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-22": 11710
+    "2026-12-22": 11710,
+    "2026-12-23": 12212
    },
    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "lang": "C++",
-   "stars_today_max": 396,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 568,
+   "last_seen": "2026-12-23"
   },
   "ZhuLinsen/daily_stock_analysis": {
    "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
@@ -1062,17 +1086,18 @@
   "MengTo/Skills": {
    "url": "https://github.com/MengTo/Skills",
    "first_seen": "2026-12-22",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-22": 12582
+    "2026-12-22": 12582,
+    "2026-12-23": 13232
    },
    "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
    "lang": "HTML",
-   "stars_today_max": 505,
-   "last_seen": "2026-12-22"
+   "stars_today_max": 920,
+   "last_seen": "2026-12-23"
   },
   "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
@@ -1091,58 +1116,62 @@
   "julianpatrick73/Anime-AI-Image-Video-Generator": {
    "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
    "first_seen": "2026-12-22",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-22": 2228
+    "2026-12-22": 2228,
+    "2026-12-23": 2237
    },
    "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
    "lang": "Python",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "erlansandi76/AI-Futa-Manhwa-Generator": {
    "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
    "first_seen": "2026-12-22",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-22": 1304
+    "2026-12-22": 1304,
+    "2026-12-23": 1302
    },
    "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
    "lang": "Python",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "arkanapatrick/AI-Waifu-Generator": {
    "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
    "first_seen": "2026-12-22",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-22": 1298
+    "2026-12-22": 1298,
+    "2026-12-23": 1296
    },
    "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
    "lang": "Python",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "whstudio123/ChipCell": {
    "url": "https://github.com/whstudio123/ChipCell",
    "first_seen": "2026-12-22",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-22": 680
+    "2026-12-22": 680,
+    "2026-12-23": 962
    },
    "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
    "lang": "C",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-23"
   },
   "DanielOu1208/stardive": {
    "url": "https://github.com/DanielOu1208/stardive",
@@ -1157,6 +1186,318 @@
    "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
    "lang": "Swift",
    "last_seen": "2026-12-22"
+  },
+  "NVIDIA/NOCA": {
+   "url": "https://github.com/NVIDIA/NOCA",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 9132
+   },
+   "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+   "lang": "Python",
+   "stars_today_max": 2518,
+   "last_seen": "2026-12-23"
+  },
+  "kalil0321/reverse-api-engineer": {
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 8073
+   },
+   "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "lang": "Python",
+   "stars_today_max": 324,
+   "last_seen": "2026-12-23"
+  },
+  "google/skills": {
+   "url": "https://github.com/google/skills",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 26785
+   },
+   "desc": "Agent Skills for Google products and technologies",
+   "lang": "Python",
+   "stars_today_max": 117,
+   "last_seen": "2026-12-23"
+  },
+  "alibaba/open-code-review": {
+   "url": "https://github.com/alibaba/open-code-review",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 60065
+   },
+   "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "lang": "Go",
+   "stars_today_max": 63,
+   "last_seen": "2026-12-23"
+  },
+  "twbs/bootstrap": {
+   "url": "https://github.com/twbs/bootstrap",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 175441
+   },
+   "desc": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+   "lang": "JavaScript",
+   "stars_today_max": 22,
+   "last_seen": "2026-12-23"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 167497
+   },
+   "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+   "lang": "Python",
+   "stars_today_max": 432,
+   "last_seen": "2026-12-23"
+  },
+  "earendil-works/pi": {
+   "url": "https://github.com/earendil-works/pi",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 128613
+   },
+   "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "lang": "TypeScript",
+   "stars_today_max": 321,
+   "last_seen": "2026-12-23"
+  },
+  "Jakubantalik/transitions.dev": {
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 7539
+   },
+   "desc": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+   "lang": "HTML",
+   "stars_today_max": 127,
+   "last_seen": "2026-12-23"
+  },
+  "vitejs/vite": {
+   "url": "https://github.com/vitejs/vite",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 84834
+   },
+   "desc": "Next generation frontend tooling. It's fast!",
+   "lang": "TypeScript",
+   "stars_today_max": 42,
+   "last_seen": "2026-12-23"
+  },
+  "hacksider/Deep-Live-Cam": {
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-23": 100799
+   },
+   "desc": "real time face swap and one-click video deepfake with only a single image",
+   "lang": "Python",
+   "stars_today_max": 417,
+   "last_seen": "2026-12-23"
+  },
+  "21ar/open-ui": {
+   "url": "https://github.com/21ar/open-ui",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 2793
+   },
+   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+   "lang": "Swift",
+   "last_seen": "2026-12-23"
+  },
+  "qybaihe/skyphone": {
+   "url": "https://github.com/qybaihe/skyphone",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 824
+   },
+   "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "lang": "Rust",
+   "last_seen": "2026-12-23"
+  },
+  "shellus/phonelink": {
+   "url": "https://github.com/shellus/phonelink",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 717
+   },
+   "desc": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
+   "lang": "Java",
+   "last_seen": "2026-12-23"
+  },
+  "JoasASantos/artex-arsenal-kit": {
+   "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 648
+   },
+   "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+   "lang": "Python",
+   "last_seen": "2026-12-23"
+  },
+  "izulin/thinmatmul": {
+   "url": "https://github.com/izulin/thinmatmul",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 616
+   },
+   "desc": "Thin Matrix Multiplication in O(N²) Time — Przemysław Uznański (Pathway). Paper and Lean formalization.",
+   "lang": "Lean",
+   "last_seen": "2026-12-23"
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 590
+   },
+   "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+   "lang": "Python",
+   "last_seen": "2026-12-23"
+  },
+  "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
+   "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 588
+   },
+   "desc": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
+   "last_seen": "2026-12-23"
+  },
+  "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow": {
+   "url": "https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 514
+   },
+   "desc": "Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes.",
+   "last_seen": "2026-12-23"
+  },
+  "forwardartisantell/Polling-Pulse": {
+   "url": "https://github.com/forwardartisantell/Polling-Pulse",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 513
+   },
+   "desc": "Unofficial fork concept. A Windows gamepad timing lab with matched runs, percentile overlays and annotated exports for USB, receiver and Bluetooth comparisons.",
+   "last_seen": "2026-12-23"
+  },
+  "RamCarrierHelix/Lumafly-Lantern": {
+   "url": "https://github.com/RamCarrierHelix/Lumafly-Lantern",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 513
+   },
+   "desc": "Unofficial Windows fork. A Windows modpack companion for Hollow Knight with practice routes, offline readiness checks and a return plan for switching between mod sets.",
+   "last_seen": "2026-12-23"
+  },
+  "Radianceunderspade/Converseen-Prism": {
+   "url": "https://github.com/Radianceunderspade/Converseen-Prism",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 513
+   },
+   "desc": "Unofficial Windows fork. A Windows batch image workflow with multi-size export recipes, contact-sheet proofs and filename collision checks for web and print deliverables.",
+   "last_seen": "2026-12-23"
+  },
+  "Rayuifortress/Stardrop-Enhanced": {
+   "url": "https://github.com/Rayuifortress/Stardrop-Enhanced",
+   "first_seen": "2026-12-23",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-23": 513
+   },
+   "desc": "Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm-specific mod notes, co-op comparisons and reversible seasonal updates for SMAPI players.",
+   "last_seen": "2026-12-23"
   }
  }
 }
