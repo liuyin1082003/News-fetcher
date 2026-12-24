@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23T21:56:20.764994",
+  "generated": "2026-12-24T21:58:08.165232",
   "total_sources": 15,
   "ok_sources": 15,
-  "total_items": 246,
+  "total_items": 245,
   "results": {
     "MacroPolo": {
       "url": "https://macropolo.org/feed/",
@@ -10,20 +10,14 @@
       "count": 10,
       "error": null
     },
-    "Pekingnology": {
-      "url": "https://www.pekingnology.com/feed",
+    "Sinocism": {
+      "url": "https://www.sinocism.com/feed",
       "ok": true,
       "count": 20,
       "error": null
     },
-    "Atlantic Council": {
-      "url": "https://www.atlanticcouncil.org/feed/",
-      "ok": true,
-      "count": 2,
-      "error": null
-    },
-    "Sinocism": {
-      "url": "https://www.sinocism.com/feed",
+    "Pekingnology": {
+      "url": "https://www.pekingnology.com/feed",
       "ok": true,
       "count": 20,
       "error": null
@@ -34,14 +28,14 @@
       "count": 2,
       "error": null
     },
-    "Brookings China": {
-      "url": "https://www.brookings.edu/topic/china/feed/",
-      "ok": true,
-      "count": 0,
-      "error": null
-    },
     "Rhodium Group": {
       "url": "https://rhg.com/feed/",
+      "ok": true,
+      "count": 2,
+      "error": null
+    },
+    "Atlantic Council": {
+      "url": "https://www.atlanticcouncil.org/feed/",
       "ok": true,
       "count": 2,
       "error": null
@@ -55,7 +49,19 @@
     "The Diplomat": {
       "url": "https://thediplomat.com/feed/",
       "ok": true,
-      "count": 11,
+      "count": 10,
+      "error": null
+    },
+    "Brookings China": {
+      "url": "https://www.brookings.edu/topic/china/feed/",
+      "ok": true,
+      "count": 0,
+      "error": null
+    },
+    "SCMP China": {
+      "url": "https://www.scmp.com/rss/4/feed/",
+      "ok": true,
+      "count": 30,
       "error": null
     },
     "SCMP Politics": {
@@ -68,12 +74,6 @@
       "url": "https://merics.org/en/rss",
       "ok": true,
       "count": 20,
-      "error": null
-    },
-    "SCMP China": {
-      "url": "https://www.scmp.com/rss/4/feed/",
-      "ok": true,
-      "count": 30,
       "error": null
     },
     "Reuters China": {
