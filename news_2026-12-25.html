@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>国际涉华新闻日报 - 2026-12-25</title>
+<style>
+:root{
+    --bg:#f5f5f5;--card-bg:#fff;--text:#333;--text2:#666;--border:#e0e0e0;
+    --accent:#1a73e8;--accent-lt:#e8f0fe;--tag-bg:#e8f0fe;--tag-text:#1a73e8;
+    --highlight:#ffeb3b;--shadow:0 2px 8px rgba(0,0,0,.08);--hdr-bg:#1a1a2e;--hdr-text:#fff
+}
+[data-theme="dark"]{
+    --bg:#1a1a2e;--card-bg:#16213e;--text:#e0e0e0;--text2:#a0a0a0;--border:#2a2a4a;
+    --accent:#64b5f6;--accent-lt:#1e3a5f;--tag-bg:#1e3a5f;--tag-text:#64b5f6;
+    --highlight:#5c5200;--shadow:0 2px 8px rgba(0,0,0,.3);--hdr-bg:#0d0d1a
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7;transition:background .3s,color .3s;min-height:100vh}
+.header{background:var(--hdr-bg);color:var(--hdr-text);padding:16px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.2)}
+.header h1{font-size:1.4em;font-weight:700}
+.header-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn{padding:8px 16px;border:1px solid var(--border);border-radius:6px;cursor:pointer;font-size:14px;background:var(--card-bg);color:var(--text);transition:all .2s;white-space:nowrap;text-decoration:none}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn-nav{padding:8px 12px;border:1px solid var(--border);border-radius:6px;cursor:pointer;font-size:14px;background:var(--card-bg);color:var(--text);transition:all .2s;white-space:nowrap;text-decoration:none;font-weight:700}
+.btn-nav:hover{border-color:var(--accent);color:var(--accent)}
+.btn-nav.disabled{opacity:.3;pointer-events:none;cursor:default}
+.btn-back{border-color:var(--accent);color:var(--accent);font-weight:500}
+.date-picker{padding:8px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;background:var(--card-bg);color:var(--text);cursor:pointer;min-width:170px;font-weight:600;transition:border-color .2s}
+.date-picker:focus{outline:none;border-color:var(--accent)}
+.search-box{padding:8px 14px;border:1px solid var(--border);border-radius:6px;font-size:14px;background:var(--card-bg);color:var(--text);width:180px;transition:border-color .2s}
+.search-box:focus{outline:none;border-color:var(--accent)}
+.filter-select{padding:8px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;background:var(--card-bg);color:var(--text);cursor:pointer}
+.container{max-width:1000px;margin:0 auto;padding:24px 20px}
+.summary-bar{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:14px 24px;margin-bottom:20px;display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--text2);box-shadow:var(--shadow)}
+.summary-bar strong{color:var(--accent);font-size:1.1em}
+.no-results{text-align:center;padding:40px;color:var(--text2);font-size:16px;display:none}
+.country-group{margin-bottom:28px}
+.country-header{font-size:1.2em;font-weight:700;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--accent);color:var(--accent);display:flex;align-items:center;gap:8px}
+.country-header .count{font-size:.8em;font-weight:400;color:var(--text2);margin-left:auto}
+.card{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:18px 22px;margin-bottom:14px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.card-title{font-size:1.05em;font-weight:600;margin-bottom:8px}
+.card-title a{color:var(--text);text-decoration:none}
+.card-title a:hover{color:var(--accent)}
+.card-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.tag{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:500;white-space:nowrap}
+.tag-source{background:var(--accent-lt);color:var(--tag-text)}
+.tag-via{background:#fff3e0;color:#e65100}
+[data-theme="dark"] .tag-via{background:#3d2600;color:#ffb74d}
+.card-summary{font-size:14px;color:var(--text2);line-height:1.6;margin-bottom:4px}
+.card-link{font-size:13px}
+.card-link a{color:var(--accent);text-decoration:none}
+.card-link a:hover{text-decoration:underline}
+mark{background:var(--highlight);color:inherit;padding:1px 3px;border-radius:2px}
+.footer{text-align:center;padding:30px;color:var(--text2);font-size:13px;border-top:1px solid var(--border);margin-top:30px}
+.footer a{color:var(--accent)}
+@media print{
+    .header{position:static;background:#fff!important;color:#000!important;box-shadow:none}
+    .card{break-inside:avoid;box-shadow:none}
+    .btn,.search-box,.filter-select,.footer{display:none!important}
+}
+@media(max-width:768px){
+    .header{padding:12px 16px}.header h1{font-size:1.1em}
+    .container{padding:14px 10px}.card{padding:14px 16px}
+}
+</style>
+</head>
+<body>
+
+<!-- NEWS_META: {"articles": 31, "countries": 9} -->
+<div class="header">
+    <h1>📰 国际涉华新闻日报</h1>
+    <div class="header-actions">
+        <a href="#" class="btn btn-nav" id="btnPrev" title="前一天">◀</a>
+        <select class="date-picker" id="datePicker"></select>
+        <a href="#" class="btn btn-nav" id="btnNext" title="后一天">▶</a>
+        <a href="./" class="btn btn-back" title="返回日期列表">📋</a>
+        <input type="text" class="search-box" id="searchBox" placeholder="🔍 搜索..." />
+        <select class="filter-select" id="countryFilter">
+            <option value="all">🌍 全部</option>
+        </select>
+        <button class="btn" id="themeToggle">🌙</button>
+    </div>
+</div>
+
+<div class="container">
+    <div class="summary-bar" id="summaryBar"></div>
+    <div class="no-results" id="noResults">😕 没有匹配的结果，试试换一个搜索词。</div>
+    <div id="articlesContainer"></div>
+</div>
+
+<div class="footer">
+    <p>🤖 由 GitHub Actions 自动生成 · 每日更新 · <a href="https://github.com/liuyin1082003/News-fetcher">查看源码</a></p>
+    <p style="margin-top:6px"><a href="./">📅 查看其他日期的报道</a></p>
+</div>
+
+<script>
+var DATA = [{"title": "Trump says he will sign law restricting China's access to US AI chips, NBC News reports", "link": "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports?utm_source=rss", "summary": "U.S. President Donald Trump told NBC News on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law a sweeping overhaul of U.S. export controls prompted by the scandal at AI chip leader Nvidia. Once signed, the new U.S. restrictions on AI", "published": "2026-12-24T19:52:02", "source": "Korea Times", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight", "link": "https://www.koreatimes.co.kr/world/20261225/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight?utm_source=rss", "summary": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for ", "published": "2026-12-24T19:52:02", "source": "Korea Times", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "US and China agree to extend their trade truce for 6 months", "link": "https://www.koreatimes.co.kr/world/20261225/us-and-china-agree-to-extend-their-trade-truce-for-6-months?utm_source=rss", "summary": "WASHINGTON — China and the U.S. announced they are extending their trade truce by six months, until July, following President Donald Trump’s meeting with Chinese leader 席 last week, as Beijing said it hoped Washington would stop measures it says harm the Asian country and undermine bilatera", "published": "2026-12-24T19:52:02", "source": "Korea Times", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "US stocks rise to the finish of a second straight winning week", "link": "https://www.koreatimes.co.kr/world/20261225/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week?utm_source=rss", "summary": "NEW YORK — The U.S. stock market rose Thursday to the finish of a second straight winning week. The S&amp;P 500 climbed 0.7 percent in an abbreviated day of trading, and the market will remain closed on Friday for Christmas. The Dow Jones Industrial Average added 432 points, or 0.9 percent, and the ", "published": "2026-12-24T19:52:02", "source": "Korea Times", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "Gazprom to deliver record high 39.5 bln cubic meters of gas to China", "link": "https://tass.com/economy/2240855", "summary": "\"We are providing our strategic partner, the People’s Republic of China, with reliable gas supplies in the export sphere,\" Gazprom CEO Alexey Miller", "published": "2026-12-24T17:40:54", "source": "TASS", "country": "俄罗斯", "region": "东欧", "via": "RSS"}, {"title": "Can India challenge China’s manufacturing dominance?", "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss", "summary": "India&#039;s trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.", "published": "2026-12-24T17:00:00", "source": "Al Jazeera", "country": "卡塔尔", "region": "中东", "via": "RSS"}, {"title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets", "link": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece", "summary": "The Bangladeshi Defence Ministry did not disclose the number of jets purchased, the delivery timeline, or the final contract value of the agreement", "published": "2026-12-24T16:37:52", "source": "The Hindu", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "US and China agree to extend trade truce by six months", "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss", "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.", "published": "2026-12-24T14:25:11", "source": "BBC", "country": "英国", "region": "欧洲", "via": "RSS"}, {"title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling", "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html", "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.", "published": "2026-12-24T12:27:24", "source": "New York Times", "country": "美国", "region": "北美", "via": "RSS"}, {"title": "Toyota car sales fall for tenth month as China slump worsens", "link": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/", "summary": "Toyota's sales in November, including those of subsidiary Daihatsu Motor, declined 7.8% from a year earlier to 890,849 units, it said Thursday.", "published": "2026-12-24T11:49:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test", "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html", "summary": "As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.", "published": "2026-12-24T10:03:38", "source": "New York Times", "country": "美国", "region": "北美", "via": "RSS"}, {"title": "See the first photos from the wedding of OpenAI's AI agents", "link": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms", "summary": "OpenAI has shared the first photos from the virtual wedding its AI agents planned for themselves. The 17 agents, running on the experimental EIM-1 model, exchanged vows inside Heart of the Lake, a video game they built in about five hours. The ceremony featured an original Chinese-language opera, an", "published": "2026-12-24T09:19:49", "source": "Times of India", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "China calls for stronger military ties as Saudi defence minister visits Beijing", "link": "https://www.straitstimes.com/asia/east-asia/china-calls-for-stronger-military-ties-as-saudi-defence-minister-visits-beijing", "summary": "The Saudi Defence Minister arrived in Beijing for an official visit.", "published": "2026-12-24T08:49:25", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "Nvidia chips found in Iranian drones used in attacks on US forces: Report", "link": "https://timesofindia.indiatimes.com/world/us/nvidia-chips-found-in-iranian-drones-used-in-attacks-on-us-forces-report/articleshow/137006822.cms", "summary": "US intelligence agencies reportedly found Nvidia chips in Iranian drones used against American forces and regional allies. Officials said intermediaries routed Jetson Orin and Jetson Thor processors through Malaysia, China, and Southeast Asian countries. Drones recovered after August attacks include", "published": "2026-12-24T07:45:11", "source": "Times of India", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "(2nd LD) Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions", "link": "https://en.yna.co.kr/view/AEN20261224005652320", "summary": "SEOUL, Dec. 24 (Yonhap) -- Seoul stocks closed higher for the second consecutive...", "published": "2026-12-24T07:28:48", "source": "Yonhap", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident", "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/", "summary": "The presiding judge said the offense was particularly severe because it targeted the foundation of diplomatic relations.", "published": "2026-12-24T07:26:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "(LEAD) Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions", "link": "https://en.yna.co.kr/view/AEN20261224005651320", "summary": "SEOUL, Dec. 24 (Yonhap) -- Seoul stocks closed higher for the second consecutive...", "published": "2026-12-24T07:13:48", "source": "Yonhap", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions", "link": "https://en.yna.co.kr/view/AEN20261224005600320", "summary": "SEOUL, Dec. 24 (Yonhap) -- Seoul stocks closed higher for the second consecutive...", "published": "2026-12-24T06:36:56", "source": "Yonhap", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "(URGENT) Seoul stocks close higher for 2nd day on eased U.S.-China trade tensions", "link": "https://en.yna.co.kr/view/AEN20261224005300320", "summary": "fairydust@yna.co.kr\n(END)", "published": "2026-12-24T06:33:02", "source": "Yonhap", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "Merry Constitution Day! Why Christmas comes decked with controversy in Taiwan", "link": "https://www.straitstimes.com/asia/east-asia/merry-constitution-day-why-christmas-comes-decked-with-controversy-in-taiwan", "summary": "Constitution Day in Taiwan falls on Dec 25, the same day as Christmas.", "published": "2026-12-24T06:15:00", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "U.S., China agree to extend their trade truce for 6 months until July", "link": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece", "summary": "The truce, which will last until July 10, 2027, came after Trump waged a trade war in early 2025 with China, pushing up the tariffs on Chinese imports", "published": "2026-12-24T06:06:52", "source": "The Hindu", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "YouTube, Facebook, Instagram, TikTok to roll out age verification in Malaysia from 2027", "link": "https://www.straitstimes.com/asia/se-asia/youtube-facebook-instagram-tiktok-to-roll-out-age-verification-in-malaysia-from-2027", "summary": "Malaysia is moving to enforce a minimum age of 16 for users to own accounts.", "published": "2026-12-24T05:08:00", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "11 Hong Kong democracy activists cleared to appeal against convictions", "link": "https://www.straitstimes.com/asia/east-asia/11-hong-kong-democracy-activists-cleared-to-appeal-convictions", "summary": "They were jailed in 2024 for organising an unofficial primary election.", "published": "2026-12-24T04:07:00", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "China says US violated WTO obligations in annual compliance report", "link": "https://www.straitstimes.com/asia/east-asia/china-says-us-violated-wto-obligations-in-annual-compliance-report", "summary": "It urged the US to fulfil its commitments and return to the rules-based multilateral trading system.", "published": "2026-12-24T03:46:00", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "US, China extend trade truce by six months amid AI chip tensions", "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf", "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.", "published": "2026-12-24T03:37:00", "source": "Deutsche Welle", "country": "德国", "region": "欧洲", "via": "RSS"}, {"title": "Hong Kong democracy activists get top court approval to appeal convictions", "link": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/hong-kong-democracy-activists-appeal/", "summary": "The 11 were among 45 opposition figures jailed in 2024 for organizing an unofficial primary election that authorities labeled a subversive plot.", "published": "2026-12-24T02:56:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "China party expels former Chongqing mayor, citing graft and ‘political’ books", "link": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/", "summary": "A yearslong anti-graft campaign has ensnared millions within China's vast bureaucracy and has seen hundreds of top officials purged.", "published": "2026-12-24T02:24:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months", "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece", "summary": "The Trump administration says the U.S. and China will extend their trade truce by six months until July 10, 2027", "published": "2026-12-24T01:39:37", "source": "The Hindu", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai", "link": "https://www.straitstimes.com/asia/east-asia/us-urges-humanitarian-release-of-jailed-hong-kong-activist-jimmy-lai", "summary": "Lai was admitted to Queen Mary Hospital on Hong Kong Island, domestic media said.", "published": "2026-12-24T01:36:21", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "U.S. and China agree to extend trade truce by another six months", "link": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/", "summary": "The move marks a fresh attempt at detente between the world's two largest economies on trade.", "published": "2026-12-24T01:31:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "Hundreds of millions at risk from Chinese shopping app malware", "link": "https://cnn.it/40OSomK", "summary": "", "published": "", "source": "CNN", "country": "美国", "region": "北美", "via": "RSS"}];
+var DATE = '2026-12-25';
+var REPO = 'liuyin1082003/News-fetcher';
+var ALL_DATES = [{"date": "2026-12-25", "articles": 31, "countries": 9}, {"date": "2026-12-24", "articles": 32, "countries": 9}, {"date": "2026-12-23", "articles": 42, "countries": 11}, {"date": "2026-12-22", "articles": 26, "countries": 10}, {"date": "2026-12-21", "articles": 14, "countries": 6}, {"date": "2026-12-20", "articles": 12, "countries": 6}, {"date": "2026-12-19", "articles": 32, "countries": 9}, {"date": "2026-12-18", "articles": 40, "countries": 10}, {"date": "2026-12-17", "articles": 29, "countries": 8}, {"date": "2026-12-16", "articles": 28, "countries": 9}, {"date": "2026-12-15", "articles": 30, "countries": 9}, {"date": "2026-12-14", "articles": 27, "countries": 10}, {"date": "2026-12-13", "articles": 11, "countries": 7}, {"date": "2026-12-12", "articles": 21, "countries": 7}, {"date": "2026-12-11", "articles": 29, "countries": 9}, {"date": "2026-12-10", "articles": 27, "countries": 8}, {"date": "2026-12-09", "articles": 42, "countries": 9}, {"date": "2026-12-08", "articles": 42, "countries": 10}, {"date": "2026-12-07", "articles": 18, "countries": 8}, {"date": "2026-12-06", "articles": 23, "countries": 8}, {"date": "2026-12-05", "articles": 30, "countries": 8}, {"date": "2026-12-04", "articles": 52, "countries": 12}, {"date": "2026-12-03", "articles": 45, "countries": 11}, {"date": "2026-12-01", "articles": 24, "countries": 10}, {"date": "2026-11-30", "articles": 22, "countries": 8}, {"date": "2026-11-29", "articles": 25, "countries": 10}, {"date": "2026-11-28", "articles": 20, "countries": 9}, {"date": "2026-11-27", "articles": 24, "countries": 10}, {"date": "2026-11-26", "articles": 51, "countries": 10}, {"date": "2026-11-25", "articles": 49, "countries": 12}, {"date": "2026-11-24", "articles": 29, "countries": 11}, {"date": "2026-11-23", "articles": 21, "countries": 9}, {"date": "2026-11-22", "articles": 24, "countries": 10}, {"date": "2026-11-21", "articles": 44, "countries": 10}, {"date": "2026-11-20", "articles": 69, "countries": 13}, {"date": "2026-11-19", "articles": 58, "countries": 9}, {"date": "2026-11-18", "articles": 54, "countries": 10}, {"date": "2026-11-17", "articles": 43, "countries": 11}, {"date": "2026-11-16", "articles": 23, "countries": 8}, {"date": "2026-11-15", "articles": 28, "countries": 12}, {"date": "2026-11-14", "articles": 41, "countries": 9}, {"date": "2026-11-13", "articles": 33, "countries": 10}, {"date": "2026-11-12", "articles": 31, "countries": 10}, {"date": "2026-11-11", "articles": 20, "countries": 9}, {"date": "2026-11-10", "articles": 45, "countries": 10}, {"date": "2026-11-09", "articles": 10, "countries": 6}, {"date": "2026-11-08", "articles": 20, "countries": 7}, {"date": "2026-11-07", "articles": 19, "countries": 9}, {"date": "2026-11-06", "articles": 20, "countries": 8}, {"date": "2026-11-05", "articles": 14, "countries": 5}, {"date": "2026-11-04", "articles": 11, "countries": 6}, {"date": "2026-11-03", "articles": 21, "countries": 8}, {"date": "2026-11-02", "articles": 11, "countries": 6}, {"date": "2026-11-01", "articles": 6, "countries": 4}, {"date": "2026-10-31", "articles": 23, "countries": 6}, {"date": "2026-10-30", "articles": 40, "countries": 8}, {"date": "2026-10-29", "articles": 23, "countries": 9}, {"date": "2026-10-28", "articles": 12, "countries": 5}, {"date": "2026-10-27", "articles": 17, "countries": 7}, {"date": "2026-10-26", "articles": 18, "countries": 8}, {"date": "2026-10-25", "articles": 32, "countries": 9}, {"date": "2026-10-24", "articles": 25, "countries": 9}, {"date": "2026-10-23", "articles": 20, "countries": 9}, {"date": "2026-10-22", "articles": 18, "countries": 7}, {"date": "2026-10-21", "articles": 22, "countries": 7}, {"date": "2026-10-20", "articles": 14, "countries": 6}, {"date": "2026-10-19", "articles": 12, "countries": 7}, {"date": "2026-10-18", "articles": 10, "countries": 8}, {"date": "2026-10-17", "articles": 21, "countries": 8}, {"date": "2026-10-16", "articles": 17, "countries": 9}, {"date": "2026-10-15", "articles": 25, "countries": 9}, {"date": "2026-10-14", "articles": 15, "countries": 7}, {"date": "2026-10-13", "articles": 14, "countries": 6}, {"date": "2026-10-12", "articles": 9, "countries": 6}, {"date": "2026-10-11", "articles": 19, "countries": 7}, {"date": "2026-10-10", "articles": 19, "countries": 8}, {"date": "2026-10-09", "articles": 16, "countries": 10}, {"date": "2026-10-08", "articles": 17, "countries": 9}, {"date": "2026-10-07", "articles": 13, "countries": 7}, {"date": "2026-10-06", "articles": 18, "countries": 8}, {"date": "2026-10-05", "articles": 14, "countries": 10}, {"date": "2026-10-04", "articles": 16, "countries": 7}, {"date": "2026-10-03", "articles": 19, "countries": 8}, {"date": "2026-10-02", "articles": 16, "countries": 6}, {"date": "2026-10-01", "articles": 23, "countries": 8}, {"date": "2026-09-30", "articles": 24, "countries": 8}, {"date": "2026-09-29", "articles": 21, "countries": 9}, {"date": "2026-09-28", "articles": 22, "countries": 9}, {"date": "2026-09-27", "articles": 26, "countries": 8}, {"date": "2026-09-26", "articles": 39, "countries": 12}, {"date": "2026-09-25", "articles": 57, "countries": 10}, {"date": "2026-09-24", "articles": 36, "countries": 8}, {"date": "2026-09-23", "articles": 32, "countries": 8}, {"date": "2026-09-22", "articles": 37, "countries": 9}, {"date": "2026-09-21", "articles": 19, "countries": 8}, {"date": "2026-09-20", "articles": 23, "countries": 9}, {"date": "2026-09-19", "articles": 19, "countries": 8}, {"date": "2026-09-18", "articles": 35, "countries": 10}, {"date": "2026-09-17", "articles": 20, "countries": 6}, {"date": "2026-09-16", "articles": 28, "countries": 11}, {"date": "2026-09-15", "articles": 24, "countries": 9}, {"date": "2026-09-14", "articles": 18, "countries": 7}, {"date": "2026-09-13", "articles": 30, "countries": 11}, {"date": "2026-09-12", "articles": 22, "countries": 8}, {"date": "2026-09-11", "articles": 23, "countries": 10}, {"date": "2026-09-10", "articles": 14, "countries": 7}, {"date": "2026-09-09", "articles": 20, "countries": 8}, {"date": "2026-09-08", "articles": 15, "countries": 6}, {"date": "2026-09-07", "articles": 20, "countries": 8}, {"date": "2026-09-06", "articles": 22, "countries": 11}, {"date": "2026-09-05", "articles": 21, "countries": 10}, {"date": "2026-09-04", "articles": 27, "countries": 11}, {"date": "2026-09-03", "articles": 24, "countries": 9}, {"date": "2026-09-02", "articles": 31, "countries": 11}, {"date": "2026-09-01", "articles": 38, "countries": 12}, {"date": "2026-08-31", "articles": 34, "countries": 11}, {"date": "2026-08-30", "articles": 37, "countries": 9}, {"date": "2026-08-29", "articles": 56, "countries": 11}, {"date": "2026-08-28", "articles": 51, "countries": 11}, {"date": "2026-08-27", "articles": 54, "countries": 10}, {"date": "2026-08-26", "articles": 42, "countries": 11}, {"date": "2026-08-25", "articles": 29, "countries": 10}, {"date": "2026-08-24", "articles": 25, "countries": 10}, {"date": "2026-08-23", "articles": 12, "countries": 7}, {"date": "2026-08-22", "articles": 38, "countries": 10}, {"date": "2026-08-21", "articles": 31, "countries": 11}, {"date": "2026-08-20", "articles": 29, "countries": 9}, {"date": "2026-08-19", "articles": 17, "countries": 8}, {"date": "2026-08-18", "articles": 17, "countries": 9}, {"date": "2026-08-17", "articles": 5, "countries": 5}, {"date": "2026-08-16", "articles": 16, "countries": 7}, {"date": "2026-08-15", "articles": 29, "countries": 8}, {"date": "2026-08-14", "articles": 29, "countries": 10}, {"date": "2026-08-13", "articles": 29, "countries": 8}, {"date": "2026-08-12", "articles": 17, "countries": 8}, {"date": "2026-08-11", "articles": 28, "countries": 9}, {"date": "2026-08-10", "articles": 26, "countries": 7}, {"date": "2026-08-09", "articles": 28, "countries": 10}, {"date": "2026-08-08", "articles": 17, "countries": 7}, {"date": "2026-08-07", "articles": 23, "countries": 8}, {"date": "2026-08-06", "articles": 19, "countries": 8}, {"date": "2026-08-05", "articles": 16, "countries": 8}, {"date": "2026-08-04", "articles": 11, "countries": 6}, {"date": "2026-08-03", "articles": 16, "countries": 6}, {"date": "2026-08-02", "articles": 10, "countries": 6}, {"date": "2026-08-01", "articles": 21, "countries": 8}, {"date": "2026-07-31", "articles": 25, "countries": 8}, {"date": "2026-07-30", "articles": 24, "countries": 8}, {"date": "2026-07-29", "articles": 20, "countries": 7}, {"date": "2026-07-28", "articles": 23, "countries": 7}, {"date": "2026-07-27", "articles": 19, "countries": 7}, {"date": "2026-07-26", "articles": 12, "countries": 5}, {"date": "2026-07-25", "articles": 22, "countries": 7}, {"date": "2026-07-24", "articles": 25, "countries": 8}, {"date": "2026-07-23", "articles": 20, "countries": 8}, {"date": "2026-07-22", "articles": 27, "countries": 8}, {"date": "2026-07-21", "articles": 26, "countries": 7}, {"date": "2026-07-20", "articles": 18, "countries": 8}, {"date": "2026-07-19", "articles": 15, "countries": 7}, {"date": "2026-07-18", "articles": 35, "countries": 10}, {"date": "2026-07-17", "articles": 25, "countries": 7}, {"date": "2026-07-16", "articles": 25, "countries": 7}, {"date": "2026-07-15", "articles": 12, "countries": 8}, {"date": "2026-07-14", "articles": 16, "countries": 7}, {"date": "2026-07-13", "articles": 20, "countries": 7}, {"date": "2026-07-12", "articles": 29, "countries": 11}, {"date": "2026-07-11", "articles": 39, "countries": 10}, {"date": "2026-07-10", "articles": 31, "countries": 9}, {"date": "2026-07-09", "articles": 19, "countries": 6}, {"date": "2026-07-08", "articles": 29, "countries": 10}, {"date": "2026-07-07", "articles": 35, "countries": 8}, {"date": "2026-07-06", "articles": 24, "countries": 9}, {"date": "2026-07-05", "articles": 13, "countries": 4}, {"date": "2026-07-04", "articles": 20, "countries": 8}, {"date": "2026-07-03", "articles": 23, "countries": 11}, {"date": "2026-07-02", "articles": 20, "countries": 7}, {"date": "2026-07-01", "articles": 24, "countries": 7}, {"date": "2026-06-30", "articles": 25, "countries": 7}, {"date": "2026-06-29", "articles": 10, "countries": 7}, {"date": "2026-06-28", "articles": 27, "countries": 10}, {"date": "2026-06-27", "articles": 33, "countries": 10}, {"date": "2026-06-26", "articles": 23, "countries": 7}, {"date": "2026-06-25", "articles": 21, "countries": 7}, {"date": "2026-06-24", "articles": 24, "countries": 9}, {"date": "2026-06-23", "articles": 24, "countries": 10}, {"date": "2026-06-22", "articles": 8, "countries": 6}, {"date": "2026-06-21", "articles": 13, "countries": 9}, {"date": "2026-06-20", "articles": 10, "countries": 7}, {"date": "2026-06-19", "articles": 19, "countries": 10}, {"date": "2026-06-18", "articles": 25, "countries": 8}, {"date": "2026-06-17", "articles": 17, "countries": 7}, {"date": "2026-06-16", "articles": 24, "countries": 7}, {"date": "2026-06-15", "articles": 22, "countries": 6}, {"date": "2026-06-14", "articles": 12, "countries": 8}, {"date": "2026-06-13", "articles": 12, "countries": 7}, {"date": "2026-06-12", "articles": 20, "countries": 8}, {"date": "2026-06-11", "articles": 25, "countries": 7}];
+
+function escapeHtml(text) {
+    if(!text)return'';
+    var d=document.createElement('div');d.textContent=text;return d.innerHTML;
+}
+
+function render() {
+    if(!DATA.length){
+        document.getElementById('summaryBar').innerHTML='<span>⚠️ 今日未抓到涉华新闻，请稍后再试</span>';
+        return;
+    }
+
+    var countries=[...new Set(DATA.map(function(a){return a.country||'未知'}))];
+    document.getElementById('summaryBar').innerHTML=
+        '<span>📅 <strong>'+DATE+'</strong></span>'+
+        '<span>📰 <strong>'+DATA.length+'</strong> 篇</span>'+
+        '<span>🌍 <strong>'+countries.length+'</strong> 个国家/地区</span>'+
+        '<span>🔗 来源: RSS + Google News</span>';
+
+    var sel=document.getElementById('countryFilter');
+    sel.innerHTML='<option value="all">🌍 全部 ('+DATA.length+')</option>';
+    countries.forEach(function(c){
+        var n=DATA.filter(function(a){return a.country===c}).length;
+        sel.innerHTML+='<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+' ('+n+')</option>';
+    });
+
+    var grouped={};
+    DATA.forEach(function(a){
+        var k=a.country||'未知';
+        if(!grouped[k])grouped[k]=[];
+        grouped[k].push(a);
+    });
+
+    var h='';
+    for(var c in grouped){
+        var arts=grouped[c];
+        h+='<div class="country-group"><div class="country-header">'+escapeHtml(c)+'<span class="count">'+arts.length+' 篇</span></div>';
+        arts.forEach(function(a){
+            var txt=(a.title+' '+a.summary).toLowerCase();
+            h+='<div class="card" data-country="'+escapeHtml(c)+'" data-search="'+escapeHtml(txt)+'">';
+            h+='<div class="card-title"><a href="'+escapeHtml(a.link||'#')+'" target="_blank" rel="noopener">'+escapeHtml(a.title)+'</a></div>';
+            h+='<div class="card-meta">';
+            h+='<span class="tag tag-source">'+escapeHtml(a.source||c)+'</span>';
+            if(a.via)h+='<span class="tag tag-via">'+escapeHtml(a.via)+'</span>';
+            h+='</div>';
+            if(a.summary)h+='<div class="card-summary">'+escapeHtml(a.summary)+'</div>';
+            h+='<div class="card-link"><a href="'+escapeHtml(a.link||'#')+'" target="_blank" rel="noopener">阅读原文 →</a></div>';
+            h+='</div>';
+        });
+        h+='</div>';
+    }
+    document.getElementById('articlesContainer').innerHTML=h;
+}
+
+function filter() {
+    var t=(document.getElementById('searchBox').value||'').toLowerCase().trim();
+    var c=document.getElementById('countryFilter').value;
+    var vis=false;
+    document.querySelectorAll('.card').forEach(function(card){
+        var ok=true;
+        if(c!=='all'&&card.dataset.country!==c)ok=false;
+        if(t&&ok&&(card.dataset.search||'').indexOf(t)===-1)ok=false;
+        card.style.display=ok?'':'none';
+        if(ok)vis=true;
+    });
+    document.querySelectorAll('.country-group').forEach(function(g){
+        var v=g.querySelectorAll('.card:not([style*="display: none"])').length;
+        g.style.display=v>0?'':'none';
+    });
+    document.getElementById('noResults').style.display=vis?'none':'block';
+}
+
+document.addEventListener('DOMContentLoaded',function(){
+    try{if(localStorage.getItem('nt')==='dark'){document.documentElement.setAttribute('data-theme','dark');document.getElementById('themeToggle').textContent='☀️'}}catch(e){}
+    render();
+    initDateNav();
+    document.getElementById('themeToggle').addEventListener('click',function(){
+        var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+        document.documentElement.setAttribute('data-theme',n);
+        this.textContent=n==='dark'?'☀️':'🌙';
+        try{localStorage.setItem('nt',n)}catch(e){}
+    });
+    var t;document.getElementById('searchBox').addEventListener('input',function(){clearTimeout(t);t=setTimeout(filter,250)});
+    document.getElementById('countryFilter').addEventListener('change',filter);
+    document.addEventListener('keydown',function(e){
+        if((e.ctrlKey||e.metaKey)&&e.key==='k'){e.preventDefault();document.getElementById('searchBox').focus()}
+        if((e.ctrlKey||e.metaKey)&&e.key==='d'&&!e.shiftKey){e.preventDefault();document.getElementById('themeToggle').click()}
+    });
+    console.log('📰 '+DATA.length+' 篇新闻');
+});
+
+function initDateNav(){
+    if(!ALL_DATES||!ALL_DATES.length)return;
+    // 找到当天在所有日期中的索引
+    var curIdx=-1;
+    for(var i=0;i<ALL_DATES.length;i++){if(ALL_DATES[i].date===DATE){curIdx=i;break;}}
+
+    // 填充日期下拉框
+    var sel=document.getElementById('datePicker');
+    ALL_DATES.forEach(function(d){
+        var opt=document.createElement('option');
+        opt.value=d.date;
+        // 显示格式: "6月12日 · 16篇 · 8国"
+        var parts=d.date.split('-');
+        var label=parseInt(parts[1])+'月'+parseInt(parts[2])+'日 · '+d.articles+'篇 · '+d.countries+'国';
+        if(d.date===DATE)label='📍 '+label;
+        opt.textContent=label;
+        if(d.date===DATE)opt.selected=true;
+        sel.appendChild(opt);
+    });
+    sel.addEventListener('change',function(){
+        var v=this.value;
+        if(v!==DATE)window.location.href='news_'+v+'.html';
+    });
+
+    // 前后天按钮
+    var btnPrev=document.getElementById('btnPrev');
+    var btnNext=document.getElementById('btnNext');
+    if(curIdx<=0)btnPrev.classList.add('disabled');
+    else btnPrev.addEventListener('click',function(e){e.preventDefault();if(curIdx>0)window.location.href='news_'+ALL_DATES[curIdx-1].date+'.html';});
+    if(curIdx>=ALL_DATES.length-1)btnNext.classList.add('disabled');
+    else btnNext.addEventListener('click',function(e){e.preventDefault();if(curIdx<ALL_DATES.length-1)window.location.href='news_'+ALL_DATES[curIdx+1].date+'.html';});
+
+    // 键盘左右箭头翻页
+    document.addEventListener('keydown',function(e){
+        if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
+        if(e.key==='ArrowLeft'&&curIdx>0)window.location.href='news_'+ALL_DATES[curIdx-1].date+'.html';
+        if(e.key==='ArrowRight'&&curIdx<ALL_DATES.length-1)window.location.href='news_'+ALL_DATES[curIdx+1].date+'.html';
+    });
+}
+</script>
+</body>
+</html>
