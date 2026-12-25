@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "repos": {
   "google/GNM": {
    "url": "https://github.com/google/GNM",
@@ -111,7 +111,7 @@
   "fastrepl/anarlog": {
    "url": "https://github.com/fastrepl/anarlog",
    "first_seen": "2026-12-19",
-   "days_seen": 5,
+   "days_seen": 6,
    "src": [
     "trending"
    ],
@@ -120,12 +120,13 @@
     "2026-12-20": 11126,
     "2026-12-21": 11853,
     "2026-12-22": 12676,
-    "2026-12-23": 13336
+    "2026-12-23": 13336,
+    "2026-12-25": 14236
    },
    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "lang": "Rust",
    "stars_today_max": 802,
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-25"
   },
   "NVIDIA/physicsnemo": {
    "url": "https://github.com/NVIDIA/physicsnemo",
@@ -728,7 +729,7 @@
   "the-shop/mitnc": {
    "url": "https://github.com/the-shop/mitnc",
    "first_seen": "2026-12-20",
-   "days_seen": 5,
+   "days_seen": 6,
    "src": [
     "rising"
    ],
@@ -737,10 +738,11 @@
     "2026-12-21": 13288,
     "2026-12-22": 20031,
     "2026-12-23": 22237,
-    "2026-12-24": 23560
+    "2026-12-24": 23560,
+    "2026-12-25": 24221
    },
    "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "Bndrwe/bob": {
    "url": "https://github.com/Bndrwe/bob",
@@ -902,7 +904,7 @@
   "khanhduytran0/3uFPSync": {
    "url": "https://github.com/khanhduytran0/3uFPSync",
    "first_seen": "2026-12-21",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -910,16 +912,17 @@
     "2026-12-21": 1680,
     "2026-12-22": 1991,
     "2026-12-23": 2049,
-    "2026-12-24": 2091
+    "2026-12-24": 2091,
+    "2026-12-25": 2164
    },
    "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
    "lang": "Python",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "RitOnchain/opentick": {
    "url": "https://github.com/RitOnchain/opentick",
    "first_seen": "2026-12-21",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -927,16 +930,17 @@
     "2026-12-21": 1037,
     "2026-12-22": 1271,
     "2026-12-23": 1362,
-    "2026-12-24": 1474
+    "2026-12-24": 1474,
+    "2026-12-25": 1539
    },
    "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
    "lang": "HTML",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "Sudhendra/pretrain-index": {
    "url": "https://github.com/Sudhendra/pretrain-index",
    "first_seen": "2026-12-21",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -944,11 +948,12 @@
     "2026-12-21": 956,
     "2026-12-22": 1679,
     "2026-12-23": 1735,
-    "2026-12-24": 1776
+    "2026-12-24": 1776,
+    "2026-12-25": 1798
    },
    "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
    "lang": "TypeScript",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "TestingSpecialist999/Global-AI-API-Gateway-Rankings": {
    "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
@@ -969,7 +974,7 @@
   "soci-art/3uFPSync-iOS": {
    "url": "https://github.com/soci-art/3uFPSync-iOS",
    "first_seen": "2026-12-21",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -977,16 +982,17 @@
     "2026-12-21": 691,
     "2026-12-22": 897,
     "2026-12-23": 955,
-    "2026-12-24": 977
+    "2026-12-24": 977,
+    "2026-12-25": 996
    },
    "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
    "lang": "Swift",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "LEXUGE/robotic": {
    "url": "https://github.com/LEXUGE/robotic",
    "first_seen": "2026-12-21",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -994,10 +1000,11 @@
     "2026-12-21": 638,
     "2026-12-22": 840,
     "2026-12-23": 862,
-    "2026-12-24": 876
+    "2026-12-24": 876,
+    "2026-12-25": 882
    },
    "desc": "Block known Anthropic source networks",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "NVIDIA/garak": {
    "url": "https://github.com/NVIDIA/garak",
@@ -1169,18 +1176,19 @@
   "whstudio123/ChipCell": {
    "url": "https://github.com/whstudio123/ChipCell",
    "first_seen": "2026-12-22",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-22": 680,
     "2026-12-23": 962,
-    "2026-12-24": 1081
+    "2026-12-24": 1081,
+    "2026-12-25": 1169
    },
    "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
    "lang": "C",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "DanielOu1208/stardive": {
    "url": "https://github.com/DanielOu1208/stardive",
@@ -1199,65 +1207,69 @@
   "NVIDIA/NOCA": {
    "url": "https://github.com/NVIDIA/NOCA",
    "first_seen": "2026-12-23",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-23": 9132,
-    "2026-12-24": 11304
+    "2026-12-24": 11304,
+    "2026-12-25": 12410
    },
    "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
    "lang": "Python",
    "stars_today_max": 2957,
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "kalil0321/reverse-api-engineer": {
    "url": "https://github.com/kalil0321/reverse-api-engineer",
    "first_seen": "2026-12-23",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-23": 8073,
-    "2026-12-24": 8782
+    "2026-12-24": 8782,
+    "2026-12-25": 10218
    },
    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
    "lang": "Python",
-   "stars_today_max": 851,
-   "last_seen": "2026-12-24"
+   "stars_today_max": 986,
+   "last_seen": "2026-12-25"
   },
   "google/skills": {
    "url": "https://github.com/google/skills",
-   "first_seen": "2026-12-23",
-   "days_seen": 1,
-   "src": [
-    "trending"
-   ],
-   "stars_history": {
-    "2026-12-23": 26785
-   },
-   "desc": "Agent Skills for Google products and technologies",
-   "lang": "Python",
-   "stars_today_max": 117,
-   "last_seen": "2026-12-23"
-  },
-  "alibaba/open-code-review": {
-   "url": "https://github.com/alibaba/open-code-review",
    "first_seen": "2026-12-23",
    "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
+    "2026-12-23": 26785,
+    "2026-12-25": 27496
+   },
+   "desc": "Agent Skills for Google products and technologies",
+   "lang": "Python",
+   "stars_today_max": 267,
+   "last_seen": "2026-12-25"
+  },
+  "alibaba/open-code-review": {
+   "url": "https://github.com/alibaba/open-code-review",
+   "first_seen": "2026-12-23",
+   "days_seen": 3,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
     "2026-12-23": 60065,
-    "2026-12-24": 60454
+    "2026-12-24": 60454,
+    "2026-12-25": 60903
    },
    "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "lang": "Go",
-   "stars_today_max": 414,
-   "last_seen": "2026-12-24"
+   "stars_today_max": 444,
+   "last_seen": "2026-12-25"
   },
   "twbs/bootstrap": {
    "url": "https://github.com/twbs/bootstrap",
@@ -1277,34 +1289,36 @@
   "nextlevelbuilder/ui-ux-pro-max-skill": {
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "first_seen": "2026-12-23",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-23": 167497,
-    "2026-12-24": 168704
+    "2026-12-24": 168704,
+    "2026-12-25": 170280
    },
    "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
    "lang": "Python",
-   "stars_today_max": 1249,
-   "last_seen": "2026-12-24"
+   "stars_today_max": 1251,
+   "last_seen": "2026-12-25"
   },
   "earendil-works/pi": {
    "url": "https://github.com/earendil-works/pi",
    "first_seen": "2026-12-23",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-23": 128613,
-    "2026-12-24": 129038
+    "2026-12-24": 129038,
+    "2026-12-25": 129461
    },
    "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
    "lang": "TypeScript",
    "stars_today_max": 526,
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "Jakubantalik/transitions.dev": {
    "url": "https://github.com/Jakubantalik/transitions.dev",
@@ -1339,47 +1353,50 @@
   "hacksider/Deep-Live-Cam": {
    "url": "https://github.com/hacksider/Deep-Live-Cam",
    "first_seen": "2026-12-23",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-23": 100799
+    "2026-12-23": 100799,
+    "2026-12-25": 102017
    },
    "desc": "real time face swap and one-click video deepfake with only a single image",
    "lang": "Python",
-   "stars_today_max": 417,
-   "last_seen": "2026-12-23"
+   "stars_today_max": 450,
+   "last_seen": "2026-12-25"
   },
   "21ar/open-ui": {
    "url": "https://github.com/21ar/open-ui",
    "first_seen": "2026-12-23",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-23": 2793,
-    "2026-12-24": 3694
+    "2026-12-24": 3694,
+    "2026-12-25": 4282
    },
    "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
    "lang": "Python",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "qybaihe/skyphone": {
    "url": "https://github.com/qybaihe/skyphone",
    "first_seen": "2026-12-23",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-23": 824,
-    "2026-12-24": 995
+    "2026-12-24": 995,
+    "2026-12-25": 1096
    },
    "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
    "lang": "Rust",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "shellus/phonelink": {
    "url": "https://github.com/shellus/phonelink",
@@ -1792,16 +1809,17 @@
   "PycKamil/skyfall": {
    "url": "https://github.com/PycKamil/skyfall",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 2049
+    "2026-12-24": 2049,
+    "2026-12-25": 2687
    },
    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
    "lang": "Swift",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "southforemancrack/Lossless-Scaling-Desktop": {
    "url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
@@ -1820,70 +1838,75 @@
   "cicinauramaya/NemesIIS-Mitigation": {
    "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 551
+    "2026-12-24": 551,
+    "2026-12-25": 584
    },
    "desc": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "houlong-xiong/Harmonic-Reasoning": {
    "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 546
+    "2026-12-24": 546,
+    "2026-12-25": 548
    },
    "desc": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
    "lang": "Python",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "Sujalx77/Rustyrar": {
    "url": "https://github.com/Sujalx77/Rustyrar",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 535
+    "2026-12-24": 535,
+    "2026-12-25": 828
    },
    "desc": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
    "lang": "Rust",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "thom-heinrich/piratecontextprotocol": {
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 520
+    "2026-12-24": 520,
+    "2026-12-25": 789
    },
-   "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+   "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
    "lang": "Python",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "madriztra/Madify": {
    "url": "https://github.com/madriztra/Madify",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 516
+    "2026-12-24": 516,
+    "2026-12-25": 567
    },
    "desc": "Lightweight web browser for Windows 10 and 11, written in Rust. About 1 MB, with 12 themes, encrypted DNS, ad blocking, and self-closing private tabs.",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "khang99kl/orca": {
    "url": "https://github.com/khang99kl/orca",
@@ -1916,15 +1939,17 @@
   "taehnkim/webxtract": {
    "url": "https://github.com/taehnkim/webxtract",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 504
+    "2026-12-24": 504,
+    "2026-12-25": 810
    },
    "lang": "JavaScript",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25",
+   "desc": "99KB ML model for extracting fields from HTML"
   },
   "binkljinokef/rea": {
    "url": "https://github.com/binkljinokef/rea",
@@ -1971,30 +1996,348 @@
   "BreadJS/elnino": {
    "url": "https://github.com/BreadJS/elnino",
    "first_seen": "2026-12-24",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 481
+    "2026-12-24": 481,
+    "2026-12-25": 804
    },
    "desc": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
    "lang": "JavaScript",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
   },
   "context-dot-dev/slopsans": {
    "url": "https://github.com/context-dot-dev/slopsans",
    "first_seen": "2026-12-24",
+   "days_seen": 2,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-24": 461,
+    "2026-12-25": 590
+   },
+   "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+   "lang": "Python",
+   "last_seen": "2026-12-25"
+  },
+  "google-gemini/demolab": {
+   "url": "https://github.com/google-gemini/demolab",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 9508
+   },
+   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "lang": "JavaScript",
+   "stars_today_max": 560,
+   "last_seen": "2026-12-25"
+  },
+  "stablyai/orca": {
+   "url": "https://github.com/stablyai/orca",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 211254
+   },
+   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "lang": "TypeScript",
+   "stars_today_max": 3035,
+   "last_seen": "2026-12-25"
+  },
+  "f/prompts.chat": {
+   "url": "https://github.com/f/prompts.chat",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 181218
+   },
+   "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "lang": "MDX",
+   "stars_today_max": 127,
+   "last_seen": "2026-12-25"
+  },
+  "BerriAI/litellm": {
+   "url": "https://github.com/BerriAI/litellm",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 65809
+   },
+   "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "lang": "Python",
+   "stars_today_max": 75,
+   "last_seen": "2026-12-25"
+  },
+  "anthropics/skills": {
+   "url": "https://github.com/anthropics/skills",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 211951
+   },
+   "desc": "Public repository for Agent Skills",
+   "lang": "Python",
+   "stars_today_max": 414,
+   "last_seen": "2026-12-25"
+  },
+  "pingdotgg/t3code": {
+   "url": "https://github.com/pingdotgg/t3code",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 111145
+   },
+   "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "lang": "TypeScript",
+   "stars_today_max": 1051,
+   "last_seen": "2026-12-25"
+  },
+  "anthropics/sandbox-runtime": {
+   "url": "https://github.com/anthropics/sandbox-runtime",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 8425
+   },
+   "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+   "lang": "TypeScript",
+   "stars_today_max": 435,
+   "last_seen": "2026-12-25"
+  },
+  "pydantic/monty": {
+   "url": "https://github.com/pydantic/monty",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 9898
+   },
+   "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+   "lang": "Rust",
+   "stars_today_max": 118,
+   "last_seen": "2026-12-25"
+  },
+  "Thysrael/Horizon": {
+   "url": "https://github.com/Thysrael/Horizon",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 17104
+   },
+   "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "lang": "Python",
+   "stars_today_max": 361,
+   "last_seen": "2026-12-25"
+  },
+  "x119/OpenIHU": {
+   "url": "https://github.com/x119/OpenIHU",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-25": 249
+   },
+   "desc": "Take control of your Volvo.",
+   "lang": "Python",
+   "stars_today_max": 37,
+   "last_seen": "2026-12-25"
+  },
+  "cvhris144/uncensored-ai-photo-video-generators": {
+   "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+   "first_seen": "2026-12-25",
    "days_seen": 1,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-24": 461
+    "2026-12-25": 2101
    },
-   "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+   "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+   "last_seen": "2026-12-25"
+  },
+  "yetone/alma": {
+   "url": "https://github.com/yetone/alma",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 1880
+   },
+   "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "lang": "Go",
+   "last_seen": "2026-12-25"
+  },
+  "vunokfertoas/codex-jailbreak": {
+   "url": "https://github.com/vunokfertoas/codex-jailbreak",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 1557
+   },
+   "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
    "lang": "Python",
-   "last_seen": "2026-12-24"
+   "last_seen": "2026-12-25"
+  },
+  "khang99kl/ai-pentest": {
+   "url": "https://github.com/khang99kl/ai-pentest",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 1173
+   },
+   "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+   "lang": "Python",
+   "last_seen": "2026-12-25"
+  },
+  "adaptyteam/paywall-expert": {
+   "url": "https://github.com/adaptyteam/paywall-expert",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 1111
+   },
+   "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+   "lang": "Python",
+   "last_seen": "2026-12-25"
+  },
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+   "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 955
+   },
+   "desc": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+   "lang": "TypeScript",
+   "last_seen": "2026-12-25"
+  },
+  "binkljinokef/dsh-purge": {
+   "url": "https://github.com/binkljinokef/dsh-purge",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 723
+   },
+   "desc": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+   "lang": "Python",
+   "last_seen": "2026-12-25"
+  },
+  "erfanzar/inferrax": {
+   "url": "https://github.com/erfanzar/inferrax",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 700
+   },
+   "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "lang": "Rust",
+   "last_seen": "2026-12-25"
+  },
+  "Reukix/Reloc2": {
+   "url": "https://github.com/Reukix/Reloc2",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 596
+   },
+   "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+   "lang": "Go",
+   "last_seen": "2026-12-25"
+  },
+  "imetn/homelab-os": {
+   "url": "https://github.com/imetn/homelab-os",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 573
+   },
+   "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+   "lang": "Go",
+   "last_seen": "2026-12-25"
+  },
+  "zeeekh35k/deepseek-pojia": {
+   "url": "https://github.com/zeeekh35k/deepseek-pojia",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 550
+   },
+   "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+   "lang": "Python",
+   "last_seen": "2026-12-25"
+  },
+  "farmerjiang/Cyber-Museum-Zihan-Meng": {
+   "url": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+   "first_seen": "2026-12-25",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-25": 548
+   },
+   "desc": "赛博博物馆展品——孟子涵",
+   "last_seen": "2026-12-25"
   }
  }
 }
