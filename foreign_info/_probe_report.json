@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30T22:46:05.442375",
+  "generated": "2026-12-31T22:39:48.598500",
   "total_sources": 15,
   "ok_sources": 15,
-  "total_items": 243,
+  "total_items": 246,
   "results": {
     "Pekingnology": {
       "url": "https://www.pekingnology.com/feed",
@@ -16,16 +16,16 @@
       "count": 20,
       "error": null
     },
-    "Atlantic Council": {
-      "url": "https://www.atlanticcouncil.org/feed/",
-      "ok": true,
-      "count": 1,
-      "error": null
-    },
     "MacroPolo": {
       "url": "https://macropolo.org/feed/",
       "ok": true,
       "count": 10,
+      "error": null
+    },
+    "Atlantic Council": {
+      "url": "https://www.atlanticcouncil.org/feed/",
+      "ok": true,
+      "count": 2,
       "error": null
     },
     "PIIE": {
@@ -34,10 +34,10 @@
       "count": 3,
       "error": null
     },
-    "Lowy Institute": {
-      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
+    "The Diplomat": {
+      "url": "https://thediplomat.com/feed/",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "Rhodium Group": {
@@ -46,16 +46,16 @@
       "count": 2,
       "error": null
     },
-    "The Diplomat": {
-      "url": "https://thediplomat.com/feed/",
+    "Lowy Institute": {
+      "url": "https://www.lowyinstitute.org/the-interpreter/rss",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "error": null
     },
-    "MERICS": {
-      "url": "https://merics.org/en/rss",
+    "SCMP Politics": {
+      "url": "https://www.scmp.com/rss/323046/feed/",
       "ok": true,
-      "count": 20,
+      "count": 30,
       "error": null
     },
     "SCMP China": {
@@ -64,10 +64,10 @@
       "count": 30,
       "error": null
     },
-    "SCMP Politics": {
-      "url": "https://www.scmp.com/rss/323046/feed/",
+    "MERICS": {
+      "url": "https://merics.org/en/rss",
       "ok": true,
-      "count": 30,
+      "count": 20,
       "error": null
     },
     "Brookings China": {
