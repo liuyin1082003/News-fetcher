@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "repos": {
   "google/GNM": {
    "url": "https://github.com/google/GNM",
@@ -79,19 +79,20 @@
   "mattpocock/skills": {
    "url": "https://github.com/mattpocock/skills",
    "first_seen": "2026-12-19",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-19": 352628,
     "2026-12-20": 353104,
-    "2026-12-30": 361057
+    "2026-12-30": 361057,
+    "2026-12-31": 362592
    },
    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
    "lang": "Shell",
-   "stars_today_max": 1170,
-   "last_seen": "2026-12-30"
+   "stars_today_max": 1689,
+   "last_seen": "2026-12-31"
   },
   "commaai/openpilot": {
    "url": "https://github.com/commaai/openpilot",
@@ -2486,7 +2487,7 @@
   "0x0funky/agent-sprite-forge": {
    "url": "https://github.com/0x0funky/agent-sprite-forge",
    "first_seen": "2026-12-26",
-   "days_seen": 5,
+   "days_seen": 6,
    "src": [
     "trending"
    ],
@@ -2495,12 +2496,13 @@
     "2026-12-27": 8105,
     "2026-12-28": 9262,
     "2026-12-29": 11269,
-    "2026-12-30": 13391
+    "2026-12-30": 13391,
+    "2026-12-31": 14982
    },
    "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
    "lang": "Python",
-   "stars_today_max": 2086,
-   "last_seen": "2026-12-30"
+   "stars_today_max": 2326,
+   "last_seen": "2026-12-31"
   },
   "fursonek/smooth": {
    "url": "https://github.com/fursonek/smooth",
@@ -2523,7 +2525,7 @@
   "Symbolia-Assurance/hybrid-cls-v2": {
    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
    "first_seen": "2026-12-26",
-   "days_seen": 5,
+   "days_seen": 6,
    "src": [
     "rising"
    ],
@@ -2532,11 +2534,12 @@
     "2026-12-27": 1043,
     "2026-12-28": 1091,
     "2026-12-29": 1118,
-    "2026-12-30": 1133
+    "2026-12-30": 1133,
+    "2026-12-31": 1151
    },
    "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
    "lang": "Python",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "pingdotgg/t3os": {
    "url": "https://github.com/pingdotgg/t3os",
@@ -2601,7 +2604,7 @@
   "anomalyco/bloodshot": {
    "url": "https://github.com/anomalyco/bloodshot",
    "first_seen": "2026-12-26",
-   "days_seen": 5,
+   "days_seen": 6,
    "src": [
     "rising"
    ],
@@ -2610,11 +2613,12 @@
     "2026-12-27": 3086,
     "2026-12-28": 4718,
     "2026-12-29": 6096,
-    "2026-12-30": 6979
+    "2026-12-30": 6979,
+    "2026-12-31": 7824
    },
    "desc": "A code-first film studio written in Blood",
    "lang": "C",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "zidhuship/silvex": {
    "url": "https://github.com/zidhuship/silvex",
@@ -2743,19 +2747,20 @@
   "opendatalab/MinerU": {
    "url": "https://github.com/opendatalab/MinerU",
    "first_seen": "2026-12-27",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-27": 86406,
     "2026-12-28": 87354,
-    "2026-12-29": 88540
+    "2026-12-29": 88540,
+    "2026-12-31": 89886
    },
    "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
    "lang": "Python",
    "stars_today_max": 1071,
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-31"
   },
   "agegr/pi-web": {
    "url": "https://github.com/agegr/pi-web",
@@ -2776,7 +2781,7 @@
   "context-dot-dev/blood-browser": {
    "url": "https://github.com/context-dot-dev/blood-browser",
    "first_seen": "2026-12-27",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -2784,11 +2789,12 @@
     "2026-12-27": 2175,
     "2026-12-28": 3386,
     "2026-12-29": 4385,
-    "2026-12-30": 5011
+    "2026-12-30": 5011,
+    "2026-12-31": 5578
    },
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
    "lang": "JavaScript",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "arezoumarita2-spec/ai-image-video-generators-no-filter": {
    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
@@ -2836,7 +2842,7 @@
   "rysana-os/ftlc": {
    "url": "https://github.com/rysana-os/ftlc",
    "first_seen": "2026-12-27",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -2844,16 +2850,17 @@
     "2026-12-27": 974,
     "2026-12-28": 1684,
     "2026-12-29": 1951,
-    "2026-12-30": 2064
+    "2026-12-30": 2064,
+    "2026-12-31": 2177
    },
    "desc": "FTLC is a C and C++ compiler",
    "lang": "C++",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "brocketdesign/cat-cursor": {
    "url": "https://github.com/brocketdesign/cat-cursor",
    "first_seen": "2026-12-27",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -2861,16 +2868,17 @@
     "2026-12-27": 848,
     "2026-12-28": 1173,
     "2026-12-29": 1525,
-    "2026-12-30": 1662
+    "2026-12-30": 1662,
+    "2026-12-31": 1749
    },
    "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
    "lang": "Swift",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "Revealer-team/Terminus": {
    "url": "https://github.com/Revealer-team/Terminus",
    "first_seen": "2026-12-27",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -2878,10 +2886,11 @@
     "2026-12-27": 792,
     "2026-12-28": 982,
     "2026-12-29": 1082,
-    "2026-12-30": 1129
+    "2026-12-30": 1129,
+    "2026-12-31": 1186
    },
    "lang": "Objective-C",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "gwevans/skills": {
    "url": "https://github.com/gwevans/skills",
@@ -2900,7 +2909,7 @@
   "everettjf/PocketNT": {
    "url": "https://github.com/everettjf/PocketNT",
    "first_seen": "2026-12-27",
-   "days_seen": 4,
+   "days_seen": 5,
    "src": [
     "rising"
    ],
@@ -2908,11 +2917,12 @@
     "2026-12-27": 630,
     "2026-12-28": 1335,
     "2026-12-29": 1807,
-    "2026-12-30": 2538
+    "2026-12-30": 2538,
+    "2026-12-31": 3482
    },
    "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
    "lang": "C++",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "Panniantong/Agent-Reach": {
    "url": "https://github.com/Panniantong/Agent-Reach",
@@ -2949,18 +2959,19 @@
   "yushui2022/Moltskin-Browser": {
    "url": "https://github.com/yushui2022/Moltskin-Browser",
    "first_seen": "2026-12-28",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-28": 1273,
-    "2026-12-29": 1813
+    "2026-12-29": 1813,
+    "2026-12-31": 2880
    },
    "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
    "lang": "Python",
    "stars_today_max": 532,
-   "last_seen": "2026-12-29"
+   "last_seen": "2026-12-31"
   },
   "HeyPuter/everything": {
    "url": "https://github.com/HeyPuter/everything",
@@ -3072,18 +3083,19 @@
   "ashhart/HKV": {
    "url": "https://github.com/ashhart/HKV",
    "first_seen": "2026-12-28",
-   "days_seen": 3,
+   "days_seen": 4,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-28": 718,
     "2026-12-29": 783,
-    "2026-12-30": 813
+    "2026-12-30": 813,
+    "2026-12-31": 852
    },
    "desc": "HorizonKV",
    "lang": "Python",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "perfree/deskglaze": {
    "url": "https://github.com/perfree/deskglaze",
@@ -3117,34 +3129,36 @@
   "thisnick/agent-wechat": {
    "url": "https://github.com/thisnick/agent-wechat",
    "first_seen": "2026-12-29",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-29": 4048,
-    "2026-12-30": 5320
+    "2026-12-30": 5320,
+    "2026-12-31": 5789
    },
-   "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-   "lang": "Rust",
+   "desc": "Paused. Updates: thisnick.me/updates",
+   "lang": "HTML",
    "stars_today_max": 1877,
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "BitterSecurity/Decepticon": {
    "url": "https://github.com/BitterSecurity/Decepticon",
    "first_seen": "2026-12-29",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "trending"
    ],
    "stars_history": {
     "2026-12-29": 28615,
-    "2026-12-30": 30635
+    "2026-12-30": 30635,
+    "2026-12-31": 32290
    },
    "desc": "Autonomous Hacking Agent for Red Team",
    "lang": "Python",
    "stars_today_max": 2508,
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "geliatikah/robrun": {
    "url": "https://github.com/geliatikah/robrun",
@@ -3206,32 +3220,34 @@
   "andrewtdiz/anime-pilot": {
    "url": "https://github.com/andrewtdiz/anime-pilot",
    "first_seen": "2026-12-29",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-29": 933,
-    "2026-12-30": 1126
+    "2026-12-30": 1126,
+    "2026-12-31": 1277
    },
    "desc": "An anime character built from code in Clay Engine",
    "lang": "TypeScript",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "zhinea/tinydroid": {
    "url": "https://github.com/zhinea/tinydroid",
    "first_seen": "2026-12-29",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-29": 851,
-    "2026-12-30": 2513
+    "2026-12-30": 2513,
+    "2026-12-31": 3797
    },
    "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-   "lang": "C",
-   "last_seen": "2026-12-30"
+   "lang": "Rust",
+   "last_seen": "2026-12-31"
   },
   "Het-Bhavsar/loop0": {
    "url": "https://github.com/Het-Bhavsar/loop0",
@@ -3251,17 +3267,18 @@
   "Ping-2o/lara-f2": {
    "url": "https://github.com/Ping-2o/lara-f2",
    "first_seen": "2026-12-29",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-29": 726,
-    "2026-12-30": 822
+    "2026-12-30": 822,
+    "2026-12-31": 890
    },
    "desc": "lara customization toolbox ported to the ANE kernel R/W exploit.",
    "lang": "Objective-C",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "sherwinvishesh/bungee": {
    "url": "https://github.com/sherwinvishesh/bungee",
@@ -3280,32 +3297,34 @@
   "AliSharjeell/BUADive": {
    "url": "https://github.com/AliSharjeell/BUADive",
    "first_seen": "2026-12-29",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-29": 682,
-    "2026-12-30": 1032
+    "2026-12-30": 1032,
+    "2026-12-31": 1322
    },
    "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
    "lang": "Rust",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "EddizEge/nobody": {
    "url": "https://github.com/EddizEge/nobody",
    "first_seen": "2026-12-29",
-   "days_seen": 2,
+   "days_seen": 3,
    "src": [
     "rising"
    ],
    "stars_history": {
     "2026-12-29": 673,
-    "2026-12-30": 992
+    "2026-12-30": 992,
+    "2026-12-31": 1155
    },
    "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
    "lang": "TypeScript",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "shinyobjectz/raea": {
    "url": "https://github.com/shinyobjectz/raea",
@@ -3325,88 +3344,94 @@
   "infiniflow/ragflow": {
    "url": "https://github.com/infiniflow/ragflow",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-30": 96776
+    "2026-12-30": 96776,
+    "2026-12-31": 97285
    },
    "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
    "lang": "Go",
-   "stars_today_max": 280,
-   "last_seen": "2026-12-30"
+   "stars_today_max": 635,
+   "last_seen": "2026-12-31"
   },
   "pbakaus/impeccable": {
    "url": "https://github.com/pbakaus/impeccable",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-30": 133157
+    "2026-12-30": 133157,
+    "2026-12-31": 134150
    },
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
    "lang": "Rust",
-   "stars_today_max": 561,
-   "last_seen": "2026-12-30"
+   "stars_today_max": 1065,
+   "last_seen": "2026-12-31"
   },
   "NousResearch/hermes-agent": {
    "url": "https://github.com/NousResearch/hermes-agent",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "trending"
    ],
    "stars_history": {
-    "2026-12-30": 277605
+    "2026-12-30": 277605,
+    "2026-12-31": 278315
    },
    "desc": "The agent that grows with you",
    "lang": "Python",
-   "stars_today_max": 390,
-   "last_seen": "2026-12-30"
+   "stars_today_max": 776,
+   "last_seen": "2026-12-31"
   },
   "andrew-babo/gflow4ai": {
    "url": "https://github.com/andrew-babo/gflow4ai",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 2089
+    "2026-12-30": 2089,
+    "2026-12-31": 2128
    },
    "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
    "lang": "TypeScript",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "NarYuki/Droidmony": {
    "url": "https://github.com/NarYuki/Droidmony",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 1705
+    "2026-12-30": 1705,
+    "2026-12-31": 2784
    },
    "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
    "lang": "Kotlin",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "constantterm/gln": {
    "url": "https://github.com/constantterm/gln",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 1572
+    "2026-12-30": 1572,
+    "2026-12-31": 2584
    },
    "lang": "Lean",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "FogTsuchikage/Lossless-Scaling-Desktop": {
    "url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
@@ -3425,71 +3450,76 @@
   "Keven-Crick/esp32-space-observatory": {
    "url": "https://github.com/Keven-Crick/esp32-space-observatory",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 710
+    "2026-12-30": 710,
+    "2026-12-31": 759
    },
    "desc": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public sharing on ListenToSpace.com.",
    "lang": "Python",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "kklemon/gpucc": {
    "url": "https://github.com/kklemon/gpucc",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 699
+    "2026-12-30": 699,
+    "2026-12-31": 1017
    },
    "desc": "An experimental fully GPU-based C compiler",
    "lang": "Cuda",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "samyin999/busy-clawd": {
    "url": "https://github.com/samyin999/busy-clawd",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 699
+    "2026-12-30": 699,
+    "2026-12-31": 718
    },
    "desc": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
    "lang": "TypeScript",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "SandAI-org/MAGI-2": {
    "url": "https://github.com/SandAI-org/MAGI-2",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 690
+    "2026-12-30": 690,
+    "2026-12-31": 775
    },
    "desc": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
    "lang": "Python",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "saieno/FF6-HD2D": {
    "url": "https://github.com/saieno/FF6-HD2D",
    "first_seen": "2026-12-30",
-   "days_seen": 1,
+   "days_seen": 2,
    "src": [
     "rising"
    ],
    "stars_history": {
-    "2026-12-30": 678
+    "2026-12-30": 678,
+    "2026-12-31": 726
    },
    "desc": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM.",
-   "last_seen": "2026-12-30"
+   "last_seen": "2026-12-31"
   },
   "eymenhuda/elnino-autoloader": {
    "url": "https://github.com/eymenhuda/elnino-autoloader",
@@ -3504,6 +3534,236 @@
    "desc": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42",
    "lang": "JavaScript",
    "last_seen": "2026-12-30"
+  },
+  "cursor/plugins": {
+   "url": "https://github.com/cursor/plugins",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-31": 33001
+   },
+   "desc": "Cursor plugin specification and official plugins",
+   "lang": "TypeScript",
+   "stars_today_max": 2574,
+   "last_seen": "2026-12-31"
+  },
+  "OpenBMB/VoxCPM": {
+   "url": "https://github.com/OpenBMB/VoxCPM",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-31": 46844
+   },
+   "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+   "lang": "Python",
+   "stars_today_max": 495,
+   "last_seen": "2026-12-31"
+  },
+  "coreyhaines31/marketingskills": {
+   "url": "https://github.com/coreyhaines31/marketingskills",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-31": 70045
+   },
+   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "lang": "JavaScript",
+   "stars_today_max": 313,
+   "last_seen": "2026-12-31"
+  },
+  "firecrawl/firecrawl": {
+   "url": "https://github.com/firecrawl/firecrawl",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-31": 226543
+   },
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "lang": "TypeScript",
+   "stars_today_max": 515,
+   "last_seen": "2026-12-31"
+  },
+  "obra/superpowers": {
+   "url": "https://github.com/obra/superpowers",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-31": 346212
+   },
+   "desc": "An agentic skills framework & software development methodology that works.",
+   "lang": "Shell",
+   "stars_today_max": 541,
+   "last_seen": "2026-12-31"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-31": 6167
+   },
+   "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+   "lang": "Rust",
+   "stars_today_max": 1170,
+   "last_seen": "2026-12-31"
+  },
+  "togg53192-cmd/jailbreaks": {
+   "url": "https://github.com/togg53192-cmd/jailbreaks",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "trending"
+   ],
+   "stars_history": {
+    "2026-12-31": 33150
+   },
+   "desc": "LIST OF ALL MY JAILBREAKS",
+   "stars_today_max": 1164,
+   "last_seen": "2026-12-31"
+  },
+  "DeadInternetStudios/wet-pixels": {
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 2349
+   },
+   "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "lang": "Python",
+   "last_seen": "2026-12-31"
+  },
+  "Spynovastaple/Lossless-Scaling-Desktop": {
+   "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 1154
+   },
+   "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "lang": "HTML",
+   "last_seen": "2026-12-31"
+  },
+  "WindySha/WinDroid": {
+   "url": "https://github.com/WindySha/WinDroid",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 1097
+   },
+   "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+   "lang": "C++",
+   "last_seen": "2026-12-31"
+  },
+  "anomalyco/switchblade": {
+   "url": "https://github.com/anomalyco/switchblade",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 910
+   },
+   "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+   "lang": "C",
+   "last_seen": "2026-12-31"
+  },
+  "colombo-77/Trapman": {
+   "url": "https://github.com/colombo-77/Trapman",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 897
+   },
+   "desc": "Endless honeypot maze for AI attack agents",
+   "lang": "JavaScript",
+   "last_seen": "2026-12-31"
+  },
+  "AffPapa/Kaban": {
+   "url": "https://github.com/AffPapa/Kaban",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 820
+   },
+   "desc": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included.",
+   "lang": "Swift",
+   "last_seen": "2026-12-31"
+  },
+  "stlin256/paper-broadside": {
+   "url": "https://github.com/stlin256/paper-broadside",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 709
+   },
+   "desc": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+   "lang": "Python",
+   "last_seen": "2026-12-31"
+  },
+  "farrashaykar/not-just-x": {
+   "url": "https://github.com/farrashaykar/not-just-x",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 666
+   },
+   "desc": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "lang": "JavaScript",
+   "last_seen": "2026-12-31"
+  },
+  "SenmuuuuW/dsh-Grind": {
+   "url": "https://github.com/SenmuuuuW/dsh-Grind",
+   "first_seen": "2026-12-31",
+   "days_seen": 1,
+   "src": [
+    "rising"
+   ],
+   "stars_history": {
+    "2026-12-31": 665
+   },
+   "desc": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
+   "lang": "TypeScript",
+   "last_seen": "2026-12-31"
   }
  }
 }
