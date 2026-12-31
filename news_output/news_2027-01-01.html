@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>国际涉华新闻日报 - 2027-01-01</title>
+<style>
+:root{
+    --bg:#f5f5f5;--card-bg:#fff;--text:#333;--text2:#666;--border:#e0e0e0;
+    --accent:#1a73e8;--accent-lt:#e8f0fe;--tag-bg:#e8f0fe;--tag-text:#1a73e8;
+    --highlight:#ffeb3b;--shadow:0 2px 8px rgba(0,0,0,.08);--hdr-bg:#1a1a2e;--hdr-text:#fff
+}
+[data-theme="dark"]{
+    --bg:#1a1a2e;--card-bg:#16213e;--text:#e0e0e0;--text2:#a0a0a0;--border:#2a2a4a;
+    --accent:#64b5f6;--accent-lt:#1e3a5f;--tag-bg:#1e3a5f;--tag-text:#64b5f6;
+    --highlight:#5c5200;--shadow:0 2px 8px rgba(0,0,0,.3);--hdr-bg:#0d0d1a
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7;transition:background .3s,color .3s;min-height:100vh}
+.header{background:var(--hdr-bg);color:var(--hdr-text);padding:16px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.2)}
+.header h1{font-size:1.4em;font-weight:700}
+.header-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn{padding:8px 16px;border:1px solid var(--border);border-radius:6px;cursor:pointer;font-size:14px;background:var(--card-bg);color:var(--text);transition:all .2s;white-space:nowrap;text-decoration:none}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn-nav{padding:8px 12px;border:1px solid var(--border);border-radius:6px;cursor:pointer;font-size:14px;background:var(--card-bg);color:var(--text);transition:all .2s;white-space:nowrap;text-decoration:none;font-weight:700}
+.btn-nav:hover{border-color:var(--accent);color:var(--accent)}
+.btn-nav.disabled{opacity:.3;pointer-events:none;cursor:default}
+.btn-back{border-color:var(--accent);color:var(--accent);font-weight:500}
+.date-picker{padding:8px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;background:var(--card-bg);color:var(--text);cursor:pointer;min-width:170px;font-weight:600;transition:border-color .2s}
+.date-picker:focus{outline:none;border-color:var(--accent)}
+.search-box{padding:8px 14px;border:1px solid var(--border);border-radius:6px;font-size:14px;background:var(--card-bg);color:var(--text);width:180px;transition:border-color .2s}
+.search-box:focus{outline:none;border-color:var(--accent)}
+.filter-select{padding:8px 12px;border:1px solid var(--border);border-radius:6px;font-size:14px;background:var(--card-bg);color:var(--text);cursor:pointer}
+.container{max-width:1000px;margin:0 auto;padding:24px 20px}
+.summary-bar{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:14px 24px;margin-bottom:20px;display:flex;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--text2);box-shadow:var(--shadow)}
+.summary-bar strong{color:var(--accent);font-size:1.1em}
+.no-results{text-align:center;padding:40px;color:var(--text2);font-size:16px;display:none}
+.country-group{margin-bottom:28px}
+.country-header{font-size:1.2em;font-weight:700;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--accent);color:var(--accent);display:flex;align-items:center;gap:8px}
+.country-header .count{font-size:.8em;font-weight:400;color:var(--text2);margin-left:auto}
+.card{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:18px 22px;margin-bottom:14px;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.card-title{font-size:1.05em;font-weight:600;margin-bottom:8px}
+.card-title a{color:var(--text);text-decoration:none}
+.card-title a:hover{color:var(--accent)}
+.card-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.tag{display:inline-block;padding:2px 10px;border-radius:12px;font-size:12px;font-weight:500;white-space:nowrap}
+.tag-source{background:var(--accent-lt);color:var(--tag-text)}
+.tag-via{background:#fff3e0;color:#e65100}
+[data-theme="dark"] .tag-via{background:#3d2600;color:#ffb74d}
+.card-summary{font-size:14px;color:var(--text2);line-height:1.6;margin-bottom:4px}
+.card-link{font-size:13px}
+.card-link a{color:var(--accent);text-decoration:none}
+.card-link a:hover{text-decoration:underline}
+mark{background:var(--highlight);color:inherit;padding:1px 3px;border-radius:2px}
+.footer{text-align:center;padding:30px;color:var(--text2);font-size:13px;border-top:1px solid var(--border);margin-top:30px}
+.footer a{color:var(--accent)}
+@media print{
+    .header{position:static;background:#fff!important;color:#000!important;box-shadow:none}
+    .card{break-inside:avoid;box-shadow:none}
+    .btn,.search-box,.filter-select,.footer{display:none!important}
+}
+@media(max-width:768px){
+    .header{padding:12px 16px}.header h1{font-size:1.1em}
+    .container{padding:14px 10px}.card{padding:14px 16px}
+}
+</style>
+</head>
+<body>
+
+<!-- NEWS_META: {"articles": 31, "countries": 10} -->
+<div class="header">
+    <h1>📰 国际涉华新闻日报</h1>
+    <div class="header-actions">
+        <a href="#" class="btn btn-nav" id="btnPrev" title="前一天">◀</a>
+        <select class="date-picker" id="datePicker"></select>
+        <a href="#" class="btn btn-nav" id="btnNext" title="后一天">▶</a>
+        <a href="./" class="btn btn-back" title="返回日期列表">📋</a>
+        <input type="text" class="search-box" id="searchBox" placeholder="🔍 搜索..." />
+        <select class="filter-select" id="countryFilter">
+            <option value="all">🌍 全部</option>
+        </select>
+        <button class="btn" id="themeToggle">🌙</button>
+    </div>
+</div>
+
+<div class="container">
+    <div class="summary-bar" id="summaryBar"></div>
+    <div class="no-results" id="noResults">😕 没有匹配的结果，试试换一个搜索词。</div>
+    <div id="articlesContainer"></div>
+</div>
+
+<div class="footer">
+    <p>🤖 由 GitHub Actions 自动生成 · 每日更新 · <a href="https://github.com/liuyin1082003/News-fetcher">查看源码</a></p>
+    <p style="margin-top:6px"><a href="./">📅 查看其他日期的报道</a></p>
+</div>
+
+<script>
+var DATA = [{"title": "Trump hits refined copper imports with 15% tariff", "link": "https://www.koreatimes.co.kr/world/20270101/trump-hits-refined-copper-imports-with-15-tariff?utm_source=rss", "summary": "U.S. President Donald Trump imposed a 15 percent tariff on refined copper imports from January 1, a move that sent global prices surging and is likely to deepen shortages in China and other markets as the metal piles up in the United States. The levies, which will double after one year, are aimed at", "published": "2026-12-31T20:57:02", "source": "Korea Times", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "A scam center was about to sell him for $15,000. He asked ChatGPT for help", "link": "https://www.koreatimes.co.kr/world/20270101/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help?utm_source=rss", "summary": "Trapped in a scam compound in Cambodia, the man was running out of time. A colleague had warned him that the company wanted to sell him. At first, he didn’t believe people were really discussing how much he, a human being, would fetch on the open market. Then he found a Telegram channel where scam w", "published": "2026-12-31T20:57:02", "source": "Korea Times", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "Trump signs 15-year Chinese auto ban, handing win to US automakers", "link": "https://www.koreatimes.co.kr/world/20270101/trump-signs-15-year-chinese-auto-ban-handing-win-to-us-automakers?utm_source=rss", "summary": "WEST PALM BEACH, Fla. — President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years, delivering a victory to American auto companies that are fighting to compete against a booming Chinese auto industry . The Republican president signed the bil", "published": "2026-12-31T20:57:02", "source": "Korea Times", "country": "韩国", "region": "东亚", "via": "RSS"}, {"title": "See how the world’s biggest cities rang in the new year", "link": "https://www.smh.com.au/world/oceania/see-how-the-world-s-biggest-cities-rang-in-the-new-year-20270101-p61pic.html?ref=rss&utm_medium=rss&utm_source=rss_feed", "summary": "From Beijing to Berlin, London to Los Angeles, revellers around the world are welcoming 2027 with fireworks and, in the case of Ukraine and Russia, a new year ceasefire.", "published": "2026-12-31T20:25:29", "source": "Sydney Morning Herald", "country": "澳大利亚", "region": "大洋洲", "via": "RSS"}, {"title": "Trump signs law targeting Chinese vehicle technology over US security fears", "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss", "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.", "published": "2026-12-31T18:20:35", "source": "Al Jazeera", "country": "卡塔尔", "region": "中东", "via": "RSS"}, {"title": "Sydney’s best hangover-busting sangas for the morning after a big night", "link": "https://www.smh.com.au/goodfood/sydney-eating-out/best-breakfast-sandwiches-sydney-20270101-p61o6o.html?ref=rss&utm_medium=rss&utm_source=rss_feed", "summary": "From a cheesy breakfast burrito with double hash browns to a $10 Hong Kong-style classic, these are Good Food’s go-to breakfast sandwiches after a night on the sauce.", "published": "2026-12-31T18:00:00", "source": "Sydney Morning Herald", "country": "澳大利亚", "region": "大洋洲", "via": "RSS"}, {"title": "席 calls on more people in Taiwan to join ’reunification’ cause in New Year message", "link": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece", "summary": "The Chinese President’s comment came as concerns grew over the fate of Taiwan, which U.S. President Donald Trump recently suggested was part of China", "published": "2026-12-31T17:12:47", "source": "The Hindu", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "Why has the US banned Chinese cars?", "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss", "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?", "published": "2026-12-31T15:16:36", "source": "BBC", "country": "英国", "region": "欧洲", "via": "RSS"}, {"title": "Trump signs bill banning Chinese car sales until at least 2042", "link": "https://www.washingtonpost.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-until-least-2042/", "summary": "Chinese automakers were already limited by U.S. tariffs and Biden-era regulations, but the new law is more expansive and can be extended.", "published": "2026-12-31T15:00:00", "source": "Washington Post", "country": "美国", "region": "北美", "via": "RSS"}, {"title": "WHO says household contact of MERS patient in China tests positive", "link": "https://www.straitstimes.com/asia/east-asia/who-says-household-contact-of-mers-patient-in-china-tests-positive", "summary": "China confirmed three MERS cases in Urumqi in December, its first since 2015.", "published": "2026-12-31T14:25:00", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "China strips Politburo member under investigation of parliamentary post", "link": "https://www.straitstimes.com/asia/china-strips-politburo-member-under-investigation-of-parliamentary-post", "summary": "BEIJING, Dec 31 - China has stripped Chen Jining, former Shanghai party chief and a member of China's elite Politburo, of his parliamentary membership, an official notice showed on Thursday, following a meeting of China's top legislators.", "published": "2026-12-31T14:18:42", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "China accused of crackdown on unofficial Christian groups in 2026", "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests", "summary": "Guardian review of data from church and rights groups reveals raids and arrests across the countryChina has been accused by rights organisations and churches of steadily pursuing a crackdown on unregistered Christian groups throughout 2026, with services raided and dozens of people reportedly detain", "published": "2026-12-31T14:18:30", "source": "The Guardian", "country": "英国", "region": "欧洲", "via": "RSS"}, {"title": "Trump signs bill banning Chinese car sales in US for 15 years", "link": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years", "summary": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing.", "published": "2026-12-31T13:48:04", "source": "France 24 (EN)", "country": "法国", "region": "欧洲", "via": "RSS"}, {"title": "Aiways U5: Dieser China-SUV drohte Elektroschrott zu werden – nicht mit diesem Hacker", "link": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss", "summary": "Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club.", "published": "2026-12-31T13:14:00", "source": "Der Spiegel", "country": "德国", "region": "欧洲", "via": "RSS"}, {"title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties", "link": "https://www.straitstimes.com/asia/from-solar-power-to-alleged-spying-trump-strikes-threaten-china-cuba-ties", "summary": "BEIJING, Dec 31 - China has long touted a partnership with Cuba based on a shared socialist ideology and opposition to the US, reinforced with preferential financing and debt relief for Havana and an alleged intelligence presence on the island for Beijing.", "published": "2026-12-31T11:47:22", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "席 says China attains year's major economic goals, expects growth of about 4.6%", "link": "https://www.straitstimes.com/asia/xi-says-china-attains-years-major-economic-goals-expects-growth-of-about-4-6", "summary": "BEIJING, Dec 31 - China has met its main economic and social development goals in 2026, with growth expected at around 4.6%, 席 said on Thursday, indicating that the economy had achieved its official growth target despite slowing momentum towards the end of the year.", "published": "2026-12-31T10:32:35", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "Trump signs bill banning Chinese car sales in US until at least 2042", "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill", "summary": "Lawmakers and automotive firms had sounded ​alarm over national security and job concernsDonald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security conce", "published": "2026-12-31T10:27:05", "source": "The Guardian", "country": "英国", "region": "欧洲", "via": "RSS"}, {"title": "Trump signs bill banning Chinese car sales in U.S. for 15 years", "link": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece", "summary": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China", "published": "2026-12-31T09:45:03", "source": "The Hindu", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "‘Protectionist’: Beijing slams US Bill banning Chinese cars through at least 2042", "link": "https://www.straitstimes.com/asia/east-asia/trump-signs-legislation-to-ban-chinese-cars-through-at-least-20421", "summary": "The move is one of the most significant automotive actions by Washington in decades.", "published": "2026-12-31T08:32:08", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "US: Trump signs bill banning Chinese cars until 2042", "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf", "summary": "The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests.", "published": "2026-12-31T08:22:00", "source": "Deutsche Welle", "country": "德国", "region": "欧洲", "via": "RSS"}, {"title": "Trump signs legislation to ban Chinese cars from US market", "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss", "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.", "published": "2026-12-31T07:20:23", "source": "BBC", "country": "英国", "region": "欧洲", "via": "RSS"}, {"title": "Trump signs legislation to ban Chinese cars through at least 2042", "link": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/", "summary": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.", "published": "2026-12-31T06:37:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "Tightening control, an innovation push in China’s year of contestation", "link": "https://www.thehindu.com/news/international/tightening-control-an-innovation-push-in-chinas-year-of-contestation/article71869220.ece", "summary": "Despite four high-level meetings between Presidents Donald Trump and 席, the sharpening structural rivalry between the world’s two biggest powers was a defining theme for China in 2026", "published": "2026-12-31T06:30:28", "source": "The Hindu", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "China's 席 calls for peaceful Taiwan ties as Trump remarks stir concern", "link": "https://www.straitstimes.com/asia/trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi", "summary": "BEIJING/TAIPEI, Dec 31 - Chinese 席 called on the people of Taiwan to promote peaceful relations and \\\"reunification\\\" with China in his New Year's Eve address on Thursday, striking a softer tone than in previous years.", "published": "2026-12-31T05:41:13", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "Chinese engines are powering new wave of Russian drones, experts say", "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine", "summary": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologiesA new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.Russia’s latest model of attack drone can reach speeds ", "published": "2026-12-31T05:00:43", "source": "The Guardian", "country": "英国", "region": "欧洲", "via": "RSS"}, {"title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028", "link": "https://www.thehindu.com/news/international/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/article71875330.ece", "summary": "The commerce ‌ministry said it would ​continue exempting certain Canadian imports from tariffs imposed under anti-discrimination ⁠measures over the same two-year period", "published": "2026-12-31T04:44:31", "source": "The Hindu", "country": "印度", "region": "南亚", "via": "RSS"}, {"title": "席 tells Putin he wants to ‘maintain close exchanges’ in 2027", "link": "https://www.straitstimes.com/asia/east-asia/xi-tells-putin-will-maintain-close-exchanges-in-2027-state-media", "summary": "China-Russia relations have made “new and important progress”.", "published": "2026-12-31T03:28:00", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "China reliant on foreign chipmaking gear as US curbs loom, records show", "link": "https://www.straitstimes.com/asia/east-asia/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show", "summary": "It exposes a vulnerability in Beijing’s semiconductor self-sufficiency drive.", "published": "2026-12-31T03:00:00", "source": "Straits Times", "country": "新加坡", "region": "东南亚", "via": "RSS"}, {"title": "Takaichi’s military buildup complicates bid to mend China ties", "link": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/china-japan-relations-defense-takaichi/", "summary": "The very country Takaichi seeks to bring back to the negotiating table is also the one against which much of Japan's military buildup is geared.", "published": "2026-12-31T02:48:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "席 has reasons to wait on Taiwan despite Trump invasion warning", "link": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/", "summary": "Though U.S. President Donald Trump has reportedly called a Chinese invasion of Taiwan \"inevitable,\" there are good reasons to wait.", "published": "2026-12-31T01:08:00", "source": "Japan Times", "country": "日本", "region": "东亚", "via": "RSS"}, {"title": "Hundreds of millions at risk from Chinese shopping app malware", "link": "https://cnn.it/40OSomK", "summary": "", "published": "", "source": "CNN", "country": "美国", "region": "北美", "via": "RSS"}];
+var DATE = '2027-01-01';
+var REPO = 'liuyin1082003/News-fetcher';
+var ALL_DATES = [{"date": "2027-01-01", "articles": 31, "countries": 10}, {"date": "2026-12-31", "articles": 27, "countries": 11}, {"date": "2026-12-30", "articles": 30, "countries": 10}, {"date": "2026-12-29", "articles": 16, "countries": 8}, {"date": "2026-12-28", "articles": 11, "countries": 6}, {"date": "2026-12-27", "articles": 11, "countries": 6}, {"date": "2026-12-26", "articles": 22, "countries": 9}, {"date": "2026-12-25", "articles": 31, "countries": 9}, {"date": "2026-12-24", "articles": 32, "countries": 9}, {"date": "2026-12-23", "articles": 42, "countries": 11}, {"date": "2026-12-22", "articles": 26, "countries": 10}, {"date": "2026-12-21", "articles": 14, "countries": 6}, {"date": "2026-12-20", "articles": 12, "countries": 6}, {"date": "2026-12-19", "articles": 32, "countries": 9}, {"date": "2026-12-18", "articles": 40, "countries": 10}, {"date": "2026-12-17", "articles": 29, "countries": 8}, {"date": "2026-12-16", "articles": 28, "countries": 9}, {"date": "2026-12-15", "articles": 30, "countries": 9}, {"date": "2026-12-14", "articles": 27, "countries": 10}, {"date": "2026-12-13", "articles": 11, "countries": 7}, {"date": "2026-12-12", "articles": 21, "countries": 7}, {"date": "2026-12-11", "articles": 29, "countries": 9}, {"date": "2026-12-10", "articles": 27, "countries": 8}, {"date": "2026-12-09", "articles": 42, "countries": 9}, {"date": "2026-12-08", "articles": 42, "countries": 10}, {"date": "2026-12-07", "articles": 18, "countries": 8}, {"date": "2026-12-06", "articles": 23, "countries": 8}, {"date": "2026-12-05", "articles": 30, "countries": 8}, {"date": "2026-12-04", "articles": 52, "countries": 12}, {"date": "2026-12-03", "articles": 45, "countries": 11}, {"date": "2026-12-01", "articles": 24, "countries": 10}, {"date": "2026-11-30", "articles": 22, "countries": 8}, {"date": "2026-11-29", "articles": 25, "countries": 10}, {"date": "2026-11-28", "articles": 20, "countries": 9}, {"date": "2026-11-27", "articles": 24, "countries": 10}, {"date": "2026-11-26", "articles": 51, "countries": 10}, {"date": "2026-11-25", "articles": 49, "countries": 12}, {"date": "2026-11-24", "articles": 29, "countries": 11}, {"date": "2026-11-23", "articles": 21, "countries": 9}, {"date": "2026-11-22", "articles": 24, "countries": 10}, {"date": "2026-11-21", "articles": 44, "countries": 10}, {"date": "2026-11-20", "articles": 69, "countries": 13}, {"date": "2026-11-19", "articles": 58, "countries": 9}, {"date": "2026-11-18", "articles": 54, "countries": 10}, {"date": "2026-11-17", "articles": 43, "countries": 11}, {"date": "2026-11-16", "articles": 23, "countries": 8}, {"date": "2026-11-15", "articles": 28, "countries": 12}, {"date": "2026-11-14", "articles": 41, "countries": 9}, {"date": "2026-11-13", "articles": 33, "countries": 10}, {"date": "2026-11-12", "articles": 31, "countries": 10}, {"date": "2026-11-11", "articles": 20, "countries": 9}, {"date": "2026-11-10", "articles": 45, "countries": 10}, {"date": "2026-11-09", "articles": 10, "countries": 6}, {"date": "2026-11-08", "articles": 20, "countries": 7}, {"date": "2026-11-07", "articles": 19, "countries": 9}, {"date": "2026-11-06", "articles": 20, "countries": 8}, {"date": "2026-11-05", "articles": 14, "countries": 5}, {"date": "2026-11-04", "articles": 11, "countries": 6}, {"date": "2026-11-03", "articles": 21, "countries": 8}, {"date": "2026-11-02", "articles": 11, "countries": 6}, {"date": "2026-11-01", "articles": 6, "countries": 4}, {"date": "2026-10-31", "articles": 23, "countries": 6}, {"date": "2026-10-30", "articles": 40, "countries": 8}, {"date": "2026-10-29", "articles": 23, "countries": 9}, {"date": "2026-10-28", "articles": 12, "countries": 5}, {"date": "2026-10-27", "articles": 17, "countries": 7}, {"date": "2026-10-26", "articles": 18, "countries": 8}, {"date": "2026-10-25", "articles": 32, "countries": 9}, {"date": "2026-10-24", "articles": 25, "countries": 9}, {"date": "2026-10-23", "articles": 20, "countries": 9}, {"date": "2026-10-22", "articles": 18, "countries": 7}, {"date": "2026-10-21", "articles": 22, "countries": 7}, {"date": "2026-10-20", "articles": 14, "countries": 6}, {"date": "2026-10-19", "articles": 12, "countries": 7}, {"date": "2026-10-18", "articles": 10, "countries": 8}, {"date": "2026-10-17", "articles": 21, "countries": 8}, {"date": "2026-10-16", "articles": 17, "countries": 9}, {"date": "2026-10-15", "articles": 25, "countries": 9}, {"date": "2026-10-14", "articles": 15, "countries": 7}, {"date": "2026-10-13", "articles": 14, "countries": 6}, {"date": "2026-10-12", "articles": 9, "countries": 6}, {"date": "2026-10-11", "articles": 19, "countries": 7}, {"date": "2026-10-10", "articles": 19, "countries": 8}, {"date": "2026-10-09", "articles": 16, "countries": 10}, {"date": "2026-10-08", "articles": 17, "countries": 9}, {"date": "2026-10-07", "articles": 13, "countries": 7}, {"date": "2026-10-06", "articles": 18, "countries": 8}, {"date": "2026-10-05", "articles": 14, "countries": 10}, {"date": "2026-10-04", "articles": 16, "countries": 7}, {"date": "2026-10-03", "articles": 19, "countries": 8}, {"date": "2026-10-02", "articles": 16, "countries": 6}, {"date": "2026-10-01", "articles": 23, "countries": 8}, {"date": "2026-09-30", "articles": 24, "countries": 8}, {"date": "2026-09-29", "articles": 21, "countries": 9}, {"date": "2026-09-28", "articles": 22, "countries": 9}, {"date": "2026-09-27", "articles": 26, "countries": 8}, {"date": "2026-09-26", "articles": 39, "countries": 12}, {"date": "2026-09-25", "articles": 57, "countries": 10}, {"date": "2026-09-24", "articles": 36, "countries": 8}, {"date": "2026-09-23", "articles": 32, "countries": 8}, {"date": "2026-09-22", "articles": 37, "countries": 9}, {"date": "2026-09-21", "articles": 19, "countries": 8}, {"date": "2026-09-20", "articles": 23, "countries": 9}, {"date": "2026-09-19", "articles": 19, "countries": 8}, {"date": "2026-09-18", "articles": 35, "countries": 10}, {"date": "2026-09-17", "articles": 20, "countries": 6}, {"date": "2026-09-16", "articles": 28, "countries": 11}, {"date": "2026-09-15", "articles": 24, "countries": 9}, {"date": "2026-09-14", "articles": 18, "countries": 7}, {"date": "2026-09-13", "articles": 30, "countries": 11}, {"date": "2026-09-12", "articles": 22, "countries": 8}, {"date": "2026-09-11", "articles": 23, "countries": 10}, {"date": "2026-09-10", "articles": 14, "countries": 7}, {"date": "2026-09-09", "articles": 20, "countries": 8}, {"date": "2026-09-08", "articles": 15, "countries": 6}, {"date": "2026-09-07", "articles": 20, "countries": 8}, {"date": "2026-09-06", "articles": 22, "countries": 11}, {"date": "2026-09-05", "articles": 21, "countries": 10}, {"date": "2026-09-04", "articles": 27, "countries": 11}, {"date": "2026-09-03", "articles": 24, "countries": 9}, {"date": "2026-09-02", "articles": 31, "countries": 11}, {"date": "2026-09-01", "articles": 38, "countries": 12}, {"date": "2026-08-31", "articles": 34, "countries": 11}, {"date": "2026-08-30", "articles": 37, "countries": 9}, {"date": "2026-08-29", "articles": 56, "countries": 11}, {"date": "2026-08-28", "articles": 51, "countries": 11}, {"date": "2026-08-27", "articles": 54, "countries": 10}, {"date": "2026-08-26", "articles": 42, "countries": 11}, {"date": "2026-08-25", "articles": 29, "countries": 10}, {"date": "2026-08-24", "articles": 25, "countries": 10}, {"date": "2026-08-23", "articles": 12, "countries": 7}, {"date": "2026-08-22", "articles": 38, "countries": 10}, {"date": "2026-08-21", "articles": 31, "countries": 11}, {"date": "2026-08-20", "articles": 29, "countries": 9}, {"date": "2026-08-19", "articles": 17, "countries": 8}, {"date": "2026-08-18", "articles": 17, "countries": 9}, {"date": "2026-08-17", "articles": 5, "countries": 5}, {"date": "2026-08-16", "articles": 16, "countries": 7}, {"date": "2026-08-15", "articles": 29, "countries": 8}, {"date": "2026-08-14", "articles": 29, "countries": 10}, {"date": "2026-08-13", "articles": 29, "countries": 8}, {"date": "2026-08-12", "articles": 17, "countries": 8}, {"date": "2026-08-11", "articles": 28, "countries": 9}, {"date": "2026-08-10", "articles": 26, "countries": 7}, {"date": "2026-08-09", "articles": 28, "countries": 10}, {"date": "2026-08-08", "articles": 17, "countries": 7}, {"date": "2026-08-07", "articles": 23, "countries": 8}, {"date": "2026-08-06", "articles": 19, "countries": 8}, {"date": "2026-08-05", "articles": 16, "countries": 8}, {"date": "2026-08-04", "articles": 11, "countries": 6}, {"date": "2026-08-03", "articles": 16, "countries": 6}, {"date": "2026-08-02", "articles": 10, "countries": 6}, {"date": "2026-08-01", "articles": 21, "countries": 8}, {"date": "2026-07-31", "articles": 25, "countries": 8}, {"date": "2026-07-30", "articles": 24, "countries": 8}, {"date": "2026-07-29", "articles": 20, "countries": 7}, {"date": "2026-07-28", "articles": 23, "countries": 7}, {"date": "2026-07-27", "articles": 19, "countries": 7}, {"date": "2026-07-26", "articles": 12, "countries": 5}, {"date": "2026-07-25", "articles": 22, "countries": 7}, {"date": "2026-07-24", "articles": 25, "countries": 8}, {"date": "2026-07-23", "articles": 20, "countries": 8}, {"date": "2026-07-22", "articles": 27, "countries": 8}, {"date": "2026-07-21", "articles": 26, "countries": 7}, {"date": "2026-07-20", "articles": 18, "countries": 8}, {"date": "2026-07-19", "articles": 15, "countries": 7}, {"date": "2026-07-18", "articles": 35, "countries": 10}, {"date": "2026-07-17", "articles": 25, "countries": 7}, {"date": "2026-07-16", "articles": 25, "countries": 7}, {"date": "2026-07-15", "articles": 12, "countries": 8}, {"date": "2026-07-14", "articles": 16, "countries": 7}, {"date": "2026-07-13", "articles": 20, "countries": 7}, {"date": "2026-07-12", "articles": 29, "countries": 11}, {"date": "2026-07-11", "articles": 39, "countries": 10}, {"date": "2026-07-10", "articles": 31, "countries": 9}, {"date": "2026-07-09", "articles": 19, "countries": 6}, {"date": "2026-07-08", "articles": 29, "countries": 10}, {"date": "2026-07-07", "articles": 35, "countries": 8}, {"date": "2026-07-06", "articles": 24, "countries": 9}, {"date": "2026-07-05", "articles": 13, "countries": 4}, {"date": "2026-07-04", "articles": 20, "countries": 8}, {"date": "2026-07-03", "articles": 23, "countries": 11}, {"date": "2026-07-02", "articles": 20, "countries": 7}, {"date": "2026-07-01", "articles": 24, "countries": 7}, {"date": "2026-06-30", "articles": 25, "countries": 7}, {"date": "2026-06-29", "articles": 10, "countries": 7}, {"date": "2026-06-28", "articles": 27, "countries": 10}, {"date": "2026-06-27", "articles": 33, "countries": 10}, {"date": "2026-06-26", "articles": 23, "countries": 7}, {"date": "2026-06-25", "articles": 21, "countries": 7}, {"date": "2026-06-24", "articles": 24, "countries": 9}, {"date": "2026-06-23", "articles": 24, "countries": 10}, {"date": "2026-06-22", "articles": 8, "countries": 6}, {"date": "2026-06-21", "articles": 13, "countries": 9}, {"date": "2026-06-20", "articles": 10, "countries": 7}, {"date": "2026-06-19", "articles": 19, "countries": 10}, {"date": "2026-06-18", "articles": 25, "countries": 8}, {"date": "2026-06-17", "articles": 17, "countries": 7}, {"date": "2026-06-16", "articles": 24, "countries": 7}, {"date": "2026-06-15", "articles": 22, "countries": 6}, {"date": "2026-06-14", "articles": 12, "countries": 8}, {"date": "2026-06-13", "articles": 12, "countries": 7}, {"date": "2026-06-12", "articles": 20, "countries": 8}, {"date": "2026-06-11", "articles": 25, "countries": 7}];
+
+function escapeHtml(text) {
+    if(!text)return'';
+    var d=document.createElement('div');d.textContent=text;return d.innerHTML;
+}
+
+function render() {
+    if(!DATA.length){
+        document.getElementById('summaryBar').innerHTML='<span>⚠️ 今日未抓到涉华新闻，请稍后再试</span>';
+        return;
+    }
+
+    var countries=[...new Set(DATA.map(function(a){return a.country||'未知'}))];
+    document.getElementById('summaryBar').innerHTML=
+        '<span>📅 <strong>'+DATE+'</strong></span>'+
+        '<span>📰 <strong>'+DATA.length+'</strong> 篇</span>'+
+        '<span>🌍 <strong>'+countries.length+'</strong> 个国家/地区</span>'+
+        '<span>🔗 来源: RSS + Google News</span>';
+
+    var sel=document.getElementById('countryFilter');
+    sel.innerHTML='<option value="all">🌍 全部 ('+DATA.length+')</option>';
+    countries.forEach(function(c){
+        var n=DATA.filter(function(a){return a.country===c}).length;
+        sel.innerHTML+='<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+' ('+n+')</option>';
+    });
+
+    var grouped={};
+    DATA.forEach(function(a){
+        var k=a.country||'未知';
+        if(!grouped[k])grouped[k]=[];
+        grouped[k].push(a);
+    });
+
+    var h='';
+    for(var c in grouped){
+        var arts=grouped[c];
+        h+='<div class="country-group"><div class="country-header">'+escapeHtml(c)+'<span class="count">'+arts.length+' 篇</span></div>';
+        arts.forEach(function(a){
+            var txt=(a.title+' '+a.summary).toLowerCase();
+            h+='<div class="card" data-country="'+escapeHtml(c)+'" data-search="'+escapeHtml(txt)+'">';
+            h+='<div class="card-title"><a href="'+escapeHtml(a.link||'#')+'" target="_blank" rel="noopener">'+escapeHtml(a.title)+'</a></div>';
+            h+='<div class="card-meta">';
+            h+='<span class="tag tag-source">'+escapeHtml(a.source||c)+'</span>';
+            if(a.via)h+='<span class="tag tag-via">'+escapeHtml(a.via)+'</span>';
+            h+='</div>';
+            if(a.summary)h+='<div class="card-summary">'+escapeHtml(a.summary)+'</div>';
+            h+='<div class="card-link"><a href="'+escapeHtml(a.link||'#')+'" target="_blank" rel="noopener">阅读原文 →</a></div>';
+            h+='</div>';
+        });
+        h+='</div>';
+    }
+    document.getElementById('articlesContainer').innerHTML=h;
+}
+
+function filter() {
+    var t=(document.getElementById('searchBox').value||'').toLowerCase().trim();
+    var c=document.getElementById('countryFilter').value;
+    var vis=false;
+    document.querySelectorAll('.card').forEach(function(card){
+        var ok=true;
+        if(c!=='all'&&card.dataset.country!==c)ok=false;
+        if(t&&ok&&(card.dataset.search||'').indexOf(t)===-1)ok=false;
+        card.style.display=ok?'':'none';
+        if(ok)vis=true;
+    });
+    document.querySelectorAll('.country-group').forEach(function(g){
+        var v=g.querySelectorAll('.card:not([style*="display: none"])').length;
+        g.style.display=v>0?'':'none';
+    });
+    document.getElementById('noResults').style.display=vis?'none':'block';
+}
+
+document.addEventListener('DOMContentLoaded',function(){
+    try{if(localStorage.getItem('nt')==='dark'){document.documentElement.setAttribute('data-theme','dark');document.getElementById('themeToggle').textContent='☀️'}}catch(e){}
+    render();
+    initDateNav();
+    document.getElementById('themeToggle').addEventListener('click',function(){
+        var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+        document.documentElement.setAttribute('data-theme',n);
+        this.textContent=n==='dark'?'☀️':'🌙';
+        try{localStorage.setItem('nt',n)}catch(e){}
+    });
+    var t;document.getElementById('searchBox').addEventListener('input',function(){clearTimeout(t);t=setTimeout(filter,250)});
+    document.getElementById('countryFilter').addEventListener('change',filter);
+    document.addEventListener('keydown',function(e){
+        if((e.ctrlKey||e.metaKey)&&e.key==='k'){e.preventDefault();document.getElementById('searchBox').focus()}
+        if((e.ctrlKey||e.metaKey)&&e.key==='d'&&!e.shiftKey){e.preventDefault();document.getElementById('themeToggle').click()}
+    });
+    console.log('📰 '+DATA.length+' 篇新闻');
+});
+
+function initDateNav(){
+    if(!ALL_DATES||!ALL_DATES.length)return;
+    // 找到当天在所有日期中的索引
+    var curIdx=-1;
+    for(var i=0;i<ALL_DATES.length;i++){if(ALL_DATES[i].date===DATE){curIdx=i;break;}}
+
+    // 填充日期下拉框
+    var sel=document.getElementById('datePicker');
+    ALL_DATES.forEach(function(d){
+        var opt=document.createElement('option');
+        opt.value=d.date;
+        // 显示格式: "6月12日 · 16篇 · 8国"
+        var parts=d.date.split('-');
+        var label=parseInt(parts[1])+'月'+parseInt(parts[2])+'日 · '+d.articles+'篇 · '+d.countries+'国';
+        if(d.date===DATE)label='📍 '+label;
+        opt.textContent=label;
+        if(d.date===DATE)opt.selected=true;
+        sel.appendChild(opt);
+    });
+    sel.addEventListener('change',function(){
+        var v=this.value;
+        if(v!==DATE)window.location.href='news_'+v+'.html';
+    });
+
+    // 前后天按钮
+    var btnPrev=document.getElementById('btnPrev');
+    var btnNext=document.getElementById('btnNext');
+    if(curIdx<=0)btnPrev.classList.add('disabled');
+    else btnPrev.addEventListener('click',function(e){e.preventDefault();if(curIdx>0)window.location.href='news_'+ALL_DATES[curIdx-1].date+'.html';});
+    if(curIdx>=ALL_DATES.length-1)btnNext.classList.add('disabled');
+    else btnNext.addEventListener('click',function(e){e.preventDefault();if(curIdx<ALL_DATES.length-1)window.location.href='news_'+ALL_DATES[curIdx+1].date+'.html';});
+
+    // 键盘左右箭头翻页
+    document.addEventListener('keydown',function(e){
+        if(e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
+        if(e.key==='ArrowLeft'&&curIdx>0)window.location.href='news_'+ALL_DATES[curIdx-1].date+'.html';
+        if(e.key==='ArrowRight'&&curIdx<ALL_DATES.length-1)window.location.href='news_'+ALL_DATES[curIdx+1].date+'.html';
+    });
+}
+</script>
+</body>
+</html>
