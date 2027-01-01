@@ -815,6 +815,10 @@
     "2027-01-01": {
       "articles": 31,
       "countries": 10
+    },
+    "2027-01-02": {
+      "articles": 23,
+      "countries": 8
     }
   }
 }
